@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Press — Andrew Newell Walther</title>
+  <meta name="description" content="Press, publications, exhibition records and profiles: an accumulating archive of Andrew Newell Walther, multidisciplinary artist from Alaska, based in Ho Chi Minh City">
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Andrew Newell Walther">
+  <meta property="og:title" content="Press — Andrew Newell Walther">
+  <meta property="og:description" content="An accumulating archive of press, publications, exhibitions and profiles.">
+  <meta property="og:url" content="https://walther.website/press.html">
+  <meta property="og:image" content="https://walther.website/images/portrait-bw.png">
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:site" content="@newellwalther">
+  <!-- Canonical -->
+  <link rel="canonical" href="https://walther.website/press.html">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="images/cheese-wedge.png">
+
+  <link rel="stylesheet" href="style.css" />
+
+  <!-- Google Analytics -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-6XGRYTSC23"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-6XGRYTSC23');
+  </script>
+
+  <style>
+    main.press {
+      max-width: 820px;
+      margin: 0 auto;
+      padding: 1rem 2rem 3rem;
+      color: #111;
+      text-align: left;
+    }
+
+    .press-intro {
+      text-align: center;
+      font-style: italic;
+      color: #555;
+      margin: 0 auto 3rem;
+      max-width: 34rem;
+      line-height: 1.7;
+    }
+
+    .press-section { margin-top: 3.5rem; }
+
+    .press-section > h2 {
+      font-size: 0.85rem;
+      font-weight: normal;
+      letter-spacing: 0.35em;
+      text-transform: uppercase;
+      text-align: center;
+      border-top: 1px solid #111;
+      border-bottom: 1px solid #111;
+      padding: 0.45rem 0;
+      margin: 0 0 2rem;
+    }
+
+    .press-section > h2 small {
+      display: block;
+      letter-spacing: 0.08em;
+      text-transform: none;
+      font-style: italic;
+      color: #666;
+      font-size: 0.8rem;
+      margin-top: 0.15rem;
+    }
+
+    .clip {
+      display: grid;
+      grid-template-columns: 7.5rem 1fr;
+      gap: 0 1.5rem;
+      padding: 1.1rem 0;
+      border-bottom: 1px dotted #999;
+      color: #111;
+      text-decoration: none;
+    }
+
+    .clip:hover .clip-title { text-decoration: underline; }
+
+    .clip-date {
+      font-size: 0.8rem;
+      letter-spacing: 0.05em;
+      color: #555;
+      padding-top: 0.2rem;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .clip-pub {
+      font-size: 0.75rem;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      margin-bottom: 0.25rem;
+    }
+
+    .clip-pub .lang {
+      letter-spacing: 0.05em;
+      color: #888;
+      margin-left: 0.4em;
+    }
+
+    .clip-title {
+      font-size: 1.2rem;
+      line-height: 1.35;
+      margin: 0 0 0.25rem;
+      font-weight: normal;
+    }
+
+    .clip-translation {
+      font-style: italic;
+      color: #555;
+      font-size: 0.92rem;
+      margin-bottom: 0.35rem;
+    }
+
+    .clip-desc {
+      font-size: 0.95rem;
+      line-height: 1.6;
+      margin: 0;
+    }
+
+    .clip-note {
+      font-size: 0.75rem;
+      color: #777;
+      margin-top: 0.35rem;
+      letter-spacing: 0.04em;
+    }
+
+    /* republications sit indented beneath the originals, like pasted-in cuttings */
+    .clip.reprint {
+      margin-left: 2.5rem;
+      grid-template-columns: 5rem 1fr;
+      border-bottom-style: dashed;
+    }
+    .clip.reprint .clip-title { font-size: 1.02rem; }
+
+    /* the occasional crooked clipping */
+    .clip.tilt-l .clip-body { transform: rotate(-0.4deg); }
+    .clip.tilt-r .clip-body { transform: rotate(0.35deg); }
+
+    /* the comic gets a boxed, broadsheet-style entry */
+    .clip.feature {
+      display: block;
+      border: 1px solid #111;
+      padding: 1.5rem 1.75rem;
+      margin: 0.5rem 0 1.5rem;
+      text-align: center;
+    }
+    .clip.feature .clip-title {
+      font-size: 1.9rem;
+      font-style: italic;
+      margin: 0.3rem 0 0.6rem;
+    }
+    .clip.feature .clip-desc { max-width: 36rem; margin: 0 auto; }
+    .clip.feature .clip-date { padding: 0; }
+
+    .research {
+      margin-top: 4rem;
+      font-size: 0.9rem;
+      color: #444;
+    }
+    .research h2 {
+      font-size: 0.8rem;
+      font-weight: normal;
+      letter-spacing: 0.3em;
+      text-transform: uppercase;
+      margin-bottom: 0.5rem;
+    }
+    .research p.lede { font-style: italic; color: #666; margin-top: 0; }
+    .research ul { padding-left: 1.1rem; line-height: 1.6; }
+    .research li { margin-bottom: 0.7rem; }
+    .research a { color: #444; }
+
+    .press-updated {
+      text-align: center;
+      font-size: 0.75rem;
+      letter-spacing: 0.1em;
+      color: #888;
+      margin-top: 3rem;
+    }
+
+    @media (max-width: 600px) {
+      main.press { padding: 1rem 1.1rem 2rem; }
+      .clip, .clip.reprint { grid-template-columns: 1fr; }
+      .clip-date { padding: 0 0 0.2rem; }
+      .clip.reprint { margin-left: 1.1rem; }
+      .clip.tilt-l .clip-body, .clip.tilt-r .clip-body { transform: none; }
+      .clip.feature { padding: 1.2rem 1rem; }
+      .clip.feature .clip-title { font-size: 1.5rem; }
+    }
+  </style>
+</head>
+<body>
+  <!-- Site Menu -->
+  <div class="menu">
+    <button class="menu-trigger" aria-label="Open site menu">MENU</button>
+    <ul class="dropdown" role="menu">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="paintings.html">Paintings</a></li>
+      <li><a href="drawings.html">Drawings</a></li>
+      <li><a href="text.html">Text-Based Work</a></li>
+      <li><a href="exhibitions.html">Exhibitions / CV</a></li>
+      <li><a href="video.html">Video</a></li>
+      <li><a href="press.html">Press</a></li>
+      <li><a href="https://19933.biz/manhattanartcomic.html" target="_blank">🔗 Manhattan Art Comic</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </div>
+
+  <header>
+    <h1>PRESS</h1>
+  </header>
+
+  <main class="press">
+    <p class="press-intro">An accumulating record of appearances in print and on screen: newspapers, comics, catalogs, exhibition papers, and the occasional wedding.</p>
+
+    <div id="press-archive">
+      <noscript>
+        <p>This archive is built from <a href="press-data.json">press-data.json</a>, which lists every entry with its link.</p>
+      </noscript>
+    </div>
+
+    <p class="press-updated">Archive last updated November 2026</p>
+  </main>
+
+  <footer>
+    <div class="social-buttons footer-social">
+      <a class="social-btn" href="https://instagram.com/newellwalther" target="_blank" rel="noopener">
+        <img src="images/picture-frame.png" alt="Instagram" class="social-icon">
+      </a>
+      <a class="social-btn" href="https://twitter.com/newellwalther" target="_blank" rel="noopener">
+        𓅂
+      </a>
+      <a class="social-btn" href="https://wa.me/84339441925" target="_blank" rel="noopener">
+        <img src="images/clamshell-mobile-phone.png" alt="WhatsApp" class="social-icon">
+      </a>
+    </div>
+    <a href="contact.html#newsletter" class="newsletter-link">
+      <span class="sym">🗞️</span> Newsletter <span class="sym">🗞️</span>
+    </a>
+    <p>© 2025–2026 Andrew Newell Walther. All rights reserved. <span id="site-visits" class="visitor-counter"></span></p>
+  </footer>
+
+  <script src="menu.js"></script>
+  <script src="counter.js"></script>
+  <script>
+  (function () {
+    var SECTIONS = [
+      { key: 'press',       label: 'Press',        note: 'newspapers & republications' },
+      { key: 'publication', label: 'Publications', note: 'comics & print' },
+      { key: 'exhibition',  label: 'Exhibitions',  note: 'records, booklets & catalogs' },
+      { key: 'profile',     label: 'Profiles',     note: 'institutional biographies' }
+    ];
+    var LANG = { vi: 'Tiếng Việt', en: 'English', fr: 'Français' };
+    var MONTHS = ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+
+    function fmt(d) {
+      if (!d) return '';
+      var p = d.split('-');
+      if (p.length === 1) return p[0];
+      if (p.length === 2) return MONTHS[+p[1] - 1] + ' ' + p[0];
+      return (+p[2]) + ' ' + MONTHS[+p[1] - 1] + ' ' + p[0];
+    }
+    function dateText(e) {
+      if (e.dateLabel) return e.dateLabel;
+      return e.dateEnd ? fmt(e.date) + ' –<br>' + fmt(e.dateEnd) : fmt(e.date);
+    }
+    function esc(s) {
+      return String(s || '').replace(/[&<>"]/g, function (c) {
+        return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c];
+      });
+    }
+    function clip(e, i) {
+      var cls = ['clip'];
+      if (e.feature) cls.push('feature');
+      else if (e.kind === 'republication') cls.push('reprint');
+      else if (i % 3 === 1) cls.push('tilt-l');
+      else if (i % 3 === 2) cls.push('tilt-r');
+
+      var note = '';
+      if (e.kind === 'republication') note = 'Republication' + (e.republicationOf ? ' · after ' + esc(e.republicationOf) : '');
+      if (e.status === 'listed') note = (note ? note + ' · ' : '') + 'link not checked';
+      if (e.author) note = (note ? note + ' · ' : '') + 'by ' + esc(e.author);
+
+      var lang = e.lang || e.language;
+      return '<a class="' + cls.join(' ') + '" href="' + esc(e.url) + '" target="_blank" rel="noopener"' +
+        ' lang="' + esc(lang) + '">' +
+        '<div class="clip-date">' + dateText(e) + '</div>' +
+        '<div class="clip-body">' +
+          '<div class="clip-pub">' + esc(e.publication) +
+            (lang !== 'en' ? '<span class="lang">' + (LANG[lang] || lang) + '</span>' : '') + '</div>' +
+          '<h3 class="clip-title">' + esc(e.title) + '</h3>' +
+          (e.translation ? '<div class="clip-translation" lang="en">' + esc(e.translation) + '</div>' : '') +
+          '<p class="clip-desc" lang="en">' + esc(e.description) + '</p>' +
+          (note ? '<div class="clip-note" lang="en">' + note + '</div>' : '') +
+        '</div></a>';
+    }
+
+    // newest first; republications follow the original they copy
+    function order(list) {
+      var originals = list.filter(function (e) { return e.kind !== 'republication'; })
+        .sort(function (a, b) { return (b.date || '').localeCompare(a.date || ''); });
+      var reprints = list.filter(function (e) { return e.kind === 'republication'; });
+      var out = [];
+      originals.forEach(function (o) {
+        out.push(o);
+        reprints.filter(function (r) { return r.republicationOf === o.publication; })
+          .forEach(function (r) { out.push(r); r._placed = true; });
+      });
+      reprints.forEach(function (r) { if (!r._placed) out.push(r); });
+      return out;
+    }
+
+    fetch('press-data.json').then(function (r) { return r.json(); }).then(function (data) {
+      var all = data.entries || [];
+      var html = '';
+      SECTIONS.forEach(function (s) {
+        var items = order(all.filter(function (e) { return e.category === s.key && e.status !== 'unverified'; }));
+        if (!items.length) return;
+        html += '<section class="press-section"><h2>' + s.label + '<small>' + s.note + '</small></h2>' +
+          items.map(clip).join('') + '</section>';
+      });
+      var open = all.filter(function (e) { return e.status === 'unverified'; });
+      if (open.length) {
+        html += '<section class="research"><h2>Still Being Traced</h2>' +
+          '<p class="lede">Reported or remembered, not yet confirmed.</p><ul>' +
+          open.map(function (e) {
+            return '<li><a href="' + esc(e.url) + '" target="_blank" rel="noopener">' + esc(e.publication) +
+              '</a>, ' + esc(fmt(e.date)) + '. ' + esc(e.description) + '</li>';
+          }).join('') + '</ul></section>';
+      }
+      document.getElementById('press-archive').innerHTML = html;
+    }).catch(function () {
+      document.getElementById('press-archive').innerHTML =
+        '<p>The archive could not load. The full list is in <a href="press-data.json">press-data.json</a>.</p>';
+    });
+  })();
+  </script>
+</body>
+</html>
