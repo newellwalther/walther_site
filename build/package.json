@@ -1,0 +1,13 @@
+{
+  "name": "walther-site-build",
+  "private": true,
+  "type": "module",
+  "description": "Image pipeline and static page generator for walther.website. Not used by the live site at runtime.",
+  "scripts": {
+    "images": "node images.mjs",
+    "upload": "node upload.mjs"
+  },
+  "dependencies": {
+    "sharp": "^0.34.0"
+  }
+}

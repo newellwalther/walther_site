@@ -1,211 +1,310 @@
 {
   "series": [
     {
+      "slug": "the-100",
       "title": "The 100",
+      "years": "2018 to 2026",
       "subtitle": "Oil on canvas",
-      "description": "These works were all made in Vietnam, between 2018\u20132026. The aspiration is to present 100 pieces in a single exhibition. Shown here is a selection of the works in that project.",
-      "images": [
+      "description": "These works were all made in Vietnam, between 2018–2026. The aspiration is to present 100 pieces in a single exhibition. Shown here is a selection of the works in that project.",
+      "cover": "jackpot",
+      "works": [
         {
-          "filename": "jackpot.jpg",
+          "slug": "jackpot",
           "title": "Jackpot",
           "year": "2023",
           "medium": "Oil on canvas",
-          "dimensions": "60 x 80cm"
+          "dimensions": "60 x 80cm",
+          "availability": "",
+          "files": [{ "file": "jackpot.jpg", "role": "full" }]
         },
         {
-          "filename": "hand-delivered.jpg",
+          "slug": "hand-delivered",
           "title": "Hand Delivered",
           "year": "2025",
           "medium": "Oil on canvas",
-          "dimensions": "60 x 80cm"
+          "dimensions": "60 x 80cm",
+          "availability": "",
+          "files": [{ "file": "hand-delivered.jpg", "role": "full" }]
         },
         {
-          "filename": "swan-1.jpg",
+          "slug": "swan-1",
           "title": "Swan 1",
           "year": "2019",
-          "medium": "Oil on canvas"
+          "medium": "Oil on canvas",
+          "dimensions": "",
+          "availability": "",
+          "files": [{ "file": "swan-1.jpg", "role": "full" }]
         },
         {
-          "filename": "brain1.jpg",
+          "slug": "brain-1",
           "title": "Brain 1",
           "year": "2025",
-          "medium": "Oil on canvas"
+          "medium": "Oil on canvas",
+          "dimensions": "",
+          "availability": "",
+          "files": [{ "file": "brain1.jpg", "role": "full" }]
         },
         {
-          "filename": "brain2.jpg",
+          "slug": "brain-2",
           "title": "Brain 2",
           "year": "2025",
-          "medium": "Oil on canvas"
+          "medium": "Oil on canvas",
+          "dimensions": "",
+          "availability": "",
+          "files": [{ "file": "brain2.jpg", "role": "full" }]
         },
         {
-          "filename": "book-of-love.jpg",
+          "slug": "book-of-love",
           "title": "Book of Love",
           "year": "2023",
-          "medium": "Oil on canvas"
+          "medium": "Oil on canvas",
+          "dimensions": "",
+          "availability": "",
+          "files": [{ "file": "book-of-love.jpg", "role": "full" }]
         },
         {
-          "filename": "bird-short-wing.jpg",
-          "title": "Chim C\u00e1nh C\u1ee5t / Bird Wing Truncated",
+          "slug": "chim-canh-cut-bird-wing-truncated",
+          "title": "Chim Cánh Cụt / Bird Wing Truncated",
           "year": "2024",
-          "medium": "Oil on canvas"
+          "medium": "Oil on canvas",
+          "dimensions": "",
+          "availability": "",
+          "files": [{ "file": "bird-short-wing.jpg", "role": "full" }]
         },
         {
-          "filename": "bishops-large.jpg",
+          "slug": "bishops",
           "title": "Bishops",
           "year": "2023",
-          "medium": "Oil on canvas"
+          "medium": "Oil on canvas",
+          "dimensions": "",
+          "availability": "",
+          "files": [{ "file": "bishops-large.jpg", "role": "full" }]
         },
         {
-          "filename": "composing.jpg",
+          "slug": "composition",
           "title": "Composition",
           "year": "2024",
-          "medium": "Oil on canvas"
+          "medium": "Oil on canvas",
+          "dimensions": "",
+          "availability": "",
+          "files": [{ "file": "composing.jpg", "role": "full" }]
         },
         {
-          "filename": "demolition-large.jpg",
+          "slug": "demolition",
           "title": "Demolition",
           "year": "2025",
-          "medium": "Oil on canvas"
+          "medium": "Oil on canvas",
+          "dimensions": "",
+          "availability": "",
+          "files": [{ "file": "demolition-large.jpg", "role": "full" }]
         },
         {
-          "filename": "dog-and-man-large.jpg",
+          "slug": "dog-and-man",
           "title": "Dog & Man",
           "year": "2022",
-          "medium": "Oil on canvas"
+          "medium": "Oil on canvas",
+          "dimensions": "",
+          "availability": "",
+          "files": [{ "file": "dog-and-man-large.jpg", "role": "full" }]
         },
         {
-          "filename": "eggs-higher.jpg",
+          "slug": "eggs",
           "title": "Eggs",
           "year": "2022",
-          "medium": "Oil on canvas"
+          "medium": "Oil on canvas",
+          "dimensions": "",
+          "availability": "",
+          "files": [{ "file": "eggs-higher.jpg", "role": "full" }]
         },
         {
-          "filename": "hull.jpg",
+          "slug": "bow",
           "title": "Bow",
           "year": "2024",
-          "medium": "Oil on canvas"
+          "medium": "Oil on canvas",
+          "dimensions": "",
+          "availability": "",
+          "files": [{ "file": "hull.jpg", "role": "full" }]
         },
         {
-          "filename": "immolating-man-and-book.jpg",
+          "slug": "immolating-man-and-book",
           "title": "Immolating Man and Book",
           "year": "2019",
-          "medium": "Oil on canvas"
+          "medium": "Oil on canvas",
+          "dimensions": "",
+          "availability": "",
+          "files": [{ "file": "immolating-man-and-book.jpg", "role": "full" }]
         },
         {
-          "filename": "meats-high.jpg",
+          "slug": "meats-on-table",
           "title": "Meats on Table",
           "year": "2018",
           "medium": "Oil on canvas",
-          "dimensions": "60 x 80cm"
+          "dimensions": "60 x 80cm",
+          "availability": "",
+          "files": [{ "file": "meats-high.jpg", "role": "full" }]
         },
         {
-          "filename": "ipod-double-helix.jpg",
+          "slug": "ipod-decoded",
           "title": "iPod Decoded",
           "year": "2018",
-          "medium": "Oil on canvas"
+          "medium": "Oil on canvas",
+          "dimensions": "",
+          "availability": "",
+          "files": [{ "file": "ipod-double-helix.jpg", "role": "full" }]
         },
         {
-          "filename": "pearl.jpg",
+          "slug": "pearl",
           "title": "Pearl",
           "year": "2018",
-          "medium": "Oil on canvas"
+          "medium": "Oil on canvas",
+          "dimensions": "",
+          "availability": "",
+          "files": [{ "file": "pearl.jpg", "role": "full" }]
         },
         {
-          "filename": "swan4.jpg",
+          "slug": "swan-4",
           "title": "Swan 4",
           "year": "2025",
-          "medium": "Oil on canvas"
+          "medium": "Oil on canvas",
+          "dimensions": "",
+          "availability": "",
+          "files": [{ "file": "swan4.jpg", "role": "full" }]
         },
         {
-          "filename": "dragons-1200.jpg",
+          "slug": "chinese-dragons",
           "title": "Chinese Dragons",
           "year": "2018",
-          "medium": "Oil on canvas"
+          "medium": "Oil on canvas",
+          "dimensions": "",
+          "availability": "",
+          "files": [{ "file": "dragons-1200.jpg", "role": "full" }]
         },
         {
-          "filename": "weeping.jpg",
+          "slug": "red-sail",
           "title": "Red Sail",
           "year": "2020",
-          "medium": "Oil on canvas"
+          "medium": "Oil on canvas",
+          "dimensions": "",
+          "availability": "",
+          "files": [{ "file": "weeping.jpg", "role": "full" }]
         },
         {
-          "filename": "sweeper.jpg",
+          "slug": "sweeper",
           "title": "Sweeper",
           "year": "2018",
-          "medium": "Oil on canvas"
+          "medium": "Oil on canvas",
+          "dimensions": "",
+          "availability": "",
+          "files": [{ "file": "sweeper.jpg", "role": "full" }]
         },
         {
-          "filename": "music-is-real.jpg",
+          "slug": "music-is-real",
           "title": "Music is Real",
           "year": "2025",
-          "medium": "Oil on canvas"
+          "medium": "Oil on canvas",
+          "dimensions": "",
+          "availability": "",
+          "files": [{ "file": "music-is-real.jpg", "role": "full" }]
         }
       ]
     },
     {
+      "slug": "unstretched",
       "title": "Unstretched",
+      "years": "2013 to 2015",
       "subtitle": "Acrylic on raw canvas",
       "description": "These early works were last featured in Thy Dross to Consume, & Thy Gold to Refine at On Purpose gallery.",
-      "images": [
+      "cover": "wrong-in-itself",
+      "works": [
         {
-          "filename": "wrong-in-itself.jpg",
+          "slug": "wrong-in-itself",
           "title": "Wrong in Itself",
           "year": "2015",
-          "medium": "Acrylic on raw canvas"
+          "medium": "Acrylic on raw canvas",
+          "dimensions": "",
+          "availability": "",
+          "files": [{ "file": "wrong-in-itself.jpg", "role": "full" }]
         },
         {
-          "filename": "erased-saint.jpg",
+          "slug": "erased-saint",
           "title": "Erased Saint",
           "year": "2015",
-          "medium": "Acrylic on raw canvas"
+          "medium": "Acrylic on raw canvas",
+          "dimensions": "",
+          "availability": "",
+          "files": [{ "file": "erased-saint.jpg", "role": "full" }]
         },
         {
-          "filename": "god-at-leisure-diptych.jpg",
+          "slug": "god-at-leisure",
           "title": "God at Leisure",
           "year": "2013",
-          "medium": "Acrylic on raw canvas"
+          "medium": "Acrylic on raw canvas",
+          "dimensions": "",
+          "availability": "",
+          "files": [{ "file": "god-at-leisure-diptych.jpg", "role": "full" }]
         },
         {
-          "filename": "not-omitting-the-washing-of-feet.jpg",
+          "slug": "not-omitting-the-washing-of-feet",
           "title": "Not Omitting the Washing of Feet",
           "year": "2014",
-          "medium": "Acrylic on raw canvas"
+          "medium": "Acrylic on raw canvas",
+          "dimensions": "",
+          "availability": "",
+          "files": [{ "file": "not-omitting-the-washing-of-feet.jpg", "role": "full" }]
         },
         {
-          "filename": "beehive-allergies.jpg",
+          "slug": "beehive-allergies",
           "title": "Beehive/Allergies",
           "year": "2015",
-          "medium": "Acrylic on raw canvas"
+          "medium": "Acrylic on raw canvas",
+          "dimensions": "",
+          "availability": "",
+          "files": [{ "file": "beehive-allergies.jpg", "role": "full" }]
         },
         {
-          "filename": "blameless-and-holy.jpg",
+          "slug": "blameless-and-holy",
           "title": "Blameless and Holy",
           "year": "2015",
-          "medium": "Acrylic on raw canvas"
+          "medium": "Acrylic on raw canvas",
+          "dimensions": "",
+          "availability": "",
+          "files": [{ "file": "blameless-and-holy.jpg", "role": "full" }]
         },
         {
-          "filename": "manic.jpg",
+          "slug": "manic",
           "title": "Manic",
           "year": "2015",
-          "medium": "Acrylic on raw canvas"
+          "medium": "Acrylic on raw canvas",
+          "dimensions": "",
+          "availability": "",
+          "files": [{ "file": "manic.jpg", "role": "full" }]
         },
         {
-          "filename": "pieta.jpg",
+          "slug": "pieta",
           "title": "Pieta",
           "year": "2015",
-          "medium": "Acrylic on raw canvas"
+          "medium": "Acrylic on raw canvas",
+          "dimensions": "",
+          "availability": "",
+          "files": [{ "file": "pieta.jpg", "role": "full" }]
         },
         {
-          "filename": "wall-kisser-gossipers.jpg",
+          "slug": "wall-kisser-gossipers",
           "title": "Wall Kisser/Gossipers",
           "year": "2015",
-          "medium": "Acrylic on raw canvas"
+          "medium": "Acrylic on raw canvas",
+          "dimensions": "",
+          "availability": "",
+          "files": [{ "file": "wall-kisser-gossipers.jpg", "role": "full" }]
         },
         {
-          "filename": "confused-man-and-mouse-with-cheese.jpg",
+          "slug": "confused-man-and-mouse-with-cheese",
           "title": "Confused Man and Mouse with Cheese",
           "year": "2015",
-          "medium": "Acrylic on raw canvas"
+          "medium": "Acrylic on raw canvas",
+          "dimensions": "",
+          "availability": "",
+          "files": [{ "file": "confused-man-and-mouse-with-cheese.jpg", "role": "full" }]
         }
       ]
     }

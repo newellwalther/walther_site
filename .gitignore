@@ -10,3 +10,10 @@ thumbs-out/
 images/childhood/
 duong_thuy/_source/
 .wrangler/
+
+# redesign build tooling
+build/cache/
+build/out/
+build/node_modules/
+masters/
+prototype/img/

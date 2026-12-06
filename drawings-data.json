@@ -1,139 +1,1047 @@
 {
   "series": [
     {
+      "slug": "abstracts-a1",
       "title": "Abstracts (A1)",
+      "years": "2026",
       "subtitle": "Willow charcoal on Canson paper, A1, 2026",
-      "images": [
-        { "filename": "abstracts-a1-01.jpg", "title": "Untitled", "year": "2026", "medium": "Willow charcoal on Canson paper, A1", "dimensions": "841 x 594 mm" },
-        { "filename": "abstracts-a1-02.jpg", "title": "Untitled", "year": "2026", "medium": "Willow charcoal on Canson paper, A1", "dimensions": "594 x 841 mm" },
-        { "filename": "abstracts-a1-03.jpg", "title": "Untitled", "year": "2026", "medium": "Willow charcoal on Canson paper, A1", "dimensions": "841 x 594 mm" },
-        { "filename": "abstracts-a1-04.jpg", "title": "Untitled", "year": "2026", "medium": "Willow charcoal on Canson paper, A1", "dimensions": "594 x 841 mm" },
-        { "filename": "abstracts-a1-05.jpg", "title": "Untitled", "year": "2026", "medium": "Willow charcoal on Canson paper, A1", "dimensions": "841 x 594 mm" },
-        { "filename": "abstracts-a1-06.jpg", "title": "Untitled", "year": "2026", "medium": "Willow charcoal on Canson paper, A1", "dimensions": "841 x 594 mm" },
-        { "filename": "abstracts-a1-07.jpg", "title": "Untitled", "year": "2026", "medium": "Willow charcoal on Canson paper, A1", "dimensions": "841 x 594 mm" },
-        { "filename": "abstracts-a1-08.jpg", "title": "Untitled", "year": "2026", "medium": "Willow charcoal on Canson paper, A1", "dimensions": "841 x 594 mm" }
+      "cover": "abstracts-a1-01",
+      "works": [
+        {
+          "slug": "abstracts-a1-01",
+          "title": "Untitled",
+          "year": "2026",
+          "medium": "Willow charcoal on Canson paper, A1",
+          "dimensions": "841 x 594 mm",
+          "availability": "",
+          "files": [{ "file": "abstracts-a1-01.jpg", "role": "full" }]
+        },
+        {
+          "slug": "abstracts-a1-02",
+          "title": "Untitled",
+          "year": "2026",
+          "medium": "Willow charcoal on Canson paper, A1",
+          "dimensions": "594 x 841 mm",
+          "availability": "",
+          "files": [{ "file": "abstracts-a1-02.jpg", "role": "full" }]
+        },
+        {
+          "slug": "abstracts-a1-03",
+          "title": "Untitled",
+          "year": "2026",
+          "medium": "Willow charcoal on Canson paper, A1",
+          "dimensions": "841 x 594 mm",
+          "availability": "",
+          "files": [{ "file": "abstracts-a1-03.jpg", "role": "full" }]
+        },
+        {
+          "slug": "abstracts-a1-04",
+          "title": "Untitled",
+          "year": "2026",
+          "medium": "Willow charcoal on Canson paper, A1",
+          "dimensions": "594 x 841 mm",
+          "availability": "",
+          "files": [{ "file": "abstracts-a1-04.jpg", "role": "full" }]
+        },
+        {
+          "slug": "abstracts-a1-05",
+          "title": "Untitled",
+          "year": "2026",
+          "medium": "Willow charcoal on Canson paper, A1",
+          "dimensions": "841 x 594 mm",
+          "availability": "",
+          "files": [{ "file": "abstracts-a1-05.jpg", "role": "full" }]
+        },
+        {
+          "slug": "abstracts-a1-06",
+          "title": "Untitled",
+          "year": "2026",
+          "medium": "Willow charcoal on Canson paper, A1",
+          "dimensions": "841 x 594 mm",
+          "availability": "",
+          "files": [{ "file": "abstracts-a1-06.jpg", "role": "full" }]
+        },
+        {
+          "slug": "abstracts-a1-07",
+          "title": "Untitled",
+          "year": "2026",
+          "medium": "Willow charcoal on Canson paper, A1",
+          "dimensions": "841 x 594 mm",
+          "availability": "",
+          "files": [{ "file": "abstracts-a1-07.jpg", "role": "full" }]
+        },
+        {
+          "slug": "abstracts-a1-08",
+          "title": "Untitled",
+          "year": "2026",
+          "medium": "Willow charcoal on Canson paper, A1",
+          "dimensions": "841 x 594 mm",
+          "availability": "",
+          "files": [{ "file": "abstracts-a1-08.jpg", "role": "full" }]
+        }
       ]
     },
     {
+      "slug": "abstracts-a2",
       "title": "Abstracts (A2)",
+      "years": "2026",
       "subtitle": "Willow charcoal on natural paper, A2, 2026",
-      "images": [
-        { "filename": "abstracts-a2-01.jpg", "title": "Untitled", "year": "2026", "medium": "Willow charcoal on natural paper, A2", "dimensions": "594 x 420 mm" },
-        { "filename": "abstracts-a2-02.jpg", "title": "Untitled", "year": "2026", "medium": "Willow charcoal on natural paper, A2", "dimensions": "594 x 420 mm" },
-        { "filename": "abstracts-a2-03.jpg", "title": "Untitled", "year": "2026", "medium": "Willow charcoal on natural paper, A2", "dimensions": "594 x 420 mm" },
-        { "filename": "abstracts-a2-04.jpg", "title": "Untitled", "year": "2026", "medium": "Willow charcoal on natural paper, A2", "dimensions": "594 x 420 mm" },
-        { "filename": "abstracts-a2-05.jpg", "title": "Untitled", "year": "2026", "medium": "Willow charcoal on natural paper, A2", "dimensions": "594 x 420 mm" },
-        { "filename": "abstracts-a2-06.jpg", "title": "Untitled", "year": "2026", "medium": "Willow charcoal on natural paper, A2", "dimensions": "594 x 420 mm" },
-        { "filename": "abstracts-a2-07.jpg", "title": "Untitled", "year": "2026", "medium": "Willow charcoal on natural paper, A2", "dimensions": "594 x 420 mm" },
-        { "filename": "abstracts-a2-08.jpg", "title": "Untitled", "year": "2026", "medium": "Willow charcoal on natural paper, A2", "dimensions": "594 x 420 mm" },
-        { "filename": "abstracts-a2-09.jpg", "title": "Untitled", "year": "2026", "medium": "Willow charcoal on natural paper, A2", "dimensions": "594 x 420 mm" },
-        { "filename": "abstracts-a2-10.jpg", "title": "Untitled", "year": "2026", "medium": "Willow charcoal on natural paper, A2", "dimensions": "594 x 420 mm" },
-        { "filename": "abstracts-a2-11.jpg", "title": "Untitled", "year": "2026", "medium": "Willow charcoal on natural paper, A2", "dimensions": "594 x 420 mm" },
-        { "filename": "abstracts-a2-12.jpg", "title": "Untitled", "year": "2026", "medium": "Willow charcoal on natural paper, A2", "dimensions": "594 x 420 mm" },
-        { "filename": "abstracts-a2-13.jpg", "title": "Untitled", "year": "2026", "medium": "Willow charcoal on natural paper, A2", "dimensions": "594 x 420 mm" },
-        { "filename": "abstracts-a2-14.jpg", "title": "Untitled", "year": "2026", "medium": "Willow charcoal on natural paper, A2", "dimensions": "594 x 420 mm" },
-        { "filename": "abstracts-a2-15.jpg", "title": "Untitled", "year": "2026", "medium": "Willow charcoal on natural paper, A2", "dimensions": "594 x 420 mm" },
-        { "filename": "abstracts-a2-16.jpg", "title": "Untitled", "year": "2026", "medium": "Willow charcoal on natural paper, A2", "dimensions": "594 x 420 mm" },
-        { "filename": "abstracts-a2-17.jpg", "title": "Untitled", "year": "2026", "medium": "Willow charcoal on natural paper, A2", "dimensions": "594 x 420 mm" },
-        { "filename": "abstracts-a2-18.jpg", "title": "Untitled", "year": "2026", "medium": "Willow charcoal on natural paper, A2", "dimensions": "594 x 420 mm" },
-        { "filename": "abstracts-a2-19.jpg", "title": "Untitled", "year": "2026", "medium": "Willow charcoal on natural paper, A2", "dimensions": "594 x 420 mm" },
-        { "filename": "abstracts-a2-20.jpg", "title": "Untitled", "year": "2026", "medium": "Willow charcoal on natural paper, A2", "dimensions": "594 x 420 mm" },
-        { "filename": "abstracts-a2-21.jpg", "title": "Untitled", "year": "2026", "medium": "Willow charcoal on natural paper, A2", "dimensions": "594 x 420 mm" },
-        { "filename": "abstracts-a2-22.jpg", "title": "Untitled", "year": "2026", "medium": "Willow charcoal on natural paper, A2", "dimensions": "594 x 420 mm" },
-        { "filename": "abstracts-a2-23.jpg", "title": "Untitled", "year": "2026", "medium": "Willow charcoal on natural paper, A2", "dimensions": "594 x 420 mm" },
-        { "filename": "abstracts-a2-24.jpg", "title": "Untitled", "year": "2026", "medium": "Willow charcoal on natural paper, A2", "dimensions": "420 x 594 mm" },
-        { "filename": "abstracts-a2-25.jpg", "title": "Untitled", "year": "2026", "medium": "Willow charcoal on natural paper, A2", "dimensions": "420 x 594 mm" },
-        { "filename": "abstracts-a2-26.jpg", "title": "Untitled", "year": "2026", "medium": "Willow charcoal on natural paper, A2", "dimensions": "420 x 594 mm" },
-        { "filename": "abstracts-a2-27.jpg", "title": "Untitled", "year": "2026", "medium": "Willow charcoal on natural paper, A2", "dimensions": "420 x 594 mm" },
-        { "filename": "abstracts-a2-28.jpg", "title": "Untitled", "year": "2026", "medium": "Willow charcoal on natural paper, A2", "dimensions": "420 x 594 mm" },
-        { "filename": "abstracts-a2-29.jpg", "title": "Untitled", "year": "2026", "medium": "Willow charcoal on natural paper, A2", "dimensions": "420 x 594 mm" },
-        { "filename": "abstracts-a2-30.jpg", "title": "Untitled", "year": "2026", "medium": "Willow charcoal on natural paper, A2", "dimensions": "420 x 594 mm" },
-        { "filename": "abstracts-a2-31.jpg", "title": "Untitled", "year": "2026", "medium": "Willow charcoal on natural paper, A2", "dimensions": "420 x 594 mm" },
-        { "filename": "abstracts-a2-32.jpg", "title": "Untitled", "year": "2026", "medium": "Willow charcoal on natural paper, A2", "dimensions": "420 x 594 mm" },
-        { "filename": "abstracts-a2-33.jpg", "title": "Untitled", "year": "2026", "medium": "Willow charcoal on natural paper, A2", "dimensions": "594 x 420 mm" },
-        { "filename": "abstracts-a2-34.jpg", "title": "Untitled", "year": "2026", "medium": "Willow charcoal on natural paper, A2", "dimensions": "420 x 594 mm" },
-        { "filename": "abstracts-a2-35.jpg", "title": "Untitled", "year": "2026", "medium": "Willow charcoal on natural paper, A2", "dimensions": "420 x 594 mm" }
+      "cover": "abstracts-a2-01",
+      "works": [
+        {
+          "slug": "abstracts-a2-01",
+          "title": "Untitled",
+          "year": "2026",
+          "medium": "Willow charcoal on natural paper, A2",
+          "dimensions": "594 x 420 mm",
+          "availability": "",
+          "files": [{ "file": "abstracts-a2-01.jpg", "role": "full" }]
+        },
+        {
+          "slug": "abstracts-a2-02",
+          "title": "Untitled",
+          "year": "2026",
+          "medium": "Willow charcoal on natural paper, A2",
+          "dimensions": "594 x 420 mm",
+          "availability": "",
+          "files": [{ "file": "abstracts-a2-02.jpg", "role": "full" }]
+        },
+        {
+          "slug": "abstracts-a2-03",
+          "title": "Untitled",
+          "year": "2026",
+          "medium": "Willow charcoal on natural paper, A2",
+          "dimensions": "594 x 420 mm",
+          "availability": "",
+          "files": [{ "file": "abstracts-a2-03.jpg", "role": "full" }]
+        },
+        {
+          "slug": "abstracts-a2-04",
+          "title": "Untitled",
+          "year": "2026",
+          "medium": "Willow charcoal on natural paper, A2",
+          "dimensions": "594 x 420 mm",
+          "availability": "",
+          "files": [{ "file": "abstracts-a2-04.jpg", "role": "full" }]
+        },
+        {
+          "slug": "abstracts-a2-05",
+          "title": "Untitled",
+          "year": "2026",
+          "medium": "Willow charcoal on natural paper, A2",
+          "dimensions": "594 x 420 mm",
+          "availability": "",
+          "files": [{ "file": "abstracts-a2-05.jpg", "role": "full" }]
+        },
+        {
+          "slug": "abstracts-a2-06",
+          "title": "Untitled",
+          "year": "2026",
+          "medium": "Willow charcoal on natural paper, A2",
+          "dimensions": "594 x 420 mm",
+          "availability": "",
+          "files": [{ "file": "abstracts-a2-06.jpg", "role": "full" }]
+        },
+        {
+          "slug": "abstracts-a2-07",
+          "title": "Untitled",
+          "year": "2026",
+          "medium": "Willow charcoal on natural paper, A2",
+          "dimensions": "594 x 420 mm",
+          "availability": "",
+          "files": [{ "file": "abstracts-a2-07.jpg", "role": "full" }]
+        },
+        {
+          "slug": "abstracts-a2-08",
+          "title": "Untitled",
+          "year": "2026",
+          "medium": "Willow charcoal on natural paper, A2",
+          "dimensions": "594 x 420 mm",
+          "availability": "",
+          "files": [{ "file": "abstracts-a2-08.jpg", "role": "full" }]
+        },
+        {
+          "slug": "abstracts-a2-09",
+          "title": "Untitled",
+          "year": "2026",
+          "medium": "Willow charcoal on natural paper, A2",
+          "dimensions": "594 x 420 mm",
+          "availability": "",
+          "files": [{ "file": "abstracts-a2-09.jpg", "role": "full" }]
+        },
+        {
+          "slug": "abstracts-a2-10",
+          "title": "Untitled",
+          "year": "2026",
+          "medium": "Willow charcoal on natural paper, A2",
+          "dimensions": "594 x 420 mm",
+          "availability": "",
+          "files": [{ "file": "abstracts-a2-10.jpg", "role": "full" }]
+        },
+        {
+          "slug": "abstracts-a2-11",
+          "title": "Untitled",
+          "year": "2026",
+          "medium": "Willow charcoal on natural paper, A2",
+          "dimensions": "594 x 420 mm",
+          "availability": "",
+          "files": [{ "file": "abstracts-a2-11.jpg", "role": "full" }]
+        },
+        {
+          "slug": "abstracts-a2-12",
+          "title": "Untitled",
+          "year": "2026",
+          "medium": "Willow charcoal on natural paper, A2",
+          "dimensions": "594 x 420 mm",
+          "availability": "",
+          "files": [{ "file": "abstracts-a2-12.jpg", "role": "full" }]
+        },
+        {
+          "slug": "abstracts-a2-13",
+          "title": "Untitled",
+          "year": "2026",
+          "medium": "Willow charcoal on natural paper, A2",
+          "dimensions": "594 x 420 mm",
+          "availability": "",
+          "files": [{ "file": "abstracts-a2-13.jpg", "role": "full" }]
+        },
+        {
+          "slug": "abstracts-a2-14",
+          "title": "Untitled",
+          "year": "2026",
+          "medium": "Willow charcoal on natural paper, A2",
+          "dimensions": "594 x 420 mm",
+          "availability": "",
+          "files": [{ "file": "abstracts-a2-14.jpg", "role": "full" }]
+        },
+        {
+          "slug": "abstracts-a2-15",
+          "title": "Untitled",
+          "year": "2026",
+          "medium": "Willow charcoal on natural paper, A2",
+          "dimensions": "594 x 420 mm",
+          "availability": "",
+          "files": [{ "file": "abstracts-a2-15.jpg", "role": "full" }]
+        },
+        {
+          "slug": "abstracts-a2-16",
+          "title": "Untitled",
+          "year": "2026",
+          "medium": "Willow charcoal on natural paper, A2",
+          "dimensions": "594 x 420 mm",
+          "availability": "",
+          "files": [{ "file": "abstracts-a2-16.jpg", "role": "full" }]
+        },
+        {
+          "slug": "abstracts-a2-17",
+          "title": "Untitled",
+          "year": "2026",
+          "medium": "Willow charcoal on natural paper, A2",
+          "dimensions": "594 x 420 mm",
+          "availability": "",
+          "files": [{ "file": "abstracts-a2-17.jpg", "role": "full" }]
+        },
+        {
+          "slug": "abstracts-a2-18",
+          "title": "Untitled",
+          "year": "2026",
+          "medium": "Willow charcoal on natural paper, A2",
+          "dimensions": "594 x 420 mm",
+          "availability": "",
+          "files": [{ "file": "abstracts-a2-18.jpg", "role": "full" }]
+        },
+        {
+          "slug": "abstracts-a2-19",
+          "title": "Untitled",
+          "year": "2026",
+          "medium": "Willow charcoal on natural paper, A2",
+          "dimensions": "594 x 420 mm",
+          "availability": "",
+          "files": [{ "file": "abstracts-a2-19.jpg", "role": "full" }]
+        },
+        {
+          "slug": "abstracts-a2-20",
+          "title": "Untitled",
+          "year": "2026",
+          "medium": "Willow charcoal on natural paper, A2",
+          "dimensions": "594 x 420 mm",
+          "availability": "",
+          "files": [{ "file": "abstracts-a2-20.jpg", "role": "full" }]
+        },
+        {
+          "slug": "abstracts-a2-21",
+          "title": "Untitled",
+          "year": "2026",
+          "medium": "Willow charcoal on natural paper, A2",
+          "dimensions": "594 x 420 mm",
+          "availability": "",
+          "files": [{ "file": "abstracts-a2-21.jpg", "role": "full" }]
+        },
+        {
+          "slug": "abstracts-a2-22",
+          "title": "Untitled",
+          "year": "2026",
+          "medium": "Willow charcoal on natural paper, A2",
+          "dimensions": "594 x 420 mm",
+          "availability": "",
+          "files": [{ "file": "abstracts-a2-22.jpg", "role": "full" }]
+        },
+        {
+          "slug": "abstracts-a2-23",
+          "title": "Untitled",
+          "year": "2026",
+          "medium": "Willow charcoal on natural paper, A2",
+          "dimensions": "594 x 420 mm",
+          "availability": "",
+          "files": [{ "file": "abstracts-a2-23.jpg", "role": "full" }]
+        },
+        {
+          "slug": "abstracts-a2-24",
+          "title": "Untitled",
+          "year": "2026",
+          "medium": "Willow charcoal on natural paper, A2",
+          "dimensions": "420 x 594 mm",
+          "availability": "",
+          "files": [{ "file": "abstracts-a2-24.jpg", "role": "full" }]
+        },
+        {
+          "slug": "abstracts-a2-25",
+          "title": "Untitled",
+          "year": "2026",
+          "medium": "Willow charcoal on natural paper, A2",
+          "dimensions": "420 x 594 mm",
+          "availability": "",
+          "files": [{ "file": "abstracts-a2-25.jpg", "role": "full" }]
+        },
+        {
+          "slug": "abstracts-a2-26",
+          "title": "Untitled",
+          "year": "2026",
+          "medium": "Willow charcoal on natural paper, A2",
+          "dimensions": "420 x 594 mm",
+          "availability": "",
+          "files": [{ "file": "abstracts-a2-26.jpg", "role": "full" }]
+        },
+        {
+          "slug": "abstracts-a2-27",
+          "title": "Untitled",
+          "year": "2026",
+          "medium": "Willow charcoal on natural paper, A2",
+          "dimensions": "420 x 594 mm",
+          "availability": "",
+          "files": [{ "file": "abstracts-a2-27.jpg", "role": "full" }]
+        },
+        {
+          "slug": "abstracts-a2-28",
+          "title": "Untitled",
+          "year": "2026",
+          "medium": "Willow charcoal on natural paper, A2",
+          "dimensions": "420 x 594 mm",
+          "availability": "",
+          "files": [{ "file": "abstracts-a2-28.jpg", "role": "full" }]
+        },
+        {
+          "slug": "abstracts-a2-29",
+          "title": "Untitled",
+          "year": "2026",
+          "medium": "Willow charcoal on natural paper, A2",
+          "dimensions": "420 x 594 mm",
+          "availability": "",
+          "files": [{ "file": "abstracts-a2-29.jpg", "role": "full" }]
+        },
+        {
+          "slug": "abstracts-a2-30",
+          "title": "Untitled",
+          "year": "2026",
+          "medium": "Willow charcoal on natural paper, A2",
+          "dimensions": "420 x 594 mm",
+          "availability": "",
+          "files": [{ "file": "abstracts-a2-30.jpg", "role": "full" }]
+        },
+        {
+          "slug": "abstracts-a2-31",
+          "title": "Untitled",
+          "year": "2026",
+          "medium": "Willow charcoal on natural paper, A2",
+          "dimensions": "420 x 594 mm",
+          "availability": "",
+          "files": [{ "file": "abstracts-a2-31.jpg", "role": "full" }]
+        },
+        {
+          "slug": "abstracts-a2-32",
+          "title": "Untitled",
+          "year": "2026",
+          "medium": "Willow charcoal on natural paper, A2",
+          "dimensions": "420 x 594 mm",
+          "availability": "",
+          "files": [{ "file": "abstracts-a2-32.jpg", "role": "full" }]
+        },
+        {
+          "slug": "abstracts-a2-33",
+          "title": "Untitled",
+          "year": "2026",
+          "medium": "Willow charcoal on natural paper, A2",
+          "dimensions": "594 x 420 mm",
+          "availability": "",
+          "files": [{ "file": "abstracts-a2-33.jpg", "role": "full" }]
+        },
+        {
+          "slug": "abstracts-a2-34",
+          "title": "Untitled",
+          "year": "2026",
+          "medium": "Willow charcoal on natural paper, A2",
+          "dimensions": "420 x 594 mm",
+          "availability": "",
+          "files": [{ "file": "abstracts-a2-34.jpg", "role": "full" }]
+        },
+        {
+          "slug": "abstracts-a2-35",
+          "title": "Untitled",
+          "year": "2026",
+          "medium": "Willow charcoal on natural paper, A2",
+          "dimensions": "420 x 594 mm",
+          "availability": "",
+          "files": [{ "file": "abstracts-a2-35.jpg", "role": "full" }]
+        }
       ]
     },
     {
+      "slug": "abstracts-a3",
       "title": "Abstracts (A3)",
+      "years": "2026",
       "subtitle": "Willow charcoal on Canson paper, A3, 2026",
-      "images": [
-        { "filename": "abstracts-a3-01.jpg", "title": "Untitled", "year": "2026", "medium": "Willow charcoal on Canson paper, A3", "dimensions": "420 x 297 mm" },
-        { "filename": "abstracts-a3-02.jpg", "title": "Untitled", "year": "2026", "medium": "Willow charcoal on Canson paper, A3", "dimensions": "420 x 297 mm" },
-        { "filename": "abstracts-a3-03.jpg", "title": "Untitled", "year": "2026", "medium": "Willow charcoal on Canson paper, A3", "dimensions": "420 x 297 mm" },
-        { "filename": "abstracts-a3-04.jpg", "title": "Untitled", "year": "2026", "medium": "Willow charcoal on Canson paper, A3", "dimensions": "420 x 297 mm" },
-        { "filename": "abstracts-a3-05.jpg", "title": "Untitled", "year": "2026", "medium": "Willow charcoal on Canson paper, A3", "dimensions": "420 x 297 mm" },
-        { "filename": "abstracts-a3-06.jpg", "title": "Untitled", "year": "2026", "medium": "Willow charcoal on Canson paper, A3", "dimensions": "420 x 297 mm" },
-        { "filename": "abstracts-a3-07.jpg", "title": "Untitled", "year": "2026", "medium": "Willow charcoal on Canson paper, A3", "dimensions": "420 x 297 mm" },
-        { "filename": "abstracts-a3-08.jpg", "title": "Untitled", "year": "2026", "medium": "Willow charcoal on Canson paper, A3", "dimensions": "420 x 297 mm" },
-        { "filename": "abstracts-a3-09.jpg", "title": "Untitled", "year": "2026", "medium": "Willow charcoal on Canson paper, A3", "dimensions": "420 x 297 mm" },
-        { "filename": "abstracts-a3-10.jpg", "title": "Untitled", "year": "2026", "medium": "Willow charcoal on Canson paper, A3", "dimensions": "297 x 420 mm" }
+      "cover": "abstracts-a3-01",
+      "works": [
+        {
+          "slug": "abstracts-a3-01",
+          "title": "Untitled",
+          "year": "2026",
+          "medium": "Willow charcoal on Canson paper, A3",
+          "dimensions": "420 x 297 mm",
+          "availability": "",
+          "files": [{ "file": "abstracts-a3-01.jpg", "role": "full" }]
+        },
+        {
+          "slug": "abstracts-a3-02",
+          "title": "Untitled",
+          "year": "2026",
+          "medium": "Willow charcoal on Canson paper, A3",
+          "dimensions": "420 x 297 mm",
+          "availability": "",
+          "files": [{ "file": "abstracts-a3-02.jpg", "role": "full" }]
+        },
+        {
+          "slug": "abstracts-a3-03",
+          "title": "Untitled",
+          "year": "2026",
+          "medium": "Willow charcoal on Canson paper, A3",
+          "dimensions": "420 x 297 mm",
+          "availability": "",
+          "files": [{ "file": "abstracts-a3-03.jpg", "role": "full" }]
+        },
+        {
+          "slug": "abstracts-a3-04",
+          "title": "Untitled",
+          "year": "2026",
+          "medium": "Willow charcoal on Canson paper, A3",
+          "dimensions": "420 x 297 mm",
+          "availability": "",
+          "files": [{ "file": "abstracts-a3-04.jpg", "role": "full" }]
+        },
+        {
+          "slug": "abstracts-a3-05",
+          "title": "Untitled",
+          "year": "2026",
+          "medium": "Willow charcoal on Canson paper, A3",
+          "dimensions": "420 x 297 mm",
+          "availability": "",
+          "files": [{ "file": "abstracts-a3-05.jpg", "role": "full" }]
+        },
+        {
+          "slug": "abstracts-a3-06",
+          "title": "Untitled",
+          "year": "2026",
+          "medium": "Willow charcoal on Canson paper, A3",
+          "dimensions": "420 x 297 mm",
+          "availability": "",
+          "files": [{ "file": "abstracts-a3-06.jpg", "role": "full" }]
+        },
+        {
+          "slug": "abstracts-a3-07",
+          "title": "Untitled",
+          "year": "2026",
+          "medium": "Willow charcoal on Canson paper, A3",
+          "dimensions": "420 x 297 mm",
+          "availability": "",
+          "files": [{ "file": "abstracts-a3-07.jpg", "role": "full" }]
+        },
+        {
+          "slug": "abstracts-a3-08",
+          "title": "Untitled",
+          "year": "2026",
+          "medium": "Willow charcoal on Canson paper, A3",
+          "dimensions": "420 x 297 mm",
+          "availability": "",
+          "files": [{ "file": "abstracts-a3-08.jpg", "role": "full" }]
+        },
+        {
+          "slug": "abstracts-a3-09",
+          "title": "Untitled",
+          "year": "2026",
+          "medium": "Willow charcoal on Canson paper, A3",
+          "dimensions": "420 x 297 mm",
+          "availability": "",
+          "files": [{ "file": "abstracts-a3-09.jpg", "role": "full" }]
+        },
+        {
+          "slug": "abstracts-a3-10",
+          "title": "Untitled",
+          "year": "2026",
+          "medium": "Willow charcoal on Canson paper, A3",
+          "dimensions": "297 x 420 mm",
+          "availability": "",
+          "files": [{ "file": "abstracts-a3-10.jpg", "role": "full" }]
+        }
       ]
     },
     {
+      "slug": "works-on-paper",
       "title": "Works on Paper",
+      "years": "2026",
       "subtitle": "Ink and graphite on paper, 2026",
-      "images": [
-        { "filename": "nacre.jpg", "title": "Nacre", "year": "2026", "medium": "Drawing on paper, A4" },
-        { "filename": "cake.jpg", "title": "Cake", "year": "2026", "medium": "Drawing on paper, A4" },
-        { "filename": "asininity.jpg", "title": "Asininity", "year": "2026", "medium": "Drawing on paper, A4" },
-        { "filename": "blast-1.jpg", "title": "Blast 1", "year": "2026", "medium": "Drawing on paper, A4" },
-        { "filename": "blast-2.jpg", "title": "Blast 2", "year": "2026", "medium": "Drawing on paper, A4" },
-        { "filename": "blast-3.jpg", "title": "Blast 3", "year": "2026", "medium": "Drawing on paper, A4" },
-        { "filename": "brain-1.jpg", "title": "Brain 1", "year": "2026", "medium": "Drawing on paper, A4" },
-        { "filename": "clay-demo-1.jpg", "title": "Clay Demo 1", "year": "2026", "medium": "Drawing on paper, A4" },
-        { "filename": "clay-demo-2.jpg", "title": "Clay Demo 2", "year": "2026", "medium": "Drawing on paper, A4" },
-        { "filename": "clay-demo-3.jpg", "title": "Clay Demo 3", "year": "2026", "medium": "Drawing on paper, A4" },
-        { "filename": "clay-demo-4.jpg", "title": "Clay Demo 4", "year": "2026", "medium": "Drawing on paper, A4" },
-        { "filename": "clay-demo-5.jpg", "title": "Clay Demo 5", "year": "2026", "medium": "Drawing on paper, A4" },
-        { "filename": "clay-demo-6.jpg", "title": "Clay Demo 6", "year": "2026", "medium": "Drawing on paper, A4" },
-        { "filename": "cognition-1.jpg", "title": "Cognition 1", "year": "2026", "medium": "Drawing on paper, A4" },
-        { "filename": "cognition-2.jpg", "title": "Cognition 2", "year": "2026", "medium": "Drawing on paper, A4" },
-        { "filename": "community-decline-and-humiliation.jpg", "title": "Community Decline and Humiliation", "year": "2026", "medium": "Drawing on paper, A4" },
-        { "filename": "delirium.jpg", "title": "Delirium", "year": "2026", "medium": "Drawing on paper, A4" },
-        { "filename": "discovery.jpg", "title": "Discovery", "year": "2026", "medium": "Drawing on paper, A4" },
-        { "filename": "disgrace.jpg", "title": "Disgrace", "year": "2026", "medium": "Drawing on paper, A4" },
-        { "filename": "doctor-1.jpg", "title": "Doctor 1", "year": "2026", "medium": "Drawing on paper, A4" },
-        { "filename": "doctor-2.jpg", "title": "Doctor 2", "year": "2026", "medium": "Drawing on paper, A4" },
-        { "filename": "doctor-3.jpg", "title": "Doctor 3", "year": "2026", "medium": "Drawing on paper, A4" },
-        { "filename": "dorkmunder.jpg", "title": "Dorkmunder", "year": "2026", "medium": "Drawing on paper, A4" },
-        { "filename": "emblem.jpg", "title": "Emblem", "year": "2026", "medium": "Drawing on paper, A4" },
-        { "filename": "fool.jpg", "title": "Fool", "year": "2026", "medium": "Drawing on paper, A4" },
-        { "filename": "frond.jpg", "title": "Frond", "year": "2026", "medium": "Drawing on paper, A4" },
-        { "filename": "gossipers.jpg", "title": "Gossipers", "year": "2026", "medium": "Drawing on paper, A4" },
-        { "filename": "laws-of-earth-1.jpg", "title": "Laws of Earth 1", "year": "2026", "medium": "Drawing on paper, A4" },
-        { "filename": "laws-of-earth-2.jpg", "title": "Laws of Earth 2", "year": "2026", "medium": "Drawing on paper, A4" },
-        { "filename": "laws-of-earth-3.jpg", "title": "Laws of Earth 3", "year": "2026", "medium": "Drawing on paper, A4" },
-        { "filename": "laws-of-earth-4.jpg", "title": "Laws of Earth 4", "year": "2026", "medium": "Drawing on paper, A4" },
-        { "filename": "phantosmia.jpg", "title": "Phantosmia", "year": "2026", "medium": "Drawing on paper, A4" },
-        { "filename": "puzzle-1.jpg", "title": "Puzzle 1", "year": "2026", "medium": "Drawing on paper, A4" },
-        { "filename": "puzzle-2.jpg", "title": "Puzzle 2", "year": "2026", "medium": "Drawing on paper, A4" },
-        { "filename": "schoolyard-1.jpg", "title": "Schoolyard 1", "year": "2026", "medium": "Drawing on paper, A4" },
-        { "filename": "schoolyard-2.jpg", "title": "Schoolyard 2", "year": "2026", "medium": "Drawing on paper, A4" },
-        { "filename": "self-portrait.jpg", "title": "Self Portrait", "year": "2026", "medium": "Drawing on paper, A4" },
-        { "filename": "sequence.jpg", "title": "Sequence", "year": "2026", "medium": "Drawing on paper, A4" },
-        { "filename": "sequence-2.jpg", "title": "Sequence 2", "year": "2026", "medium": "Drawing on paper, A4" },
-        { "filename": "sequence-3.jpg", "title": "Sequence 3", "year": "2026", "medium": "Drawing on paper, A4" },
-        { "filename": "sequence-4.jpg", "title": "Sequence 4", "year": "2026", "medium": "Drawing on paper, A4" },
-        { "filename": "spirit-of-the-dragon-horse.jpg", "title": "Spirit of the Dragon Horse", "year": "2026", "medium": "Drawing on paper, A4" },
-        { "filename": "toothache-1.jpg", "title": "Toothache 1", "year": "2026", "medium": "Drawing on paper, A4" },
-        { "filename": "toothache-2.jpg", "title": "Toothache 2", "year": "2026", "medium": "Drawing on paper, A4" },
-        { "filename": "triple-bush.jpg", "title": "Triple Bush", "year": "2026", "medium": "Drawing on paper, A4" },
-        { "filename": "undistinguished.jpg", "title": "Undistinguished", "year": "2026", "medium": "Drawing on paper, A4" },
-        { "filename": "volute.jpg", "title": "Volute", "year": "2026", "medium": "Drawing on paper, A4" },
-        { "filename": "being-clever.jpg", "title": "Being Clever", "year": "2026", "medium": "Drawing on paper, A3" },
-        { "filename": "gnawers.jpg", "title": "Gnawers", "year": "2026", "medium": "Drawing on paper, A3" },
-        { "filename": "hemidemisemiquaver.jpg", "title": "Hemidemisemiquaver", "year": "2026", "medium": "Drawing on paper, A3" },
-        { "filename": "in-concept-in-practice.jpg", "title": "In Concept in Practice", "year": "2026", "medium": "Drawing on paper, A3" },
-        { "filename": "iteration.jpg", "title": "Iteration", "year": "2026", "medium": "Drawing on paper, A3" },
-        { "filename": "mellifluence.jpg", "title": "Mellifluence", "year": "2026", "medium": "Drawing on paper, A3" },
-        { "filename": "mounds.jpg", "title": "Mounds", "year": "2026", "medium": "Drawing on paper, A3" },
-        { "filename": "organs.jpg", "title": "Organs", "year": "2026", "medium": "Drawing on paper, A3" },
-        { "filename": "saigon-silver.jpg", "title": "Saigon Silver", "year": "2026", "medium": "Drawing on paper, A3" },
-        { "filename": "sunrise-1.jpg", "title": "Sunrise 1", "year": "2026", "medium": "Drawing on paper, A3" },
-        { "filename": "sunrise-2.jpg", "title": "Sunrise 2", "year": "2026", "medium": "Drawing on paper, A3" },
-        { "filename": "wordless.jpg", "title": "Wordless", "year": "2026", "medium": "Drawing on paper, A3" }
+      "cover": "nacre",
+      "works": [
+        {
+          "slug": "nacre",
+          "title": "Nacre",
+          "year": "2026",
+          "medium": "Drawing on paper, A4",
+          "dimensions": "",
+          "availability": "",
+          "files": [{ "file": "nacre.jpg", "role": "full" }]
+        },
+        {
+          "slug": "cake",
+          "title": "Cake",
+          "year": "2026",
+          "medium": "Drawing on paper, A4",
+          "dimensions": "",
+          "availability": "",
+          "files": [{ "file": "cake.jpg", "role": "full" }]
+        },
+        {
+          "slug": "asininity",
+          "title": "Asininity",
+          "year": "2026",
+          "medium": "Drawing on paper, A4",
+          "dimensions": "",
+          "availability": "",
+          "files": [{ "file": "asininity.jpg", "role": "full" }]
+        },
+        {
+          "slug": "blast-1",
+          "title": "Blast 1",
+          "year": "2026",
+          "medium": "Drawing on paper, A4",
+          "dimensions": "",
+          "availability": "",
+          "files": [{ "file": "blast-1.jpg", "role": "full" }]
+        },
+        {
+          "slug": "blast-2",
+          "title": "Blast 2",
+          "year": "2026",
+          "medium": "Drawing on paper, A4",
+          "dimensions": "",
+          "availability": "",
+          "files": [{ "file": "blast-2.jpg", "role": "full" }]
+        },
+        {
+          "slug": "blast-3",
+          "title": "Blast 3",
+          "year": "2026",
+          "medium": "Drawing on paper, A4",
+          "dimensions": "",
+          "availability": "",
+          "files": [{ "file": "blast-3.jpg", "role": "full" }]
+        },
+        {
+          "slug": "brain-1",
+          "title": "Brain 1",
+          "year": "2026",
+          "medium": "Drawing on paper, A4",
+          "dimensions": "",
+          "availability": "",
+          "files": [{ "file": "brain-1.jpg", "role": "full" }]
+        },
+        {
+          "slug": "clay-demo-1",
+          "title": "Clay Demo 1",
+          "year": "2026",
+          "medium": "Drawing on paper, A4",
+          "dimensions": "",
+          "availability": "",
+          "files": [{ "file": "clay-demo-1.jpg", "role": "full" }]
+        },
+        {
+          "slug": "clay-demo-2",
+          "title": "Clay Demo 2",
+          "year": "2026",
+          "medium": "Drawing on paper, A4",
+          "dimensions": "",
+          "availability": "",
+          "files": [{ "file": "clay-demo-2.jpg", "role": "full" }]
+        },
+        {
+          "slug": "clay-demo-3",
+          "title": "Clay Demo 3",
+          "year": "2026",
+          "medium": "Drawing on paper, A4",
+          "dimensions": "",
+          "availability": "",
+          "files": [{ "file": "clay-demo-3.jpg", "role": "full" }]
+        },
+        {
+          "slug": "clay-demo-4",
+          "title": "Clay Demo 4",
+          "year": "2026",
+          "medium": "Drawing on paper, A4",
+          "dimensions": "",
+          "availability": "",
+          "files": [{ "file": "clay-demo-4.jpg", "role": "full" }]
+        },
+        {
+          "slug": "clay-demo-5",
+          "title": "Clay Demo 5",
+          "year": "2026",
+          "medium": "Drawing on paper, A4",
+          "dimensions": "",
+          "availability": "",
+          "files": [{ "file": "clay-demo-5.jpg", "role": "full" }]
+        },
+        {
+          "slug": "clay-demo-6",
+          "title": "Clay Demo 6",
+          "year": "2026",
+          "medium": "Drawing on paper, A4",
+          "dimensions": "",
+          "availability": "",
+          "files": [{ "file": "clay-demo-6.jpg", "role": "full" }]
+        },
+        {
+          "slug": "cognition-1",
+          "title": "Cognition 1",
+          "year": "2026",
+          "medium": "Drawing on paper, A4",
+          "dimensions": "",
+          "availability": "",
+          "files": [{ "file": "cognition-1.jpg", "role": "full" }]
+        },
+        {
+          "slug": "cognition-2",
+          "title": "Cognition 2",
+          "year": "2026",
+          "medium": "Drawing on paper, A4",
+          "dimensions": "",
+          "availability": "",
+          "files": [{ "file": "cognition-2.jpg", "role": "full" }]
+        },
+        {
+          "slug": "community-decline-and-humiliation",
+          "title": "Community Decline and Humiliation",
+          "year": "2026",
+          "medium": "Drawing on paper, A4",
+          "dimensions": "",
+          "availability": "",
+          "files": [{ "file": "community-decline-and-humiliation.jpg", "role": "full" }]
+        },
+        {
+          "slug": "delirium",
+          "title": "Delirium",
+          "year": "2026",
+          "medium": "Drawing on paper, A4",
+          "dimensions": "",
+          "availability": "",
+          "files": [{ "file": "delirium.jpg", "role": "full" }]
+        },
+        {
+          "slug": "discovery",
+          "title": "Discovery",
+          "year": "2026",
+          "medium": "Drawing on paper, A4",
+          "dimensions": "",
+          "availability": "",
+          "files": [{ "file": "discovery.jpg", "role": "full" }]
+        },
+        {
+          "slug": "disgrace",
+          "title": "Disgrace",
+          "year": "2026",
+          "medium": "Drawing on paper, A4",
+          "dimensions": "",
+          "availability": "",
+          "files": [{ "file": "disgrace.jpg", "role": "full" }]
+        },
+        {
+          "slug": "doctor-1",
+          "title": "Doctor 1",
+          "year": "2026",
+          "medium": "Drawing on paper, A4",
+          "dimensions": "",
+          "availability": "",
+          "files": [{ "file": "doctor-1.jpg", "role": "full" }]
+        },
+        {
+          "slug": "doctor-2",
+          "title": "Doctor 2",
+          "year": "2026",
+          "medium": "Drawing on paper, A4",
+          "dimensions": "",
+          "availability": "",
+          "files": [{ "file": "doctor-2.jpg", "role": "full" }]
+        },
+        {
+          "slug": "doctor-3",
+          "title": "Doctor 3",
+          "year": "2026",
+          "medium": "Drawing on paper, A4",
+          "dimensions": "",
+          "availability": "",
+          "files": [{ "file": "doctor-3.jpg", "role": "full" }]
+        },
+        {
+          "slug": "dorkmunder",
+          "title": "Dorkmunder",
+          "year": "2026",
+          "medium": "Drawing on paper, A4",
+          "dimensions": "",
+          "availability": "",
+          "files": [{ "file": "dorkmunder.jpg", "role": "full" }]
+        },
+        {
+          "slug": "emblem",
+          "title": "Emblem",
+          "year": "2026",
+          "medium": "Drawing on paper, A4",
+          "dimensions": "",
+          "availability": "",
+          "files": [{ "file": "emblem.jpg", "role": "full" }]
+        },
+        {
+          "slug": "fool",
+          "title": "Fool",
+          "year": "2026",
+          "medium": "Drawing on paper, A4",
+          "dimensions": "",
+          "availability": "",
+          "files": [{ "file": "fool.jpg", "role": "full" }]
+        },
+        {
+          "slug": "frond",
+          "title": "Frond",
+          "year": "2026",
+          "medium": "Drawing on paper, A4",
+          "dimensions": "",
+          "availability": "",
+          "files": [{ "file": "frond.jpg", "role": "full" }]
+        },
+        {
+          "slug": "gossipers",
+          "title": "Gossipers",
+          "year": "2026",
+          "medium": "Drawing on paper, A4",
+          "dimensions": "",
+          "availability": "",
+          "files": [{ "file": "gossipers.jpg", "role": "full" }]
+        },
+        {
+          "slug": "laws-of-earth-1",
+          "title": "Laws of Earth 1",
+          "year": "2026",
+          "medium": "Drawing on paper, A4",
+          "dimensions": "",
+          "availability": "",
+          "files": [{ "file": "laws-of-earth-1.jpg", "role": "full" }]
+        },
+        {
+          "slug": "laws-of-earth-2",
+          "title": "Laws of Earth 2",
+          "year": "2026",
+          "medium": "Drawing on paper, A4",
+          "dimensions": "",
+          "availability": "",
+          "files": [{ "file": "laws-of-earth-2.jpg", "role": "full" }]
+        },
+        {
+          "slug": "laws-of-earth-3",
+          "title": "Laws of Earth 3",
+          "year": "2026",
+          "medium": "Drawing on paper, A4",
+          "dimensions": "",
+          "availability": "",
+          "files": [{ "file": "laws-of-earth-3.jpg", "role": "full" }]
+        },
+        {
+          "slug": "laws-of-earth-4",
+          "title": "Laws of Earth 4",
+          "year": "2026",
+          "medium": "Drawing on paper, A4",
+          "dimensions": "",
+          "availability": "",
+          "files": [{ "file": "laws-of-earth-4.jpg", "role": "full" }]
+        },
+        {
+          "slug": "phantosmia",
+          "title": "Phantosmia",
+          "year": "2026",
+          "medium": "Drawing on paper, A4",
+          "dimensions": "",
+          "availability": "",
+          "files": [{ "file": "phantosmia.jpg", "role": "full" }]
+        },
+        {
+          "slug": "puzzle-1",
+          "title": "Puzzle 1",
+          "year": "2026",
+          "medium": "Drawing on paper, A4",
+          "dimensions": "",
+          "availability": "",
+          "files": [{ "file": "puzzle-1.jpg", "role": "full" }]
+        },
+        {
+          "slug": "puzzle-2",
+          "title": "Puzzle 2",
+          "year": "2026",
+          "medium": "Drawing on paper, A4",
+          "dimensions": "",
+          "availability": "",
+          "files": [{ "file": "puzzle-2.jpg", "role": "full" }]
+        },
+        {
+          "slug": "schoolyard-1",
+          "title": "Schoolyard 1",
+          "year": "2026",
+          "medium": "Drawing on paper, A4",
+          "dimensions": "",
+          "availability": "",
+          "files": [{ "file": "schoolyard-1.jpg", "role": "full" }]
+        },
+        {
+          "slug": "schoolyard-2",
+          "title": "Schoolyard 2",
+          "year": "2026",
+          "medium": "Drawing on paper, A4",
+          "dimensions": "",
+          "availability": "",
+          "files": [{ "file": "schoolyard-2.jpg", "role": "full" }]
+        },
+        {
+          "slug": "self-portrait",
+          "title": "Self Portrait",
+          "year": "2026",
+          "medium": "Drawing on paper, A4",
+          "dimensions": "",
+          "availability": "",
+          "files": [{ "file": "self-portrait.jpg", "role": "full" }]
+        },
+        {
+          "slug": "sequence",
+          "title": "Sequence",
+          "year": "2026",
+          "medium": "Drawing on paper, A4",
+          "dimensions": "",
+          "availability": "",
+          "files": [{ "file": "sequence.jpg", "role": "full" }]
+        },
+        {
+          "slug": "sequence-2",
+          "title": "Sequence 2",
+          "year": "2026",
+          "medium": "Drawing on paper, A4",
+          "dimensions": "",
+          "availability": "",
+          "files": [{ "file": "sequence-2.jpg", "role": "full" }]
+        },
+        {
+          "slug": "sequence-3",
+          "title": "Sequence 3",
+          "year": "2026",
+          "medium": "Drawing on paper, A4",
+          "dimensions": "",
+          "availability": "",
+          "files": [{ "file": "sequence-3.jpg", "role": "full" }]
+        },
+        {
+          "slug": "sequence-4",
+          "title": "Sequence 4",
+          "year": "2026",
+          "medium": "Drawing on paper, A4",
+          "dimensions": "",
+          "availability": "",
+          "files": [{ "file": "sequence-4.jpg", "role": "full" }]
+        },
+        {
+          "slug": "spirit-of-the-dragon-horse",
+          "title": "Spirit of the Dragon Horse",
+          "year": "2026",
+          "medium": "Drawing on paper, A4",
+          "dimensions": "",
+          "availability": "",
+          "files": [{ "file": "spirit-of-the-dragon-horse.jpg", "role": "full" }]
+        },
+        {
+          "slug": "toothache-1",
+          "title": "Toothache 1",
+          "year": "2026",
+          "medium": "Drawing on paper, A4",
+          "dimensions": "",
+          "availability": "",
+          "files": [{ "file": "toothache-1.jpg", "role": "full" }]
+        },
+        {
+          "slug": "toothache-2",
+          "title": "Toothache 2",
+          "year": "2026",
+          "medium": "Drawing on paper, A4",
+          "dimensions": "",
+          "availability": "",
+          "files": [{ "file": "toothache-2.jpg", "role": "full" }]
+        },
+        {
+          "slug": "triple-bush",
+          "title": "Triple Bush",
+          "year": "2026",
+          "medium": "Drawing on paper, A4",
+          "dimensions": "",
+          "availability": "",
+          "files": [{ "file": "triple-bush.jpg", "role": "full" }]
+        },
+        {
+          "slug": "undistinguished",
+          "title": "Undistinguished",
+          "year": "2026",
+          "medium": "Drawing on paper, A4",
+          "dimensions": "",
+          "availability": "",
+          "files": [{ "file": "undistinguished.jpg", "role": "full" }]
+        },
+        {
+          "slug": "volute",
+          "title": "Volute",
+          "year": "2026",
+          "medium": "Drawing on paper, A4",
+          "dimensions": "",
+          "availability": "",
+          "files": [{ "file": "volute.jpg", "role": "full" }]
+        },
+        {
+          "slug": "being-clever",
+          "title": "Being Clever",
+          "year": "2026",
+          "medium": "Drawing on paper, A3",
+          "dimensions": "",
+          "availability": "",
+          "files": [{ "file": "being-clever.jpg", "role": "full" }]
+        },
+        {
+          "slug": "gnawers",
+          "title": "Gnawers",
+          "year": "2026",
+          "medium": "Drawing on paper, A3",
+          "dimensions": "",
+          "availability": "",
+          "files": [{ "file": "gnawers.jpg", "role": "full" }]
+        },
+        {
+          "slug": "hemidemisemiquaver",
+          "title": "Hemidemisemiquaver",
+          "year": "2026",
+          "medium": "Drawing on paper, A3",
+          "dimensions": "",
+          "availability": "",
+          "files": [{ "file": "hemidemisemiquaver.jpg", "role": "full" }]
+        },
+        {
+          "slug": "in-concept-in-practice",
+          "title": "In Concept in Practice",
+          "year": "2026",
+          "medium": "Drawing on paper, A3",
+          "dimensions": "",
+          "availability": "",
+          "files": [{ "file": "in-concept-in-practice.jpg", "role": "full" }]
+        },
+        {
+          "slug": "iteration",
+          "title": "Iteration",
+          "year": "2026",
+          "medium": "Drawing on paper, A3",
+          "dimensions": "",
+          "availability": "",
+          "files": [{ "file": "iteration.jpg", "role": "full" }]
+        },
+        {
+          "slug": "mellifluence",
+          "title": "Mellifluence",
+          "year": "2026",
+          "medium": "Drawing on paper, A3",
+          "dimensions": "",
+          "availability": "",
+          "files": [{ "file": "mellifluence.jpg", "role": "full" }]
+        },
+        {
+          "slug": "mounds",
+          "title": "Mounds",
+          "year": "2026",
+          "medium": "Drawing on paper, A3",
+          "dimensions": "",
+          "availability": "",
+          "files": [{ "file": "mounds.jpg", "role": "full" }]
+        },
+        {
+          "slug": "organs",
+          "title": "Organs",
+          "year": "2026",
+          "medium": "Drawing on paper, A3",
+          "dimensions": "",
+          "availability": "",
+          "files": [{ "file": "organs.jpg", "role": "full" }]
+        },
+        {
+          "slug": "saigon-silver",
+          "title": "Saigon Silver",
+          "year": "2026",
+          "medium": "Drawing on paper, A3",
+          "dimensions": "",
+          "availability": "",
+          "files": [{ "file": "saigon-silver.jpg", "role": "full" }]
+        },
+        {
+          "slug": "sunrise-1",
+          "title": "Sunrise 1",
+          "year": "2026",
+          "medium": "Drawing on paper, A3",
+          "dimensions": "",
+          "availability": "",
+          "files": [{ "file": "sunrise-1.jpg", "role": "full" }]
+        },
+        {
+          "slug": "sunrise-2",
+          "title": "Sunrise 2",
+          "year": "2026",
+          "medium": "Drawing on paper, A3",
+          "dimensions": "",
+          "availability": "",
+          "files": [{ "file": "sunrise-2.jpg", "role": "full" }]
+        },
+        {
+          "slug": "wordless",
+          "title": "Wordless",
+          "year": "2026",
+          "medium": "Drawing on paper, A3",
+          "dimensions": "",
+          "availability": "",
+          "files": [{ "file": "wordless.jpg", "role": "full" }]
+        }
       ]
     }
   ]

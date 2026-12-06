@@ -1,0 +1,21 @@
+{
+  "_readme": "kinds map a data file to an R2 bucket. publicBase is the public URL of that bucket (an r2.dev address today; replace with a custom domain such as img.walther.website once one is attached, then rebuild).",
+  "kinds": {
+    "paintings": {
+      "data": "../paintings-data.json",
+      "bucket": "100-paintings",
+      "prefix": "paintings",
+      "publicBase": "https://pub-c7202c315ad94697823c64022db4c1fd.r2.dev",
+      "legacyBase": "https://pub-c7202c315ad94697823c64022db4c1fd.r2.dev/"
+    },
+    "drawings": {
+      "data": "../drawings-data.json",
+      "bucket": "site-general",
+      "prefix": "drawings",
+      "publicBase": "https://pub-1a24c863e9654cf59be6136420ba1770.r2.dev",
+      "legacyBase": "https://pub-1a24c863e9654cf59be6136420ba1770.r2.dev/drawings/"
+    }
+  },
+  "widths": [480, 960, 1600, 2400],
+  "jpegWidths": [960, 1600]
+}
