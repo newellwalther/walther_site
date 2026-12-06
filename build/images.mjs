@@ -72,9 +72,16 @@ async function processEntry(kind, series, work, entry, detailIdx) {
     else p = p.jpeg({ quality: 80, mozjpeg: true });
     await p.toFile(out);
   }
+  // Link-preview image (Open Graph): 1200x630, artwork on white, never cropped.
+  const ogOut = path.join(outDir, `${src.stem}-og-${hash}.jpg`);
+  if (entry.role === 'full' && (!fs.existsSync(ogOut) || force)) {
+    await sharp(buf).rotate().resize({ width: 1100, height: 560, fit: 'contain', background: '#ffffff' })
+      .extend({ top: 35, bottom: 35, left: 50, right: 50, background: '#ffffff' })
+      .flatten({ background: '#ffffff' }).jpeg({ quality: 82, mozjpeg: true }).toFile(ogOut);
+  }
   const lq = await sharp(buf).rotate().resize({ width: 24 }).jpeg({ quality: 45 }).toBuffer();
   return { name: src.stem, role: entry.role, hash, width: W, height: H, widths, jpegWidths,
-    lqip: 'data:image/jpeg;base64,' + lq.toString('base64'), source: src.from };
+    og: entry.role === 'full', lqip: 'data:image/jpeg;base64,' + lq.toString('base64'), source: src.from };
 }
 
 async function pool(tasks, n) {

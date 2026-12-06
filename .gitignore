@@ -17,3 +17,4 @@ build/out/
 build/node_modules/
 masters/
 prototype/img/
+build/uploaded.json
