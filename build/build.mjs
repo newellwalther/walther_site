@@ -18,7 +18,9 @@ const fmt = (s, o) => s.replace(/\{(\w+)\}/g, (_, k) => o[k] ?? '');
 const write = (rel, html) => { const f = path.join(root, rel); fs.mkdirSync(path.dirname(f), { recursive: true }); fs.writeFileSync(f, html); };
 
 /* ---------- image helpers ---------- */
-function imgBase(kind) { const k = cfg.kinds[kind]; return `${k.publicBase}/${k.prefix}`; }
+// LOCAL_IMAGES=1 points image URLs at build/out (served by a local web server from the repo root) for previewing
+// images that are not uploaded yet. Never commit pages built this way.
+function imgBase(kind) { const k = cfg.kinds[kind]; return process.env.LOCAL_IMAGES ? `/build/out/${kind}` : `${k.publicBase}/${k.prefix}`; }
 function imgUrl(kind, series, work, im, w, ext) { return `${imgBase(kind)}/${series.slug}/${work.slug}/${im.name}-${w}-${im.hash}.${ext}`; }
 function ogUrl(kind, series, work) { const im = manifest[`${kind}/${series.slug}/${work.slug}`][0]; return `${imgBase(kind)}/${series.slug}/${work.slug}/${im.name}-og-${im.hash}.jpg`; }
 const srcset = (kind, series, work, im, ws, ext) => ws.map(w => `${imgUrl(kind, series, work, im, w, ext)} ${w}w`).join(', ');
@@ -34,8 +36,8 @@ function picture(kind, series, work, im, o) {
 
 /* ---------- page shell ---------- */
 const NAV = [['paintings', '/paintings/'], ['drawings', '/drawings/'], ['text', '/text.html'], ['exhibitions', '/exhibitions.html'], ['video', '/video.html'], ['press', '/press.html'], ['about', '/about.html'], ['contact', '/contact.html']];
-function shell({ title, desc, path: p, ogImage, current, body, scripts = '', preloadImg = '' }) {
-  const canon = SITE + p;
+function shell({ title, desc, path: p, canonicalPath, ogImage, current, body, scripts = '' }) {
+  const canon = SITE + (canonicalPath || p);
   const nav = NAV.map(([k, h]) => `<li><a href="${h}"${k === current ? ' aria-current="page"' : ''}>${esc(L.nav[k])}</a></li>`).join('');
   return `<!doctype html>
 <html lang="${lang.code}" dir="${lang.dir}">
@@ -49,7 +51,7 @@ function shell({ title, desc, path: p, ogImage, current, body, scripts = '', pre
 <meta property="og:site_name" content="${esc(L.siteName)}">
 <meta property="og:title" content="${esc(title)}">
 <meta property="og:description" content="${esc(desc)}">
-<meta property="og:url" content="${canon}">
+<meta property="og:url" content="${SITE + p}">
 <meta property="og:image" content="${ogImage}">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -80,11 +82,14 @@ ${scripts}</body>
 }
 const caption = w => [w.year, w.medium, w.dimensions].filter(Boolean).join(', ');
 const availLabel = w => L.availability[w.availability] || '';
-function marker(w) {
-  if (!w.availability) return '';
-  const lab = L.availability[w.availability]; const cls = w.availability === 'available' ? ' st-available' : '';
-  return `<span class="st${cls}">${w.availability === 'available' ? '&#9679; ' : ''}${esc(lab.toLowerCase())}</span>`;
+function marker(w, withViews) {
+  const parts = [];
+  if (w.availability) parts.push(`${w.availability === 'available' ? '&#9679; ' : ''}${esc(L.availability[w.availability].toLowerCase())}`);
+  if (withViews && w.files.length > 1) parts.push(esc(fmt(L.nViews, { n: w.files.length })));
+  if (!parts.length) return '';
+  return `<span class="st${w.availability === 'available' ? ' st-available' : ''}">${parts.join(' &middot; ')}</span>`;
 }
+const viewLabel = (w, k) => w.files[k].label || fmt(L.work.viewN, { n: k + 1 });
 
 /* ---------- pages ---------- */
 function seriesPath(kind, s) { return `/${kind}/${s.slug}/`; }
@@ -110,7 +115,7 @@ function viewerData(kind, s, works, mode) {
     mode, base: imgBase(kind) + '/' + s.slug, s: L.viewer,
     works: works.map(w => ({
       slug: w.slug, title: w.title, cap: caption(w), avail: availLabel(w), url: workPath(kind, s, w),
-      images: manifest[`${kind}/${s.slug}/${w.slug}`].map(im => ({ n: im.name, h: im.hash, w: im.width, hh: im.height, ws: im.widths, lq: im.lqip }))
+      images: manifest[`${kind}/${s.slug}/${w.slug}`].map((im, k) => ({ n: im.name, h: im.hash, w: im.width, hh: im.height, ws: im.widths, lq: im.lqip, l: w.files[k].label || '' }))
     }))
   }).replace(/</g, '\\u003c');
 }
@@ -120,7 +125,7 @@ function seriesPage(kind, s) {
   const cells = s.works.map((w, i) => {
     const im = manifest[`${kind}/${s.slug}/${w.slug}`][0];
     return `<li><a href="${workPath(kind, s, w)}" data-vw="${i}" data-i="${i}"><span class="mat">${picture(kind, s, w, im, { sizes: '(min-width:900px) 22vw, (min-width:560px) 30vw, 46vw', max: 960, alt: `${w.title}, ${w.year}`, eager: i < 4, high: i < 2 })}</span>` +
-      `<span class="cap"><em>${esc(w.title)}</em><br>${esc(caption(w))}${marker(w)}</span></a></li>`;
+      `<span class="cap"><em>${esc(w.title)}</em><br>${esc(caption(w))}${marker(w, true)}</span></a></li>`;
   }).join('\n');
   const cover = s.works.find(w => w.slug === s.cover) || s.works[0];
   const intro = s.description ? `<p class="intro">${esc(s.description)}</p>` : '';
@@ -134,25 +139,28 @@ ${intro}<ul class="grid">\n${cells}\n</ul></main>`,
   }));
 }
 
-function workPage(kind, s, w, i) {
+function workPage(kind, s, w, i, view = 0) {
   const K = L.kinds[kind], ims = manifest[`${kind}/${s.slug}/${w.slug}`];
   const prev = s.works[(i - 1 + s.works.length) % s.works.length], next = s.works[(i + 1) % s.works.length];
   const big = im => imgUrl(kind, s, w, im, im.jpegWidths[im.jpegWidths.length - 1], 'jpg');
-  const hero = ims[0];
-  const details = ims.slice(1).map((im, k) => `<figure><a href="${big(im)}" data-vw="${k + 1}">${picture(kind, s, w, im, { sizes: '(min-width:1200px) 1200px, 100vw', alt: `${w.title}, ${fmt(L.work.detailN, { n: k + 1 })}` })}</a><figcaption>${esc(fmt(L.work.detailN, { n: k + 1 }))}</figcaption></figure>`).join('\n');
+  const hero = ims[view], viewPath = workPath(kind, s, w) + (view ? `${view + 1}/` : '');
+  const others = ims.map((im, k) => k).filter(k => k !== view);
+  const views = others.map(k => `<figure><a href="${workPath(kind, s, w)}${k ? `${k + 1}/` : ''}" data-vw="${k}">${picture(kind, s, w, ims[k], { sizes: '(min-width:1200px) 1200px, 100vw', alt: `${w.title}, ${viewLabel(w, k)}` })}</a><figcaption>${esc(viewLabel(w, k))}</figcaption></figure>`).join('\n');
   const subject = encodeURIComponent(fmt(L.work.inquirySubject, { title: w.title, year: w.year }));
   const dims = w.dimensions ? ', ' + w.dimensions : '';
   const desc = fmt(L.work.descTemplate, { title: w.title, year: w.year, medium: w.medium, dims, series: s.title });
   const lines = [w.year, w.medium, w.dimensions].filter(Boolean).map(esc).join('<br>');
-  write(`${kind}/${s.slug}/${w.slug}/index.html`, shell({
-    title: `${w.title}, ${w.year} | ${s.title} | ${L.siteName}`, desc, path: workPath(kind, s, w), current: kind, ogImage: ogUrl(kind, s, w),
-    body: `<main id="main" class="work"><p class="crumb"><a href="/${kind}/">${esc(K.title)}</a> / <a href="${seriesPath(kind, s)}">${esc(s.title)}</a> / ${esc(w.title)}</p>
-<figure class="hero"><a href="${big(hero)}" data-vw="0">${picture(kind, s, w, hero, { sizes: '(min-width:1200px) 1200px, 100vw', alt: `${w.title}, ${w.year}`, eager: true, high: true })}</a></figure>
+  const heroLabel = ims.length > 1 ? `<figcaption class="hl">${w.files[view].label ? esc(w.files[view].label) + ' &middot; ' : ''}${view + 1} / ${ims.length}</figcaption>` : '';
+  write(viewPath.slice(1) + 'index.html', shell({
+    title: `${w.title}, ${w.year}${view ? ` (${viewLabel(w, view)})` : ''} | ${s.title} | ${L.siteName}`, desc, path: viewPath, canonicalPath: workPath(kind, s, w), current: kind,
+    ogImage: view ? `${imgBase(kind)}/${s.slug}/${w.slug}/${hero.name}-og-${hero.hash}.jpg` : ogUrl(kind, s, w),
+    body: `<main id="main" class="work"><p class="crumb"><a href="/${kind}/">${esc(K.title)}</a> / <a href="${seriesPath(kind, s)}">${esc(s.title)}</a> / ${view ? `<a href="${workPath(kind, s, w)}">${esc(w.title)}</a>` : esc(w.title)}</p>
+<figure class="hero"><a href="${big(hero)}" data-vw="${view}">${picture(kind, s, w, hero, { sizes: '(min-width:1200px) 1200px, 100vw', alt: `${w.title}, ${w.year}`, eager: true, high: true })}</a>${heroLabel}</figure>
 <div class="info"><h1>${esc(w.title)}</h1>
 <p class="cap2">${lines}<br>${esc(L.work.fromSeries)} <a href="${seriesPath(kind, s)}">${esc(s.title)}</a></p>
 ${w.availability ? `<p class="avail">${marker(w)}</p>` : ''}
 <p class="actions"><a href="mailto:andrewnewellwalther@gmail.com?subject=${subject}">${esc(L.work.inquire)}</a> <button type="button" class="needs-js" data-share>${esc(L.work.share)}</button> <button type="button" class="needs-js" data-copy>${esc(L.work.copy)}</button></p></div>
-${details ? `<section class="details" aria-label="${esc(L.work.details)}"><h2>${esc(L.work.details)}</h2>\n${details}</section>` : ''}
+${views ? `<section class="views" aria-label="${esc(L.work.views)}"><h2>${esc(L.work.views)}</h2>\n${views}</section>` : ''}
 <nav class="pn" aria-label="${esc(L.work.seriesNav)}"><a href="${workPath(kind, s, prev)}" rel="prev">&larr; ${esc(prev.title)}</a><a href="${seriesPath(kind, s)}">${esc(s.title)}</a><a href="${workPath(kind, s, next)}" rel="next">${esc(next.title)} &rarr;</a></nav></main>`,
     scripts: `<script type="application/json" id="viewer-data">${viewerData(kind, s, [w], 'work')}</script>\n<script src="/assets/viewer.js" defer></script>\n`
   }));
@@ -177,7 +185,7 @@ for (const [kind, k] of Object.entries(cfg.kinds)) {
   indexPage(kind, data); nPages++;
   for (const s of data.series) {
     seriesPage(kind, s); nPages++;
-    s.works.forEach((w, i) => { if (!manifest[`${kind}/${s.slug}/${w.slug}`]) throw new Error('no images in manifest for ' + w.slug); workPage(kind, s, w, i); nPages++; });
+    s.works.forEach((w, i) => { if (!manifest[`${kind}/${s.slug}/${w.slug}`]) throw new Error('no images in manifest for ' + w.slug); workPage(kind, s, w, i); nPages++; for (let v = 1; v < w.files.length; v++) { workPage(kind, s, w, i, v); nPages++; } });
   }
   stub(kind);
 }

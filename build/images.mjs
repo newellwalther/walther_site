@@ -2,7 +2,7 @@
 //
 // Where a work's source image comes from (first match wins):
 //   1. masters/<kind>/<series>/<work-slug>.<ext>              (full view)
-//      masters/<kind>/<series>/<work-slug>-detail-<n>.<ext>   (n-th detail shot, in JSON order)
+//      masters/<kind>/<series>/<work-slug>-<role>-<n>.<ext>   (n-th shot with that role, e.g. jackpot-detail-1.jpg, jackpot-view-1.jpg)
 //   2. the existing file on R2 (the "file" name in the JSON), cached in build/cache/
 // To swap in new photos: drop them into masters/ named by slug, then run `npm run images`.
 //
@@ -31,7 +31,7 @@ function widthsFor(srcW, list) {
 }
 
 async function sourceFor(kind, series, work, entry, detailIdx) {
-  const stem = entry.role === 'detail' ? `${work.slug}-detail-${detailIdx}` : work.slug;
+  const stem = entry.role === 'full' ? work.slug : `${work.slug}-${entry.role}-${detailIdx}`;
   const dir = path.join(root, 'masters', kind, series.slug);
   for (const e of EXT) for (const E of [e, e.toUpperCase()]) {
     const p = path.join(dir, `${stem}.${E}`);
@@ -74,14 +74,14 @@ async function processEntry(kind, series, work, entry, detailIdx) {
   }
   // Link-preview image (Open Graph): 1200x630, artwork on white, never cropped.
   const ogOut = path.join(outDir, `${src.stem}-og-${hash}.jpg`);
-  if (entry.role === 'full' && (!fs.existsSync(ogOut) || force)) {
+  if (!fs.existsSync(ogOut) || force) {
     await sharp(buf).rotate().resize({ width: 1100, height: 560, fit: 'contain', background: '#ffffff' })
       .extend({ top: 35, bottom: 35, left: 50, right: 50, background: '#ffffff' })
       .flatten({ background: '#ffffff' }).jpeg({ quality: 82, mozjpeg: true }).toFile(ogOut);
   }
   const lq = await sharp(buf).rotate().resize({ width: 24 }).jpeg({ quality: 45 }).toBuffer();
   return { name: src.stem, role: entry.role, hash, width: W, height: H, widths, jpegWidths,
-    og: entry.role === 'full', lqip: 'data:image/jpeg;base64,' + lq.toString('base64'), source: src.from };
+    og: true, lqip: 'data:image/jpeg;base64,' + lq.toString('base64'), source: src.from };
 }
 
 async function pool(tasks, n) {
@@ -99,8 +99,8 @@ for (const [kind, k] of Object.entries(cfg.kinds)) {
     for (const work of series.works) {
       total++;
       tasks.push(async () => {
-        let d = 0; const images = [];
-        for (const entry of work.files) images.push(await processEntry(kind, series, work, entry, entry.role === 'detail' ? ++d : 0));
+        const n = {}; const images = [];
+        for (const entry of work.files) { n[entry.role] = (n[entry.role] || 0) + 1; images.push(await processEntry(kind, series, work, entry, n[entry.role])); }
         manifest[`${kind}/${series.slug}/${work.slug}`] = images;
         process.stdout.write(`\r${++done}/${total} ${series.slug}/${work.slug}                    `);
       });

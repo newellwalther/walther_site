@@ -13,7 +13,7 @@
 
   /* ---------- data ---------- */
   var slides = [];
-  D.works.forEach(function (w, wi) { w.images.forEach(function (im, ii) { slides.push({ w: w, wi: wi, im: im, ii: ii, n: w.images.length }); }); });
+  D.works.forEach(function (w, wi) { w.images.forEach(function (im, ii) { slides.push({ w: w, wi: wi, im: im, ii: ii, n: w.images.length, url: w.url + (ii ? (ii + 1) + '/' : '') }); }); });
   if (!slides.length) return;
   function imgUrl(s, width) { var im = s.im; return D.base + '/' + s.w.slug + '/' + im.n + '-' + width + '-' + im.h + '.webp'; }
   function pick(im, cssW) {
@@ -32,12 +32,12 @@
     '<div class="vw-ui vw-count" aria-live="polite"></div>' +
     '<button type="button" class="vw-ui vw-x"></button>' +
     '<button type="button" class="vw-ui vw-prev"></button><button type="button" class="vw-ui vw-next"></button>' +
-    '<div class="vw-cap"><div class="vw-t"><em></em><br><span class="c"></span></div>' +
-    '<div class="vw-links"><span class="vw-sub"></span><button type="button" class="z"></button><a class="more"></a></div></div>';
+    '<div class="vw-cap"><div class="vw-t"><em></em><br><span class="c"></span><br><span class="vw-sub"></span><div class="vw-views" role="group"></div></div>' +
+    '<div class="vw-links"><button type="button" class="z"></button><a class="more"></a></div></div>';
   document.body.appendChild(el);
   var bg = el.querySelector('.vw-bg'), stage = el.querySelector('.vw-stage'), track = el.querySelector('.vw-track');
   var bX = el.querySelector('.vw-x'), bP = el.querySelector('.vw-prev'), bN = el.querySelector('.vw-next'), bZ = el.querySelector('.z');
-  var more = el.querySelector('.more'), count = el.querySelector('.vw-count'), sub = el.querySelector('.vw-sub'), linksBox = el.querySelector('.vw-links');
+  var more = el.querySelector('.more'), count = el.querySelector('.vw-count'), sub = el.querySelector('.vw-sub'), viewsBox = el.querySelector('.vw-views'), thumbsFor = -1;
   bX.textContent = S.close; bX.setAttribute('aria-label', S.close);
   bP.textContent = '←'; bP.setAttribute('aria-label', S.prev);
   bZ.textContent = S.zoom; bZ.setAttribute('aria-label', S.zoom);
@@ -81,7 +81,8 @@
     var s = slides[cur], w = s.w;
     el.querySelector('em').textContent = w.title; el.querySelector('.c').textContent = w.cap + (w.avail ? '. ' + w.avail : '');
     count.textContent = D.works.length > 1 ? (s.wi + 1) + ' / ' + D.works.length : '';
-    sub.textContent = s.n > 1 ? (s.ii + 1) + ' / ' + s.n : '';
+    sub.textContent = [s.n > 1 ? (s.ii + 1) + ' / ' + s.n : '', s.im.l].filter(Boolean).join('   ');
+    buildThumbs(s);
     more.href = w.url; bN.textContent = cur === slides.length - 1 && slides.length > 1 ? S.start : '→';
     bN.setAttribute('aria-label', cur === slides.length - 1 ? S.start : S.next);
     bP.style.display = bN.style.display = slides.length > 1 ? '' : 'none';
@@ -89,6 +90,22 @@
     stage.classList.toggle('zoomed', z.s > 1);
     bZ.setAttribute('aria-pressed', z.s > 1 ? 'true' : 'false');
   }
+
+  function buildThumbs(s) {
+    if (thumbsFor !== s.wi) {
+      thumbsFor = s.wi; viewsBox.textContent = '';
+      if (s.n > 1) slides.forEach(function (t, k) {
+        if (t.wi !== s.wi) return;
+        var b = document.createElement('button'), im = document.createElement('img');
+        b.type = 'button'; b.setAttribute('aria-label', S.view + ' ' + (t.ii + 1) + (t.im.l ? ', ' + t.im.l : ''));
+        im.alt = ''; im.src = imgUrl(t, t.im.ws[0]); b.appendChild(im); b.setAttribute('data-k', k);
+        b.addEventListener('click', function () { jump(k); });
+        viewsBox.appendChild(b);
+      });
+    }
+    [].forEach.call(viewsBox.children, function (b) { b.setAttribute('aria-current', +b.getAttribute('data-k') === cur ? 'true' : 'false'); });
+  }
+  function jump(k) { if (k === cur || busy) return; cur = k; resetZoom(0); populate(); sync(false); showUI(true); }
 
   /* ---------- transforms ---------- */
   function tf(node, x, y, k, dur) {
@@ -139,22 +156,19 @@
   }
 
   /* ---------- history ---------- */
-  function urlFor(s) {
-    if (D.mode === 'series') return s.w.url + (s.ii ? '?image=' + (s.ii + 1) : '');
-    return location.pathname + location.search + '#view' + (s.ii + 1);
-  }
+  var basePath = location.pathname;
+  function urlFor(s) { return s.url; }
   function sync(push) {
     var u = urlFor(slides[cur]);
     if (push) { history.pushState({ vw: 1 }, '', u); pushed = true; } else if (pushed) history.replaceState({ vw: 1 }, '', u);
   }
   function fromLocation() {
-    if (D.mode !== 'series') return -1;
-    var p = location.pathname, q = /[?&]image=(\d+)/.exec(location.search), n = q ? +q[1] - 1 : 0;
-    for (var i = 0; i < slides.length; i++) if (slides[i].w.url === p && slides[i].ii === n) return i;
+    if (location.pathname === basePath) return -1;
+    for (var i = 0; i < slides.length; i++) if (slides[i].url === location.pathname) return i;
     return -1;
   }
   window.addEventListener('popstate', function () {
-    var i = D.mode === 'series' ? fromLocation() : (/#view(\d+)/.test(location.hash) ? slides.indexOf(slides.filter(function (s) { return s.wi === 0 && s.ii === +RegExp.$1 - 1; })[0]) : -1);
+    var i = fromLocation();
     if (i >= 0) { if (!open) show(i, null, true); else if (i !== cur) { cur = i; resetZoom(0); populate(); } }
     else if (open) { pushed = false; hide(true); }
   });

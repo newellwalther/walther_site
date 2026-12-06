@@ -14,10 +14,19 @@
     "main": "Main",
     "skip": "Skip to content"
   },
-  "footer": { "location": "Ho Chi Minh City", "comic": "Manhattan Art Comic" },
+  "footer": {
+    "location": "Ho Chi Minh City",
+    "comic": "Manhattan Art Comic"
+  },
   "kinds": {
-    "paintings": { "title": "Paintings", "desc": "Oil paintings by Andrew Newell Walther, an artist from Alaska living in Ho Chi Minh City." },
-    "drawings": { "title": "Drawings", "desc": "Drawings by Andrew Newell Walther, an artist from Alaska living in Ho Chi Minh City." }
+    "paintings": {
+      "title": "Paintings",
+      "desc": "Oil paintings by Andrew Newell Walther, an artist from Alaska living in Ho Chi Minh City."
+    },
+    "drawings": {
+      "title": "Drawings",
+      "desc": "Drawings by Andrew Newell Walther, an artist from Alaska living in Ho Chi Minh City."
+    }
   },
   "shown": "{n} shown",
   "worksCount": "{n} works",
@@ -33,11 +42,11 @@
     "share": "Share",
     "copy": "Copy link",
     "copied": "Copied",
-    "details": "Details",
-    "detailN": "Detail {n}",
     "fromSeries": "From",
     "seriesNav": "Series",
-    "descTemplate": "{title}, {year}. {medium}{dims}. From {series} by Andrew Newell Walther."
+    "descTemplate": "{title}, {year}. {medium}{dims}. From {series} by Andrew Newell Walther.",
+    "views": "Views",
+    "viewN": "View {n}"
   },
   "viewer": {
     "viewer": "Image viewer",
@@ -47,7 +56,11 @@
     "start": "Back to start",
     "zoom": "Zoom",
     "more": "More information / share",
-    "copied": "Copied"
+    "copied": "Copied",
+    "view": "View"
   },
-  "redirect": { "moved": "This page has moved to" }
+  "redirect": {
+    "moved": "This page has moved to"
+  },
+  "nViews": "{n} views"
 }
