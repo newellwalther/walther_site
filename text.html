@@ -1,221 +1,99 @@
-<!DOCTYPE html>
-<html lang="en">
+<!doctype html>
+<html lang="en" dir="ltr">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Text — Andrew Newell Walther</title>
-  <meta name="description" content="Text-based video works by Andrew Newell Walther — a dataset of tens of thousands of images of words and phrases">
-  <!-- Open Graph -->
-  <meta property="og:type" content="website">
-  <meta property="og:site_name" content="Andrew Newell Walther">
-  <meta property="og:title" content="Text-Based Work — Andrew Newell Walther">
-  <meta property="og:description" content="Text-based video works by Andrew Newell Walther — a dataset of tens of thousands of images of words and phrases">
-  <meta property="og:url" content="https://walther.website/text.html">
-  <meta property="og:image" content="https://walther.website/images/portrait-bw.png">
-  <!-- Twitter Card -->
-  <meta name="twitter:card" content="summary">
-  <meta name="twitter:site" content="@newellwalther">
-  <!-- Canonical -->
-  <link rel="canonical" href="https://walther.website/text.html">
-
-  <!-- Favicon -->
-  <link rel="icon" type="image/png" href="images/cheese-wedge.png">
-  
-  <link rel="stylesheet" href="style.css" />
-  
-  <!-- Google Analytics -->
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-6XGRYTSC23"></script>
-  <script>
-    window.dataLayer = window.dataLayer || [];
-    function gtag(){dataLayer.push(arguments);}
-    gtag('js', new Date());
-    gtag('config', 'G-6XGRYTSC23');
-  </script>
-  
-  <style>
-    /* Black background, white text */
-    body { background-color: #000; color: #fff; }
-    header, main, footer { background-color: #000; color: #fff; }
-    h1, h2, p, a { color: #fff; }
-    .menu-trigger { background-color: #fff; color: #000; border: 1px solid #fff; }
-    .menu-trigger:hover { background-color: #000; color: #fff; }
-    .dropdown { background-color: #fff; border: 1px solid #fff; }
-    .dropdown a { color: #000; }
-    .dropdown a:hover { background-color: #eee; }
-
-    #text-artwork-header {
-      width: 100%;
-      background-color: #000;
-      padding: 2rem 0;
-      margin-top: 3rem;
-      margin-bottom: 3rem;
-      display: flex;
-      justify-content: center;
-      align-items: center;
-      overflow: hidden;
-      min-height: 60px;
-    }
-    #text-artwork-header img {
-      width: 100%;
-      height: auto;
-      max-width: 100%;
-      display: block;
-      user-select: none;
-      -webkit-user-select: none;
-      -webkit-touch-callout: none;
-      pointer-events: none;
-      -webkit-user-drag: none;
-      -khtml-user-drag: none;
-      -moz-user-drag: none;
-      -o-user-drag: none;
-    }
-    @media (max-width: 768px) {
-      #text-artwork-header { padding: 1rem 0; margin-top: 2rem; margin-bottom: 2rem; min-height: 40px; }
-    }
-    main { max-width: 900px; margin: 0 auto; padding: 2rem 1rem; }
-    .video-section { margin-bottom: 4rem; }
-    .video-section h2 { font-size: 1.8rem; margin-bottom: 1rem; text-align: center; text-transform: uppercase; letter-spacing: 1px; }
-    .video-container {
-      position: relative;
-      padding-bottom: 56.25%;
-      height: 0;
-      overflow: hidden;
-      margin-bottom: 1.5rem;
-    }
-    .video-container iframe { position: absolute; top: 0; left: 0; width: 100%; height: 100%; border: 1px solid #666; }
-    .video-description { line-height: 1.8; text-align: left; margin: 0 auto; max-width: 700px; }
-    .video-description p { margin-bottom: 1rem; }
-    .videos-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 2rem; margin-top: 3rem; }
-    .videos-grid .video-section:first-child { margin-top: 2rem; }
-    .newsletter-link { color: #fff; }
-    .newsletter-link:hover { color: #ccc; }
-    footer { background: #f8f8f8 !important; color: #666 !important; border-top: 1px solid #ddd; }
-    footer p, footer a { color: #666 !important; }
-    .newsletter-link { color: #000 !important; }
-    .newsletter-link:hover { color: #333 !important; }
-    @media (max-width: 768px) {
-      .videos-grid { grid-template-columns: 1fr; gap: 3rem; }
-      .videos-grid .video-section:first-child { margin-top: 0; }
-      .video-section h2 { font-size: 1.4rem; }
-    }
-  </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Text-Based Work | Andrew Newell Walther</title>
+<meta name="description" content="Andrew Newell Walther's Super-Feature Text Movie: three silent 24-hour videos, 72 hours in total, made from about 37,000 text fragments cut and labeled by hand over more than ten years. By Andrew Newell Walther.">
+<link rel="canonical" href="https://walther.website/text.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Andrew Newell Walther">
+<meta property="og:title" content="Text-Based Work | Andrew Newell Walther">
+<meta property="og:description" content="Andrew Newell Walther's Super-Feature Text Movie: three silent 24-hour videos, 72 hours in total, made from about 37,000 text fragments cut and labeled by hand over more than ten years. By Andrew Newell Walther.">
+<meta property="og:url" content="https://walther.website/text.html">
+<meta property="og:image" content="https://pub-1a24c863e9654cf59be6136420ba1770.r2.dev/film/excerpts/day1/poster.jpg">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:site" content="@newellwalther">
+<meta name="twitter:image" content="https://pub-1a24c863e9654cf59be6136420ba1770.r2.dev/film/excerpts/day1/poster.jpg">
+<link rel="icon" type="image/png" href="/images/cheese-wedge.png">
+<link rel="preload" href="/assets/fonts/source-serif-4-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/site.css">
+<link rel="stylesheet" href="/assets/gallery.css">
+<link rel="stylesheet" href="/assets/pages.css">
+<script>document.documentElement.classList.add('js')</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-6XGRYTSC23"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-6XGRYTSC23');</script>
 </head>
 <body>
-
-  <!-- Menu -->
-  <div class="menu">
-    <button class="menu-trigger" aria-label="Open site menu">MENU</button>
-    <ul class="dropdown" role="menu">
-      <li><a href="index.html">Home</a></li>
-      <li><a href="paintings.html">Paintings</a></li>
-      <li><a href="drawings.html">Drawings</a></li>
-      <li><a href="text.html">Text-Based Work</a></li>
-      <li><a href="exhibitions.html">Exhibitions / CV</a></li>
-      <li><a href="video.html">Video</a></li>
-      <li><a href="press.html">Press</a></li>
-      <li><a href="https://19933.biz/manhattanartcomic.html" target="_blank">🔗 Manhattan Art Comic</a></li>
-      <li><a href="about.html">About</a></li>
-      <li><a href="contact.html">Contact</a></li>
-    </ul>
-  </div>
-
-  <header>
-    <h1>Text-Based Work</h1>
-    <p style="font-size: 0.95rem; letter-spacing: 2px; text-transform: uppercase; margin: 0.3rem 0 0; color: #ccc;">Andrew Newell Walther</p>
-  </header>
-
-  <!-- Random Text Artwork Header -->
-  <div id="text-artwork-header"></div>
-
-  <div style="max-width: 700px; margin: 0 auto 2rem; padding: 0 1.5rem; text-align: left; font-size: 1rem; line-height: 1.8; color: #ccc;">
-    Works made from a personally developed dataset of tens of thousands of images of words and phrases in text. Each image is labelled by literal content in file name.
-  </div>
-
-  <main>
-    <!-- FEATURED VIDEO (TOP) -->
-    <section class="video-section">
-      <h2>Andrew Newell Walther's Super-Feature Text Movie</h2>
-      <div class="video-container">
-        <iframe src="https://www.youtube.com/embed/EgjbIcrp4og" frameborder="0" allowfullscreen title="Andrew Newell Walther's Super-Feature Text Movie"></iframe>
-      </div>
-      <div class="video-description">
-        <p>
-          These are 24-minute clips of 24-hour-long video works which comprise 3 days in total:
-        </p>
-        <p>
-          Each is a 24-hour-long silent digital video rendered as a deterministic slideshow of tens of thousands of images, each containing a single word or short phrase, for seven seconds each. This dataset was obtained over several years of persistent work. Images are derived from legal, administrative, historical, political, and personal documents by isolating text fragments and saving each as an image file whose filename exactly matches the visible text; filenames function as internal metadata and are not exposed during playback in this form but the process of labelling each manually applied throughout its collection.
-        </p>
-        <p>
-          The dataset is closed and does not repeat over the course of the 3-day-long work. Image order is intentionally randomized and fixed, with uniform timing producing three 24-hour runtimes; if looped, identical content appears at identical time offsets. Each day includes approximately 12,343 images.
-        </p>
-        <p>
-          Source documents are not shown intact and identifying context has been removed to eliminate traceability and functional reuse. Any modification to sequence, timing, or content constitutes a different work or version. This version is distributed as identical editions: each individual day in an edition of 5, and the complete set of all 3 days in an edition of 5, with 2 artist's proofs retained of each.
-        </p>
-        <p><a href="Walther_Super-Feature_Text_Movie_dossier.pdf" download>Download the exhibition dossier (PDF)</a></p>
-      </div>
-    </section>
-
-    <!-- BOTTOM TWO VIDEOS (SIDE BY SIDE, OFFSET) -->
-    <div class="videos-grid">
-      <section class="video-section">
-        <h2>Day 3</h2>
-        <div class="video-container">
-          <iframe src="https://www.youtube.com/embed/_vB0uJK5DA8" frameborder="0" allowfullscreen title="Day 3"></iframe>
-        </div>
-      </section>
-
-      <section class="video-section">
-        <h2>Day 2</h2>
-        <div class="video-container">
-          <iframe src="https://www.youtube.com/embed/Ul3klpv4RTI" frameborder="0" allowfullscreen title="Day 2"></iframe>
-        </div>
-      </section>
-    </div>
-  </main>
-
-  <div style="width: 100%; margin: 4rem 0 0;">
-    <img src="images/collage-text-1.jpg" alt="Text collage work by Andrew Newell Walther" style="width: 100%; height: auto; display: block; user-select: none; -webkit-user-drag: none; pointer-events: none;" oncontextmenu="return false;">
-    <img src="images/collage-text-2.jpg" alt="Text collage work by Andrew Newell Walther" style="width: 100%; height: auto; display: block; user-select: none; -webkit-user-drag: none; pointer-events: none;" oncontextmenu="return false;">
-  </div>
-
-  <footer>
-    <div class="social-buttons footer-social">
-      <a class="social-btn" href="https://instagram.com/newellwalther" target="_blank" aria-label="Instagram"><span class="social-sym" role="img" aria-label="Instagram" style="font-variant-emoji:text;font-family:'Segoe UI Symbol','Apple Symbols','DejaVu Sans',sans-serif;">⛇</span></a>
-      <a class="social-btn" href="https://twitter.com/newellwalther" target="_blank" aria-label="Twitter">𝄂</a>
-      <a class="social-btn" href="https://wa.me/84339441925" target="_blank" aria-label="WhatsApp"><span class="social-sym" role="img" aria-label="WhatsApp" style="font-variant-emoji:text;font-family:'Segoe UI Symbol','Apple Symbols','DejaVu Sans',sans-serif;">☏</span></a>
-    </div>
-    <a href="contact.html#newsletter" class="newsletter-link"><span class="sym">🗞️</span> Newsletter <span class="sym">🗞️</span></a>
-    <p>© 2025–2026 Andrew Newell Walther. All rights reserved. <span id="site-visits" class="visitor-counter"></span></p>
-  </footer>
-
-  <script src="menu.js"></script>
-  <script src="counter.js"></script>
-  
-  <script>
-    (function() {
-      fetch('images/text-images/manifest.json')
-        .then(response => response.json())
-        .then(data => {
-          const randomIndex = Math.floor(Math.random() * data.images.length);
-          const randomImage = data.images[randomIndex];
-          const img = document.createElement('img');
-          img.src = `images/text-images/${randomImage}`;
-          img.alt = 'Text artwork by Andrew Newell Walther';
-          img.oncontextmenu = function(e) { e.preventDefault(); return false; };
-          document.getElementById('text-artwork-header').appendChild(img);
-        })
-        .catch(error => { console.error('Error loading text artwork:', error); });
-      
-      document.addEventListener('keydown', function(e) {
-        if ((e.ctrlKey || e.metaKey) && e.key === 's') { e.preventDefault(); }
-      });
-      
-      document.addEventListener('contextmenu', function(e) {
-        if (e.target.tagName === 'IMG' && e.target.closest('#text-artwork-header')) {
-          e.preventDefault(); return false;
-        }
-      });
-    })();
-  </script>
+<div id="page">
+<a class="skip" href="#main">Skip to content</a>
+<header class="site"><a class="name" href="/">Andrew Newell Walther</a>
+<button type="button" class="nav-toggle" aria-expanded="false" aria-controls="site-nav">Menu</button>
+<nav id="site-nav" aria-label="Main"><ul><li><a href="/paintings/">Paintings</a></li><li><a href="/drawings/">Drawings</a></li><li><a href="/text.html" aria-current="page">Text-Based Work</a></li><li><a href="/exhibitions.html">Exhibitions / CV</a></li><li><a href="/video.html">Video</a></li><li><a href="/press.html">Press</a></li><li><a href="/about.html">About</a></li><li><a href="/contact.html">Contact</a></li></ul></nav></header>
+<main id="main" class="page wide film-page">
+<header><h1>Text-Based Work</h1>
+<p class="lede prose">Works made from a personally developed dataset of tens of thousands of images of words and phrases in text. Each image is labeled by literal content in file name.</p></header>
+<div id="text-artwork-header" class="textband" aria-hidden="true"></div>
+<section class="film" aria-labelledby="film-title">
+<h2 id="film-title" class="film-title">Andrew Newell Walther's Super-Feature Text Movie</h2>
+<div class="channels" role="group" aria-label="Three-channel mockup, one excerpt for each of the three days">
+<figure class="ch"><div class="ch-frame" data-hls="https://pub-1a24c863e9654cf59be6136420ba1770.r2.dev/film/excerpts/day1/index.m3u8" data-label="Day 1">
+<img src="https://pub-1a24c863e9654cf59be6136420ba1770.r2.dev/film/excerpts/day1/poster.jpg" width="1280" height="720" alt="Frame from the Day 1 excerpt" loading="eager" decoding="async">
+<button type="button" class="ch-play needs-js" aria-label="Play the Day 1 excerpt">Play</button></div>
+<figcaption>Day 1</figcaption></figure>
+<figure class="ch"><div class="ch-frame" data-hls="https://pub-1a24c863e9654cf59be6136420ba1770.r2.dev/film/excerpts/day2/index.m3u8" data-label="Day 2">
+<img src="https://pub-1a24c863e9654cf59be6136420ba1770.r2.dev/film/excerpts/day2/poster.jpg" width="1280" height="720" alt="Frame from the Day 2 excerpt" loading="lazy" decoding="async">
+<button type="button" class="ch-play needs-js" aria-label="Play the Day 2 excerpt">Play</button></div>
+<figcaption>Day 2</figcaption></figure>
+<figure class="ch"><div class="ch-frame" data-hls="https://pub-1a24c863e9654cf59be6136420ba1770.r2.dev/film/excerpts/day3/index.m3u8" data-label="Day 3">
+<img src="https://pub-1a24c863e9654cf59be6136420ba1770.r2.dev/film/excerpts/day3/poster.jpg" width="1280" height="720" alt="Frame from the Day 3 excerpt" loading="lazy" decoding="async">
+<button type="button" class="ch-play needs-js" aria-label="Play the Day 3 excerpt">Play</button></div>
+<figcaption>Day 3</figcaption></figure>
+</div>
+<p class="chnote"><button type="button" class="btn needs-js" id="play-all">Play all three</button> <span>Excerpts of 90 seconds each, silent, at reduced resolution. Ideal presentation: all three days at once, side by side.</span></p>
+<div class="prose">
+<dl class="facts">
+<div><dt>Format</dt><dd>Three silent 24-hour videos, 72 hours in total</dd></div>
+<div><dt>Fragments</dt><dd>12,343 per day, about 37,000 in total, each held for seven seconds</dd></div>
+<div><dt>Made by hand</dt><dd>Every fragment cut by hand and every image file labeled by hand, over more than ten years</dd></div>
+<div><dt>Version</dt><dd>1.0, a closed portion of an ongoing collection</dd></div>
+<div><dt>Editions</dt><dd>Each day in an edition of 5, and the complete set of all 3 days in an edition of 5, with 2 artist's proofs of each</dd></div>
+</dl>
+<p><a class="btn" href="/Walther_Super-Feature_Text_Movie_dossier.pdf" target="_blank" rel="noopener">Dossier (PDF)</a></p>
+<p>Each is a 24-hour-long silent digital video rendered as a deterministic slideshow of images, each containing a single word or short phrase, for seven seconds each. This dataset was obtained over more than ten years of persistent work. Images are derived from legal, administrative, historical, political, and personal documents by isolating text fragments and saving each as an image file whose filename exactly matches the visible text; filenames function as internal metadata and are not exposed during playback in this form but the process of labeling each manually applied throughout its collection.</p>
+<p>The dataset is closed and does not repeat over the course of the 3-day-long work. Image order is intentionally randomized and fixed, with uniform timing producing three 24-hour runtimes; if looped, identical content appears at identical time offsets. Each day includes approximately 12,343 images.</p>
+<p>Source documents are not shown intact and identifying context has been removed to eliminate traceability and functional reuse. Any modification to sequence, timing, or content constitutes a different work or version. Full files are available on request.</p>
+</div>
+<h2>Longer excerpts</h2>
+<p class="prose">One 24-minute excerpt of each day, at 1/60 of its full length.</p>
+<div class="clips">
+<figure class="yt-item"><a class="yt" href="https://www.youtube.com/watch?v=EgjbIcrp4og" data-yt="EgjbIcrp4og"><img src="https://i.ytimg.com/vi/EgjbIcrp4og/hqdefault.jpg" width="480" height="360" alt="" loading="lazy" decoding="async"><span class="yt-play">Play</span></a><figcaption>Day 1, 24-minute excerpt on YouTube</figcaption></figure>
+<figure class="yt-item"><a class="yt" href="https://www.youtube.com/watch?v=Ul3klpv4RTI" data-yt="Ul3klpv4RTI"><img src="https://i.ytimg.com/vi/Ul3klpv4RTI/hqdefault.jpg" width="480" height="360" alt="" loading="lazy" decoding="async"><span class="yt-play">Play</span></a><figcaption>Day 2, 24-minute excerpt on YouTube</figcaption></figure>
+<figure class="yt-item"><a class="yt" href="https://www.youtube.com/watch?v=_vB0uJK5DA8" data-yt="_vB0uJK5DA8"><img src="https://i.ytimg.com/vi/_vB0uJK5DA8/hqdefault.jpg" width="480" height="360" alt="" loading="lazy" decoding="async"><span class="yt-play">Play</span></a><figcaption>Day 3, 24-minute excerpt on YouTube</figcaption></figure>
+</div>
+</section>
+<div class="collage">
+<img src="/images/collage-text-1.jpg" alt="Text collage work by Andrew Newell Walther" loading="lazy" decoding="async" oncontextmenu="return false;">
+<img src="/images/collage-text-2.jpg" alt="Text collage work by Andrew Newell Walther" loading="lazy" decoding="async" oncontextmenu="return false;">
+</div>
+</main>
+<footer class="site">
+<div class="foot-social"><a href="https://instagram.com/newellwalther" target="_blank" rel="noopener" aria-label="Instagram" title="Instagram"><span style="font-variant-emoji:text;font-family:'Segoe UI Symbol','Apple Symbols','DejaVu Sans',sans-serif">&#x26C7;</span></a>
+<a href="https://twitter.com/newellwalther" target="_blank" rel="noopener" aria-label="Twitter" title="Twitter">&#x13142;</a>
+<a href="https://wa.me/84339441925" target="_blank" rel="noopener" aria-label="WhatsApp" title="WhatsApp"><span style="font-variant-emoji:text;font-family:'Segoe UI Symbol','Apple Symbols','DejaVu Sans',sans-serif">&#x260F;</span></a></div>
+<div class="foot-links"><a href="/contact.html#newsletter">Newsletter</a> <a href="https://19933.biz/manhattanartcomic.html" target="_blank" rel="noopener">Manhattan Art Comic</a></div>
+<p class="foot-copy">&copy; 2025&ndash;2026 Andrew Newell Walther. All rights reserved. <span id="site-visits" class="visitor-counter"></span></p>
+</footer>
+</div>
+<script src="/assets/site.js" defer></script>
+<script src="/menu.js" defer></script>
+<script src="/counter.js" defer></script>
+<script>
+(function(){fetch('/images/text-images/manifest.json').then(function(r){return r.json()}).then(function(d){
+var f=d.images[Math.floor(Math.random()*d.images.length)],i=document.createElement('img');
+i.src='/images/text-images/'+f;i.alt='';i.decoding='async';i.oncontextmenu=function(e){e.preventDefault();return false};
+document.getElementById('text-artwork-header').appendChild(i)}).catch(function(){})})();
+</script>
+<script src="/assets/film.js" defer></script>
 </body>
 </html>

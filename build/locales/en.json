@@ -16,7 +16,9 @@
   },
   "footer": {
     "location": "Ho Chi Minh City",
-    "comic": "Manhattan Art Comic"
+    "comic": "Manhattan Art Comic",
+    "newsletter": "Newsletter",
+    "rights": "All rights reserved."
   },
   "kinds": {
     "paintings": {

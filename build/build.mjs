@@ -9,13 +9,8 @@ const here = path.dirname(new URL(import.meta.url).pathname);
 const root = path.resolve(here, '..');
 const cfg = JSON.parse(fs.readFileSync(path.join(here, 'config.json'), 'utf8'));
 const manifest = JSON.parse(fs.readFileSync(path.join(here, 'image-manifest.json'), 'utf8'));
-const SITE = 'https://walther.website';
-const L = JSON.parse(fs.readFileSync(path.join(here, 'locales/en.json'), 'utf8'));
-const lang = { code: 'en', dir: 'ltr', prefix: '' };
+import { SITE, L, shell, esc, fmt, write, root as ROOT } from './shell.mjs';
 
-const esc = s => String(s ?? '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
-const fmt = (s, o) => s.replace(/\{(\w+)\}/g, (_, k) => o[k] ?? '');
-const write = (rel, html) => { const f = path.join(root, rel); fs.mkdirSync(path.dirname(f), { recursive: true }); fs.writeFileSync(f, html); };
 
 /* ---------- image helpers ---------- */
 // LOCAL_IMAGES=1 points image URLs at build/out (served by a local web server from the repo root) for previewing
@@ -34,52 +29,6 @@ function picture(kind, series, work, im, o) {
     `width="${im.width}" height="${im.height}" alt="${esc(o.alt)}" ${o.eager ? (o.high ? 'fetchpriority="high"' : '') : 'loading="lazy" decoding="async"'}></picture>`;
 }
 
-/* ---------- page shell ---------- */
-const NAV = [['paintings', '/paintings/'], ['drawings', '/drawings/'], ['text', '/text.html'], ['exhibitions', '/exhibitions.html'], ['video', '/video.html'], ['press', '/press.html'], ['about', '/about.html'], ['contact', '/contact.html']];
-function shell({ title, desc, path: p, canonicalPath, ogImage, current, body, scripts = '' }) {
-  const canon = SITE + (canonicalPath || p);
-  const nav = NAV.map(([k, h]) => `<li><a href="${h}"${k === current ? ' aria-current="page"' : ''}>${esc(L.nav[k])}</a></li>`).join('');
-  return `<!doctype html>
-<html lang="${lang.code}" dir="${lang.dir}">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>${esc(title)}</title>
-<meta name="description" content="${esc(desc)}">
-<link rel="canonical" href="${canon}">
-<meta property="og:type" content="website">
-<meta property="og:site_name" content="${esc(L.siteName)}">
-<meta property="og:title" content="${esc(title)}">
-<meta property="og:description" content="${esc(desc)}">
-<meta property="og:url" content="${SITE + p}">
-<meta property="og:image" content="${ogImage}">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
-<meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:site" content="@newellwalther">
-<meta name="twitter:image" content="${ogImage}">
-<link rel="icon" type="image/png" href="/images/cheese-wedge.png">
-<link rel="preload" href="/assets/fonts/source-serif-4-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/site.css">
-<link rel="stylesheet" href="/assets/gallery.css">
-<script>document.documentElement.classList.add('js')</script>
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-6XGRYTSC23"></script>
-<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-6XGRYTSC23');</script>
-</head>
-<body>
-<div id="page">
-<a class="skip" href="#main">${esc(L.nav.skip)}</a>
-<header class="site"><a class="name" href="/">${esc(L.siteName)}</a>
-<button type="button" class="nav-toggle" aria-expanded="false" aria-controls="site-nav">${esc(L.nav.menu)}</button>
-<nav id="site-nav" aria-label="${esc(L.nav.main)}"><ul>${nav}</ul></nav></header>
-${body}
-<footer class="site"><span>${esc(L.siteName)}, ${esc(L.footer.location)}</span><span><a href="https://19933.biz/manhattanartcomic.html" target="_blank" rel="noopener">${esc(L.footer.comic)}</a></span></footer>
-</div>
-<script src="/assets/site.js" defer></script>
-${scripts}</body>
-</html>
-`;
-}
 const caption = w => [w.year, w.medium, w.dimensions].filter(Boolean).join(', ');
 const availLabel = w => L.availability[w.availability] || '';
 function marker(w, withViews) {

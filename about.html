@@ -1,183 +1,40 @@
-<!DOCTYPE html>
-<html lang="en">
+<!doctype html>
+<html lang="en" dir="ltr">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>About — Andrew Newell Walther</title>
-  <meta name="description" content="About Andrew Newell Walther — multidisciplinary artist born in Alaska, 1993, based in Ho Chi Minh City">
-  <!-- Open Graph -->
-  <meta property="og:type" content="website">
-  <meta property="og:site_name" content="Andrew Newell Walther">
-  <meta property="og:title" content="About — Andrew Newell Walther">
-  <meta property="og:description" content="Andrew Newell Walther — multidisciplinary artist born in Alaska, 1993, based in Ho Chi Minh City. Paintings, drawings, comics, video, and text-based work.">
-  <meta property="og:url" content="https://walther.website/about.html">
-  <meta property="og:image" content="https://walther.website/images/portrait-bw.png">
-  <!-- Twitter Card -->
-  <meta name="twitter:card" content="summary">
-  <meta name="twitter:site" content="@newellwalther">
-  <!-- Canonical -->
-  <link rel="canonical" href="https://walther.website/about.html">
-  <!-- JSON-LD -->
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "Person",
-    "name": "Andrew Newell Walther",
-    "url": "https://walther.website",
-    "image": "https://walther.website/images/portrait-bw.png",
-    "jobTitle": "Artist",
-    "description": "Multidisciplinary artist from Alaska, based in Ho Chi Minh City, Vietnam. Works across painting, drawing, comics, video, and text.",
-    "birthPlace": { "@type": "Place", "name": "Alaska, USA" },
-    "workLocation": { "@type": "Place", "name": "Ho Chi Minh City, Vietnam" },
-    "sameAs": [
-      "https://www.instagram.com/newellwalther",
-      "https://motplusplusplus.com/profiles/andrew-newell-walther"
-    ]
-  }
-  </script>
-  
-  <!-- Favicon -->
-  <link rel="icon" type="image/png" href="images/cheese-wedge.png">
-  
-  <link rel="stylesheet" href="style.css" />
-  
-  <!-- Google Analytics -->
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-6XGRYTSC23"></script>
-  <script>
-    window.dataLayer = window.dataLayer || [];
-    function gtag(){dataLayer.push(arguments);}
-    gtag('js', new Date());
-    gtag('config', 'G-6XGRYTSC23');
-  </script>
-  
-  <style>
-    .about-container {
-      max-width: 800px;
-      margin: 2rem auto;
-      padding: 2rem;
-      text-align: left;
-    }
-
-    .about-text {
-      line-height: 1.8;
-    }
-
-    .about-text p {
-      margin-bottom: 1.5rem;
-    }
-
-    .about-text a {
-      color: #666;
-      text-decoration: none;
-      font-weight: normal;
-      transition: transform 0.2s ease;
-      display: inline-block;
-    }
-
-    .about-text a:hover {
-      transform: scale(1.15);
-    }
-
-    @media (max-width: 768px) {
-      .about-text a {
-        color: #666;
-      }
-      .about-text a:hover {
-        transform: none;
-      }
-    }
-
-    .about-photo {
-      text-align: center;
-      margin-bottom: 2rem;
-    }
-
-    .about-photo img {
-      max-width: 75px;
-      width: 100%;
-      height: auto;
-      border: 2px solid #000;
-    }
-
-    .bio-symbols {
-      text-align: center;
-      font-size: 2rem;
-      margin: 2rem 0;
-      font-family: "Segoe UI Symbol", "Apple Symbols", "Arial Unicode MS", sans-serif;
-      font-variant-emoji: text;
-      -webkit-font-variant-emoji: text;
-    }
-
-    #about-title:hover {
-      transform: scale(1.08);
-    }
-
-    .cv-section {
-      margin-top: 3rem;
-      border-top: 1px solid #ccc;
-      padding-top: 2rem;
-    }
-
-    .cv-section h2 {
-      font-size: 1.5rem;
-      margin-bottom: 1.5rem;
-      text-transform: uppercase;
-      letter-spacing: 1px;
-    }
-
-    .cv-section h3 {
-      font-size: 1.2rem;
-      margin-top: 2rem;
-      margin-bottom: 0.5rem;
-    }
-
-    .cv-section p {
-      margin-bottom: 1rem;
-      line-height: 1.8;
-    }
-
-    .contact-btn {
-      display: inline-block;
-      margin-top: 2rem;
-      padding: 0.75rem 2rem;
-      background: #000;
-      color: #fff;
-      text-decoration: none;
-      border: 1px solid #000;
-      transition: all 0.3s;
-      text-transform: uppercase;
-      letter-spacing: 1px;
-    }
-
-    .contact-btn:hover {
-      background: #fff;
-      color: #000;
-    }
-  </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>About | Andrew Newell Walther</title>
+<meta name="description" content="About Andrew Newell Walther | multidisciplinary artist born in Alaska, 1993, based in Ho Chi Minh City">
+<link rel="canonical" href="https://walther.website/about.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Andrew Newell Walther">
+<meta property="og:title" content="About | Andrew Newell Walther">
+<meta property="og:description" content="About Andrew Newell Walther | multidisciplinary artist born in Alaska, 1993, based in Ho Chi Minh City">
+<meta property="og:url" content="https://walther.website/about.html">
+<meta property="og:image" content="https://walther.website/images/portrait-bw.png">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:site" content="@newellwalther">
+<meta name="twitter:image" content="https://walther.website/images/portrait-bw.png">
+<link rel="icon" type="image/png" href="/images/cheese-wedge.png">
+<link rel="preload" href="/assets/fonts/source-serif-4-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/site.css">
+<link rel="stylesheet" href="/assets/gallery.css">
+<link rel="stylesheet" href="/assets/pages.css">
+<script>document.documentElement.classList.add('js')</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-6XGRYTSC23"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-6XGRYTSC23');</script>
 </head>
 <body>
-  <!-- Menu -->
-  <div class="menu">
-    <button class="menu-trigger" aria-label="Open site menu">MENU</button>
-    <ul class="dropdown" role="menu">
-      <li><a href="index.html">Home</a></li>
-      <li><a href="paintings.html">Paintings</a></li>
-      <li><a href="drawings.html">Drawings</a></li>
-      <li><a href="text.html">Text-Based Work</a></li>
-      <li><a href="exhibitions.html">Exhibitions / CV</a></li>
-      <li><a href="video.html">Video</a></li>
-      <li><a href="press.html">Press</a></li>
-      <li><a href="https://19933.biz/manhattanartcomic.html" target="_blank">🔗 Manhattan Art Comic</a></li>
-      <li><a href="about.html">About</a></li>
-      <li><a href="contact.html">Contact</a></li>
-    </ul>
-  </div>
-
-  <header class="page-header">
+<div id="page">
+<a class="skip" href="#main">Skip to content</a>
+<header class="site"><a class="name" href="/">Andrew Newell Walther</a>
+<button type="button" class="nav-toggle" aria-expanded="false" aria-controls="site-nav">Menu</button>
+<nav id="site-nav" aria-label="Main"><ul><li><a href="/paintings/">Paintings</a></li><li><a href="/drawings/">Drawings</a></li><li><a href="/text.html">Text-Based Work</a></li><li><a href="/exhibitions.html">Exhibitions / CV</a></li><li><a href="/video.html">Video</a></li><li><a href="/press.html">Press</a></li><li><a href="/about.html" aria-current="page">About</a></li><li><a href="/contact.html">Contact</a></li></ul></nav></header>
+<main id="main" class="page">
+<header class="page-header">
     <h1 id="about-title" style="cursor: pointer; transition: transform 0.2s ease;">ABOUT A.N.WALTHER</h1>
   </header>
-
-  <main>
+  
     <section class="about-container">
       <div class="about-photo">
         <img src="images/portrait-bw.png" alt="Andrew Newell Walther">
@@ -186,31 +43,24 @@
         <p>
           Andrew Newell Walther (b.1993) is an American artist from the great state of Alaska. He is multidisciplinary, with a primary focus on painting. His work is very good and you would be a fool not to at least consider collecting it. His prices are as low now as they ever will be, so inquire right away.
         </p>
-
         <p>
           The son of Mormons and the oldest of seven children, Walther <a href="childhood.html" target="_blank">grew up</a> in Alaska and there allowed its unspeakable beauty to seep into his spirit. There he was, going to church with his family, singing in choir and flying around in little <a href="air.html" target="_blank">airplanes</a> until his teenage years, when he first went to a boarding school of Scientologists and then became the greatest <a href="hitchhiking.html" target="_blank">hitchhiker</a> of his generation, living homeless and wandering around America for many years. He would go on to inspire many others to hitchhike and seek from the road whatever it might provide them. Some of those people have unfortunately died.
         </p>
-
         <p>
           Eventually, he came off of the filthy street and forayed into the much cleaner worlds of construction management, law and <a href="https://www.youtube.com/watch?v=R6pLldbqIHM" target="_blank" rel="noopener">politics</a>. It was in these fields that he demonstrated himself further as fitting nowhere in this wide world.
         </p>
-
         <p>
           Later, because of his <a href="willow.html" target="_blank">cat</a> who also has since died, he would move to Ho Chi Minh City in <a href="vietnam.html" target="_blank">Vietnam</a>, where he now resides, working from a <a href="https://www.instagram.com/a.lat.xca/" target="_blank" rel="noopener">modified slum-house</a> studio built on stilts at the banks of the Saigon River. It was there, under the glorious tropical sunset, invasive water hyacinth clustering with floating plastics all around him, that he wrote this bio.
         </p>
-
         <p>
           He is an affiliate of the now-defunct <a href="https://www.discogs.com/label/718824-Psalmus-Diuersae" target="_blank" rel="noopener">Psalmus Diuersae</a>, and makes the <a href="https://manhattanartreview.com/manhattanartcomic.html" target="_blank" rel="noopener">Manhattan Art Comic</a> for the Manhattan Art Review.
         </p>
-
         <div class="bio-symbols">
           🐓 ♐
         </div>
       </div>
-
       <div class="cv-section">
         <h2>Hitchhiking Curriculum Vitae</h2>
-
         <h3>☞ Selected Roads Travelled:</h3>
         <p>
           Bethel Palmer Knik Whittier: AK<br>
@@ -221,35 +71,30 @@
           D1 》 E50 》 E65 … (Czech Republic)<br>
           Schüttelstraße 》 B227 》 A23 (Austria)
         </p>
-
         <h3>☞ From Alaska → Ho Chi Minh City</h3>
-
         <h3>☞ Performance</h3>
         <p>
           <em>I-5 S / I-5 N</em><br>
           INTERSTATE 5 NORTH & SOUTH — BC, WA, OR & CA<br>
           July 8, 2012 – Aug 16, 2016
         </p>
-
         <a href="contact.html" class="contact-btn">Contact</a>
       </div>
     </section>
-  </main>
-
-  <footer>
-    <div class="social-buttons footer-social">
-      <a class="social-btn" href="https://instagram.com/newellwalther" target="_blank" aria-label="Instagram"><span class="social-sym" role="img" aria-label="Instagram" style="font-variant-emoji:text;font-family:'Segoe UI Symbol','Apple Symbols','DejaVu Sans',sans-serif;">⛇</span></a>
-      <a class="social-btn" href="https://twitter.com/newellwalther" target="_blank" aria-label="Twitter">𓅂</a>
-      <a class="social-btn" href="https://wa.me/84339441925" target="_blank" aria-label="WhatsApp"><span class="social-sym" role="img" aria-label="WhatsApp" style="font-variant-emoji:text;font-family:'Segoe UI Symbol','Apple Symbols','DejaVu Sans',sans-serif;">☏</span></a>
-    </div>
-    <a href="contact.html#newsletter" class="newsletter-link"><span class="sym">🗞️</span> Newsletter <span class="sym">🗞️</span></a>
-    <p>© 2025–2026 Andrew Newell Walther. All rights reserved. <span id="site-visits" class="visitor-counter"></span></p>
-  </footer>
-
-  <script src="menu.js"></script>
-  <script src="counter.js"></script>
-  <script>
-    const aboutTitle = document.getElementById('about-title');
+</main>
+<footer class="site">
+<div class="foot-social"><a href="https://instagram.com/newellwalther" target="_blank" rel="noopener" aria-label="Instagram" title="Instagram"><span style="font-variant-emoji:text;font-family:'Segoe UI Symbol','Apple Symbols','DejaVu Sans',sans-serif">&#x26C7;</span></a>
+<a href="https://twitter.com/newellwalther" target="_blank" rel="noopener" aria-label="Twitter" title="Twitter">&#x13142;</a>
+<a href="https://wa.me/84339441925" target="_blank" rel="noopener" aria-label="WhatsApp" title="WhatsApp"><span style="font-variant-emoji:text;font-family:'Segoe UI Symbol','Apple Symbols','DejaVu Sans',sans-serif">&#x260F;</span></a></div>
+<div class="foot-links"><a href="/contact.html#newsletter">Newsletter</a> <a href="https://19933.biz/manhattanartcomic.html" target="_blank" rel="noopener">Manhattan Art Comic</a></div>
+<p class="foot-copy">&copy; 2025&ndash;2026 Andrew Newell Walther. All rights reserved. <span id="site-visits" class="visitor-counter"></span></p>
+</footer>
+</div>
+<script src="/assets/site.js" defer></script>
+<script src="/menu.js" defer></script>
+<script src="/counter.js" defer></script>
+<script>
+const aboutTitle = document.getElementById('about-title');
     let rotated = false;
 
     if (aboutTitle) {
@@ -263,6 +108,6 @@
         }).join('');
       });
     }
-  </script>
+</script>
 </body>
 </html>

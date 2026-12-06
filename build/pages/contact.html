@@ -1,0 +1,71 @@
+<!--meta {"title": "Contact — Andrew Newell Walther", "desc": "Contact Andrew Newell Walther — artist from Alaska, based in Ho Chi Minh City", "og": "https://walther.website/images/portrait-bw.png", "path": "/contact.html", "current": "contact", "scripts_src": []} -->
+<header>
+    <h1 id="contact-title" style="cursor: pointer; transition: transform 0.2s ease;">CONTACT A.N.WALTHER</h1>
+  </header>
+  <main>
+    <div class="contact-wrap">
+      <!-- Social buttons below header -->
+      <div class="contact-socials">
+        <a class="social-btn" href="https://instagram.com/newellwalther" target="_blank" rel="noopener">
+          <span class="social-sym" aria-hidden="true" style="font-variant-emoji:text;font-family:'Segoe UI Symbol','Apple Symbols','DejaVu Sans',sans-serif;">⛇</span> Instagram
+        </a>
+        <a class="social-btn" href="https://twitter.com/newellwalther" target="_blank" rel="noopener">
+          <span class="sym">&#x13170;</span> Twitter
+        </a>
+        <a class="social-btn" href="https://wa.me/84339441925" target="_blank" rel="noopener">
+          <span class="social-sym" aria-hidden="true" style="font-variant-emoji:text;font-family:'Segoe UI Symbol','Apple Symbols','DejaVu Sans',sans-serif;">☏</span> WhatsApp
+        </a>
+      </div>
+      <!-- Newsletter -->
+      <section class="contact-section" id="newsletter">
+        <h2><span class="sym" style="font-variant-emoji:text;">&#x1F5DE;</span> NEWSLETTER <span class="sym" style="font-variant-emoji:text;">&#x1F5DE;</span></h2>
+        <form id="newsletterForm">
+          <div class="form-group">
+            <label for="newsletter-name">Name <span style="font-weight:normal; text-transform:none;">(optional)</span></label>
+            <div class="input-wrap">
+              <input type="text" id="newsletter-name" name="name" placeholder=" ">
+              <span class="pencil-icon">&#x2710;</span>
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="newsletter-email">Email *</label>
+            <div class="input-wrap">
+              <input type="email" id="newsletter-email" name="email" required placeholder=" ">
+              <span class="pencil-icon">&#x2710;</span>
+            </div>
+          </div>
+          <button type="submit" class="form-submit">Subscribe</button>
+          <div id="newsletterMessage" class="form-message"></div>
+        </form>
+      </section>
+      <!-- Send a Message -->
+      <section class="contact-section">
+        <h2><span class="sym" style="font-variant-emoji:text;">&#x270D;</span> SEND A MESSAGE <span class="sym" style="font-variant-emoji:text;">&#x270D;</span></h2>
+        <form id="contactForm">
+          <div class="form-group">
+            <label for="name">Name *</label>
+            <div class="input-wrap">
+              <input type="text" id="name" name="name" required placeholder=" ">
+              <span class="pencil-icon">&#x2710;</span>
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="email">Email *</label>
+            <div class="input-wrap">
+              <input type="email" id="email" name="email" required placeholder=" ">
+              <span class="pencil-icon">&#x2710;</span>
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="message">Message *</label>
+            <div class="input-wrap textarea-wrap">
+              <textarea id="message" name="message" required placeholder=" "></textarea>
+              <span class="pencil-icon">&#x2710;</span>
+            </div>
+          </div>
+          <button type="submit" class="form-submit">Send</button>
+          <div id="formMessage" class="form-message"></div>
+        </form>
+      </section>
+    </div>
+  </main>
