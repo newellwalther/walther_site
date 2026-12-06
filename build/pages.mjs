@@ -7,6 +7,21 @@ import { SITE, shell, write, esc, root } from './shell.mjs';
 import { filmPage } from './film-page.mjs';
 
 const here = path.dirname(new URL(import.meta.url).pathname);
+const PHOTO_OLD = 'https://pub-1a24c863e9654cf59be6136420ba1770.r2.dev/';
+const PHOTO_NEW = 'https://pub-1a24c863e9654cf59be6136420ba1770.r2.dev/photos/';
+const photoManifest = fs.existsSync(path.join(root, 'build/photos-manifest.json')) ? JSON.parse(fs.readFileSync(path.join(root, 'build/photos-manifest.json'), 'utf8')) : {};
+// Photo walls: <img src=old original> becomes <picture> with AVIF/WebP/JPEG derivatives (see build/photos.mjs).
+function photoPictures(body) {
+  return body.replace(/<img src="(https:\/\/pub-1a24c863e9654cf59be6136420ba1770\.r2\.dev\/(?:willow|childhood)\/[^"]+)"([^>]*)>/g, (all, url, rest) => {
+    const m = photoManifest[url]; if (!m) return all;
+    const set = ext => m.widths.map(w => `${PHOTO_NEW}${m.stem}-${w}-${m.hash}.${ext} ${w}w`).join(', ');
+    const sizes = '(max-width:480px) 100vw, (max-width:768px) 50vw, 33vw';
+    const jw = m.widths.includes(960) ? 960 : m.widths[m.widths.length - 1];
+    const alt = (/alt="([^"]*)"/.exec(rest) || [, ''])[1];
+    return `<picture><source type="image/avif" srcset="${set('avif')}" sizes="${sizes}"><source type="image/webp" srcset="${set('webp')}" sizes="${sizes}"><img src="${PHOTO_NEW}${m.stem}-${jw}-${m.hash}.jpg" width="${m.w}" height="${m.h}" alt="${alt}" loading="lazy" decoding="async"></picture>`;
+  });
+}
+
 const dir = path.join(here, 'pages');
 const SKIP = new Set(['press', 'text']); // built by their own code below
 
@@ -25,6 +40,7 @@ for (const f of fs.readdirSync(dir).filter(f => f.endsWith('.html'))) {
 
 // Turn a fragment into <main id="main" class="page ...">: drop its own <main> tags, keep its class.
 export function pageBody(body, meta = {}) {
+  body = photoPictures(body);
   body = body.replace(/<iframe /g, '<iframe loading="lazy" ');
   let cls = 'page' + (meta.wide ? ' wide' : '');
   body = body.replace(/<main([^>]*)>/g, (_, a) => { const c = /class="([^"]*)"/.exec(a); if (c) cls += ' ' + c[1]; return ''; }).replace(/<\/main>/g, '');

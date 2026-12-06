@@ -1,0 +1,825 @@
+{
+ "https://pub-1a24c863e9654cf59be6136420ba1770.r2.dev/willow/willow-01.jpg": {
+  "stem": "willow/willow-01",
+  "hash": "fb264d18",
+  "w": 1800,
+  "h": 1350,
+  "widths": [
+   480,
+   960,
+   1600
+  ]
+ },
+ "https://pub-1a24c863e9654cf59be6136420ba1770.r2.dev/willow/willow-02.jpg": {
+  "stem": "willow/willow-02",
+  "hash": "a214912c",
+  "w": 1800,
+  "h": 1350,
+  "widths": [
+   480,
+   960,
+   1600
+  ]
+ },
+ "https://pub-1a24c863e9654cf59be6136420ba1770.r2.dev/willow/willow-03.jpg": {
+  "stem": "willow/willow-03",
+  "hash": "82c7c4d5",
+  "w": 1800,
+  "h": 1350,
+  "widths": [
+   480,
+   960,
+   1600
+  ]
+ },
+ "https://pub-1a24c863e9654cf59be6136420ba1770.r2.dev/willow/willow-04.jpg": {
+  "stem": "willow/willow-04",
+  "hash": "9cbefb46",
+  "w": 1800,
+  "h": 1350,
+  "widths": [
+   480,
+   960,
+   1600
+  ]
+ },
+ "https://pub-1a24c863e9654cf59be6136420ba1770.r2.dev/willow/willow-05.jpg": {
+  "stem": "willow/willow-05",
+  "hash": "e4a1dfd5",
+  "w": 1800,
+  "h": 1350,
+  "widths": [
+   480,
+   960,
+   1600
+  ]
+ },
+ "https://pub-1a24c863e9654cf59be6136420ba1770.r2.dev/willow/willow-06.jpg": {
+  "stem": "willow/willow-06",
+  "hash": "46dc6994",
+  "w": 1800,
+  "h": 1350,
+  "widths": [
+   480,
+   960,
+   1600
+  ]
+ },
+ "https://pub-1a24c863e9654cf59be6136420ba1770.r2.dev/willow/willow-07.jpg": {
+  "stem": "willow/willow-07",
+  "hash": "5e662963",
+  "w": 1800,
+  "h": 1350,
+  "widths": [
+   480,
+   960,
+   1600
+  ]
+ },
+ "https://pub-1a24c863e9654cf59be6136420ba1770.r2.dev/willow/willow-08.jpg": {
+  "stem": "willow/willow-08",
+  "hash": "ebd27d7e",
+  "w": 1800,
+  "h": 1350,
+  "widths": [
+   480,
+   960,
+   1600
+  ]
+ },
+ "https://pub-1a24c863e9654cf59be6136420ba1770.r2.dev/willow/willow-09.jpg": {
+  "stem": "willow/willow-09",
+  "hash": "d63cdf43",
+  "w": 1800,
+  "h": 1350,
+  "widths": [
+   480,
+   960,
+   1600
+  ]
+ },
+ "https://pub-1a24c863e9654cf59be6136420ba1770.r2.dev/willow/willow-10.jpg": {
+  "stem": "willow/willow-10",
+  "hash": "6c7b6320",
+  "w": 1800,
+  "h": 1350,
+  "widths": [
+   480,
+   960,
+   1600
+  ]
+ },
+ "https://pub-1a24c863e9654cf59be6136420ba1770.r2.dev/willow/willow-11.jpg": {
+  "stem": "willow/willow-11",
+  "hash": "66de799f",
+  "w": 1800,
+  "h": 1600,
+  "widths": [
+   480,
+   960,
+   1600
+  ]
+ },
+ "https://pub-1a24c863e9654cf59be6136420ba1770.r2.dev/willow/willow-12.jpg": {
+  "stem": "willow/willow-12",
+  "hash": "99158031",
+  "w": 1800,
+  "h": 1350,
+  "widths": [
+   480,
+   960,
+   1600
+  ]
+ },
+ "https://pub-1a24c863e9654cf59be6136420ba1770.r2.dev/willow/willow-13.jpg": {
+  "stem": "willow/willow-13",
+  "hash": "4e149f73",
+  "w": 1800,
+  "h": 1350,
+  "widths": [
+   480,
+   960,
+   1600
+  ]
+ },
+ "https://pub-1a24c863e9654cf59be6136420ba1770.r2.dev/willow/willow-14.jpg": {
+  "stem": "willow/willow-14",
+  "hash": "581d5ec6",
+  "w": 1800,
+  "h": 1350,
+  "widths": [
+   480,
+   960,
+   1600
+  ]
+ },
+ "https://pub-1a24c863e9654cf59be6136420ba1770.r2.dev/willow/willow-15.jpg": {
+  "stem": "willow/willow-15",
+  "hash": "ed27712f",
+  "w": 1800,
+  "h": 1350,
+  "widths": [
+   480,
+   960,
+   1600
+  ]
+ },
+ "https://pub-1a24c863e9654cf59be6136420ba1770.r2.dev/willow/willow-16.jpg": {
+  "stem": "willow/willow-16",
+  "hash": "74e067cd",
+  "w": 1800,
+  "h": 1350,
+  "widths": [
+   480,
+   960,
+   1600
+  ]
+ },
+ "https://pub-1a24c863e9654cf59be6136420ba1770.r2.dev/willow/willow-17.jpg": {
+  "stem": "willow/willow-17",
+  "hash": "86929ab0",
+  "w": 1800,
+  "h": 1350,
+  "widths": [
+   480,
+   960,
+   1600
+  ]
+ },
+ "https://pub-1a24c863e9654cf59be6136420ba1770.r2.dev/willow/willow-18.jpg": {
+  "stem": "willow/willow-18",
+  "hash": "f21b0ad6",
+  "w": 1800,
+  "h": 1350,
+  "widths": [
+   480,
+   960,
+   1600
+  ]
+ },
+ "https://pub-1a24c863e9654cf59be6136420ba1770.r2.dev/willow/willow-19.jpg": {
+  "stem": "willow/willow-19",
+  "hash": "a05674a1",
+  "w": 1800,
+  "h": 1350,
+  "widths": [
+   480,
+   960,
+   1600
+  ]
+ },
+ "https://pub-1a24c863e9654cf59be6136420ba1770.r2.dev/willow/willow-20.jpg": {
+  "stem": "willow/willow-20",
+  "hash": "225b1fb4",
+  "w": 1800,
+  "h": 1350,
+  "widths": [
+   480,
+   960,
+   1600
+  ]
+ },
+ "https://pub-1a24c863e9654cf59be6136420ba1770.r2.dev/willow/willow-21.jpg": {
+  "stem": "willow/willow-21",
+  "hash": "12cc3180",
+  "w": 1199,
+  "h": 1800,
+  "widths": [
+   480,
+   960,
+   1199
+  ]
+ },
+ "https://pub-1a24c863e9654cf59be6136420ba1770.r2.dev/willow/willow-22.jpg": {
+  "stem": "willow/willow-22",
+  "hash": "8d86a3e5",
+  "w": 1800,
+  "h": 1350,
+  "widths": [
+   480,
+   960,
+   1600
+  ]
+ },
+ "https://pub-1a24c863e9654cf59be6136420ba1770.r2.dev/willow/willow-23.jpg": {
+  "stem": "willow/willow-23",
+  "hash": "c7537534",
+  "w": 1800,
+  "h": 1350,
+  "widths": [
+   480,
+   960,
+   1600
+  ]
+ },
+ "https://pub-1a24c863e9654cf59be6136420ba1770.r2.dev/willow/willow-24.jpg": {
+  "stem": "willow/willow-24",
+  "hash": "123d9905",
+  "w": 1800,
+  "h": 1350,
+  "widths": [
+   480,
+   960,
+   1600
+  ]
+ },
+ "https://pub-1a24c863e9654cf59be6136420ba1770.r2.dev/willow/willow-25.jpg": {
+  "stem": "willow/willow-25",
+  "hash": "c59526c2",
+  "w": 1800,
+  "h": 1350,
+  "widths": [
+   480,
+   960,
+   1600
+  ]
+ },
+ "https://pub-1a24c863e9654cf59be6136420ba1770.r2.dev/willow/willow-26.jpg": {
+  "stem": "willow/willow-26",
+  "hash": "701e62bf",
+  "w": 1800,
+  "h": 1350,
+  "widths": [
+   480,
+   960,
+   1600
+  ]
+ },
+ "https://pub-1a24c863e9654cf59be6136420ba1770.r2.dev/willow/willow-27.jpg": {
+  "stem": "willow/willow-27",
+  "hash": "89072756",
+  "w": 1800,
+  "h": 1350,
+  "widths": [
+   480,
+   960,
+   1600
+  ]
+ },
+ "https://pub-1a24c863e9654cf59be6136420ba1770.r2.dev/willow/willow-28.jpg": {
+  "stem": "willow/willow-28",
+  "hash": "5cf48c70",
+  "w": 1800,
+  "h": 1350,
+  "widths": [
+   480,
+   960,
+   1600
+  ]
+ },
+ "https://pub-1a24c863e9654cf59be6136420ba1770.r2.dev/willow/willow-29.jpg": {
+  "stem": "willow/willow-29",
+  "hash": "0d392b77",
+  "w": 1800,
+  "h": 1350,
+  "widths": [
+   480,
+   960,
+   1600
+  ]
+ },
+ "https://pub-1a24c863e9654cf59be6136420ba1770.r2.dev/willow/willow-30.jpg": {
+  "stem": "willow/willow-30",
+  "hash": "73e17d30",
+  "w": 1800,
+  "h": 1350,
+  "widths": [
+   480,
+   960,
+   1600
+  ]
+ },
+ "https://pub-1a24c863e9654cf59be6136420ba1770.r2.dev/willow/willow-31.jpg": {
+  "stem": "willow/willow-31",
+  "hash": "0c63ac13",
+  "w": 1800,
+  "h": 1350,
+  "widths": [
+   480,
+   960,
+   1600
+  ]
+ },
+ "https://pub-1a24c863e9654cf59be6136420ba1770.r2.dev/willow/willow-32.jpg": {
+  "stem": "willow/willow-32",
+  "hash": "93ea6555",
+  "w": 1800,
+  "h": 1350,
+  "widths": [
+   480,
+   960,
+   1600
+  ]
+ },
+ "https://pub-1a24c863e9654cf59be6136420ba1770.r2.dev/willow/willow-33.jpg": {
+  "stem": "willow/willow-33",
+  "hash": "7334e0cb",
+  "w": 1800,
+  "h": 1350,
+  "widths": [
+   480,
+   960,
+   1600
+  ]
+ },
+ "https://pub-1a24c863e9654cf59be6136420ba1770.r2.dev/willow/willow-34.jpg": {
+  "stem": "willow/willow-34",
+  "hash": "caa965f7",
+  "w": 1800,
+  "h": 1350,
+  "widths": [
+   480,
+   960,
+   1600
+  ]
+ },
+ "https://pub-1a24c863e9654cf59be6136420ba1770.r2.dev/willow/willow-35.jpg": {
+  "stem": "willow/willow-35",
+  "hash": "bc8c0d86",
+  "w": 1800,
+  "h": 1600,
+  "widths": [
+   480,
+   960,
+   1600
+  ]
+ },
+ "https://pub-1a24c863e9654cf59be6136420ba1770.r2.dev/willow/willow-36.jpg": {
+  "stem": "willow/willow-36",
+  "hash": "432fff94",
+  "w": 1800,
+  "h": 1350,
+  "widths": [
+   480,
+   960,
+   1600
+  ]
+ },
+ "https://pub-1a24c863e9654cf59be6136420ba1770.r2.dev/willow/willow-37.jpg": {
+  "stem": "willow/willow-37",
+  "hash": "c5e5d69f",
+  "w": 1800,
+  "h": 1350,
+  "widths": [
+   480,
+   960,
+   1600
+  ]
+ },
+ "https://pub-1a24c863e9654cf59be6136420ba1770.r2.dev/willow/willow-38.jpg": {
+  "stem": "willow/willow-38",
+  "hash": "ff0f9c17",
+  "w": 1800,
+  "h": 1350,
+  "widths": [
+   480,
+   960,
+   1600
+  ]
+ },
+ "https://pub-1a24c863e9654cf59be6136420ba1770.r2.dev/willow/willow-39.jpg": {
+  "stem": "willow/willow-39",
+  "hash": "26bd142a",
+  "w": 1800,
+  "h": 1350,
+  "widths": [
+   480,
+   960,
+   1600
+  ]
+ },
+ "https://pub-1a24c863e9654cf59be6136420ba1770.r2.dev/willow/willow-40.jpg": {
+  "stem": "willow/willow-40",
+  "hash": "c0633067",
+  "w": 1800,
+  "h": 1350,
+  "widths": [
+   480,
+   960,
+   1600
+  ]
+ },
+ "https://pub-1a24c863e9654cf59be6136420ba1770.r2.dev/willow/willow-41.jpg": {
+  "stem": "willow/willow-41",
+  "hash": "4f6a1b23",
+  "w": 1800,
+  "h": 1350,
+  "widths": [
+   480,
+   960,
+   1600
+  ]
+ },
+ "https://pub-1a24c863e9654cf59be6136420ba1770.r2.dev/willow/willow-42.jpg": {
+  "stem": "willow/willow-42",
+  "hash": "eb3e5269",
+  "w": 1800,
+  "h": 1350,
+  "widths": [
+   480,
+   960,
+   1600
+  ]
+ },
+ "https://pub-1a24c863e9654cf59be6136420ba1770.r2.dev/willow/willow-43.jpg": {
+  "stem": "willow/willow-43",
+  "hash": "c7537534",
+  "w": 1800,
+  "h": 1350,
+  "widths": [
+   480,
+   960,
+   1600
+  ]
+ },
+ "https://pub-1a24c863e9654cf59be6136420ba1770.r2.dev/willow/willow-44.jpg": {
+  "stem": "willow/willow-44",
+  "hash": "43ae55b2",
+  "w": 1800,
+  "h": 1350,
+  "widths": [
+   480,
+   960,
+   1600
+  ]
+ },
+ "https://pub-1a24c863e9654cf59be6136420ba1770.r2.dev/willow/willow-45.jpg": {
+  "stem": "willow/willow-45",
+  "hash": "786e9473",
+  "w": 1800,
+  "h": 1350,
+  "widths": [
+   480,
+   960,
+   1600
+  ]
+ },
+ "https://pub-1a24c863e9654cf59be6136420ba1770.r2.dev/willow/willow-46.jpg": {
+  "stem": "willow/willow-46",
+  "hash": "4b23dc54",
+  "w": 1800,
+  "h": 1350,
+  "widths": [
+   480,
+   960,
+   1600
+  ]
+ },
+ "https://pub-1a24c863e9654cf59be6136420ba1770.r2.dev/willow/willow-47.jpg": {
+  "stem": "willow/willow-47",
+  "hash": "4f9aabc1",
+  "w": 1800,
+  "h": 1350,
+  "widths": [
+   480,
+   960,
+   1600
+  ]
+ },
+ "https://pub-1a24c863e9654cf59be6136420ba1770.r2.dev/willow/willow-48.jpg": {
+  "stem": "willow/willow-48",
+  "hash": "e218bacf",
+  "w": 1800,
+  "h": 1350,
+  "widths": [
+   480,
+   960,
+   1600
+  ]
+ },
+ "https://pub-1a24c863e9654cf59be6136420ba1770.r2.dev/willow/willow-49.jpg": {
+  "stem": "willow/willow-49",
+  "hash": "fb2e6e73",
+  "w": 1800,
+  "h": 1601,
+  "widths": [
+   480,
+   960,
+   1600
+  ]
+ },
+ "https://pub-1a24c863e9654cf59be6136420ba1770.r2.dev/willow/willow-50.jpg": {
+  "stem": "willow/willow-50",
+  "hash": "4802f3f7",
+  "w": 1800,
+  "h": 1350,
+  "widths": [
+   480,
+   960,
+   1600
+  ]
+ },
+ "https://pub-1a24c863e9654cf59be6136420ba1770.r2.dev/willow/willow-51.jpg": {
+  "stem": "willow/willow-51",
+  "hash": "6982b893",
+  "w": 1800,
+  "h": 1350,
+  "widths": [
+   480,
+   960,
+   1600
+  ]
+ },
+ "https://pub-1a24c863e9654cf59be6136420ba1770.r2.dev/willow/willow-52.jpg": {
+  "stem": "willow/willow-52",
+  "hash": "4888681e",
+  "w": 1800,
+  "h": 1350,
+  "widths": [
+   480,
+   960,
+   1600
+  ]
+ },
+ "https://pub-1a24c863e9654cf59be6136420ba1770.r2.dev/willow/willow-53.jpg": {
+  "stem": "willow/willow-53",
+  "hash": "eab7c9f0",
+  "w": 1800,
+  "h": 1350,
+  "widths": [
+   480,
+   960,
+   1600
+  ]
+ },
+ "https://pub-1a24c863e9654cf59be6136420ba1770.r2.dev/willow/willow-54.jpg": {
+  "stem": "willow/willow-54",
+  "hash": "20c8abaa",
+  "w": 1800,
+  "h": 1350,
+  "widths": [
+   480,
+   960,
+   1600
+  ]
+ },
+ "https://pub-1a24c863e9654cf59be6136420ba1770.r2.dev/willow/willow-55.jpg": {
+  "stem": "willow/willow-55",
+  "hash": "3daf7cec",
+  "w": 1800,
+  "h": 1350,
+  "widths": [
+   480,
+   960,
+   1600
+  ]
+ },
+ "https://pub-1a24c863e9654cf59be6136420ba1770.r2.dev/willow/willow-56.jpg": {
+  "stem": "willow/willow-56",
+  "hash": "9a271b73",
+  "w": 1800,
+  "h": 1600,
+  "widths": [
+   480,
+   960,
+   1600
+  ]
+ },
+ "https://pub-1a24c863e9654cf59be6136420ba1770.r2.dev/willow/willow-57.jpg": {
+  "stem": "willow/willow-57",
+  "hash": "a51e00b6",
+  "w": 1800,
+  "h": 1350,
+  "widths": [
+   480,
+   960,
+   1600
+  ]
+ },
+ "https://pub-1a24c863e9654cf59be6136420ba1770.r2.dev/willow/willow-58.jpg": {
+  "stem": "willow/willow-58",
+  "hash": "3fe8980a",
+  "w": 1350,
+  "h": 1800,
+  "widths": [
+   480,
+   960,
+   1350
+  ]
+ },
+ "https://pub-1a24c863e9654cf59be6136420ba1770.r2.dev/childhood/childhood-01.jpg": {
+  "stem": "childhood/childhood-01",
+  "hash": "f74970c1",
+  "w": 1600,
+  "h": 1200,
+  "widths": [
+   480,
+   960,
+   1600
+  ]
+ },
+ "https://pub-1a24c863e9654cf59be6136420ba1770.r2.dev/childhood/childhood-02.jpg": {
+  "stem": "childhood/childhood-02",
+  "hash": "15e80c91",
+  "w": 1024,
+  "h": 681,
+  "widths": [
+   480,
+   960,
+   1024
+  ]
+ },
+ "https://pub-1a24c863e9654cf59be6136420ba1770.r2.dev/childhood/childhood-03.jpg": {
+  "stem": "childhood/childhood-03",
+  "hash": "8d05a3d4",
+  "w": 1200,
+  "h": 1600,
+  "widths": [
+   480,
+   960,
+   1200
+  ]
+ },
+ "https://pub-1a24c863e9654cf59be6136420ba1770.r2.dev/childhood/childhood-04.jpg": {
+  "stem": "childhood/childhood-04",
+  "hash": "854a60e7",
+  "w": 900,
+  "h": 1600,
+  "widths": [
+   480,
+   900
+  ]
+ },
+ "https://pub-1a24c863e9654cf59be6136420ba1770.r2.dev/childhood/childhood-05.jpg": {
+  "stem": "childhood/childhood-05",
+  "hash": "f689eb48",
+  "w": 1600,
+  "h": 1200,
+  "widths": [
+   480,
+   960,
+   1600
+  ]
+ },
+ "https://pub-1a24c863e9654cf59be6136420ba1770.r2.dev/childhood/childhood-06.jpg": {
+  "stem": "childhood/childhood-06",
+  "hash": "5400be21",
+  "w": 1600,
+  "h": 1200,
+  "widths": [
+   480,
+   960,
+   1600
+  ]
+ },
+ "https://pub-1a24c863e9654cf59be6136420ba1770.r2.dev/childhood/childhood-07.jpg": {
+  "stem": "childhood/childhood-07",
+  "hash": "a11c320f",
+  "w": 900,
+  "h": 1600,
+  "widths": [
+   480,
+   900
+  ]
+ },
+ "https://pub-1a24c863e9654cf59be6136420ba1770.r2.dev/childhood/childhood-08.jpg": {
+  "stem": "childhood/childhood-08",
+  "hash": "4d90491e",
+  "w": 4032,
+  "h": 3024,
+  "widths": [
+   480,
+   960,
+   1600
+  ]
+ },
+ "https://pub-1a24c863e9654cf59be6136420ba1770.r2.dev/childhood/childhood-09.jpg": {
+  "stem": "childhood/childhood-09",
+  "hash": "97aa4dac",
+  "w": 4032,
+  "h": 3024,
+  "widths": [
+   480,
+   960,
+   1600
+  ]
+ },
+ "https://pub-1a24c863e9654cf59be6136420ba1770.r2.dev/childhood/childhood-10.jpg": {
+  "stem": "childhood/childhood-10",
+  "hash": "95d9a038",
+  "w": 4032,
+  "h": 3024,
+  "widths": [
+   480,
+   960,
+   1600
+  ]
+ },
+ "https://pub-1a24c863e9654cf59be6136420ba1770.r2.dev/childhood/childhood-11.jpg": {
+  "stem": "childhood/childhood-11",
+  "hash": "75bc297f",
+  "w": 4032,
+  "h": 3024,
+  "widths": [
+   480,
+   960,
+   1600
+  ]
+ },
+ "https://pub-1a24c863e9654cf59be6136420ba1770.r2.dev/childhood/childhood-12.jpg": {
+  "stem": "childhood/childhood-12",
+  "hash": "8acc4352",
+  "w": 3024,
+  "h": 4032,
+  "widths": [
+   480,
+   960,
+   1600
+  ]
+ },
+ "https://pub-1a24c863e9654cf59be6136420ba1770.r2.dev/childhood/childhood-13.jpg": {
+  "stem": "childhood/childhood-13",
+  "hash": "8e2140fa",
+  "w": 4032,
+  "h": 3024,
+  "widths": [
+   480,
+   960,
+   1600
+  ]
+ },
+ "https://pub-1a24c863e9654cf59be6136420ba1770.r2.dev/childhood/childhood-14.jpg": {
+  "stem": "childhood/childhood-14",
+  "hash": "ab75a79a",
+  "w": 1280,
+  "h": 960,
+  "widths": [
+   480,
+   960,
+   1280
+  ]
+ },
+ "https://pub-1a24c863e9654cf59be6136420ba1770.r2.dev/childhood/childhood-15.jpg": {
+  "stem": "childhood/childhood-15",
+  "hash": "41b04934",
+  "w": 3008,
+  "h": 2000,
+  "widths": [
+   480,
+   960,
+   1600
+  ]
+ },
+ "https://pub-1a24c863e9654cf59be6136420ba1770.r2.dev/childhood/childhood-16.jpg": {
+  "stem": "childhood/childhood-16",
+  "hash": "a203238a",
+  "w": 1200,
+  "h": 1600,
+  "widths": [
+   480,
+   960,
+   1200
+  ]
+ },
+ "https://pub-1a24c863e9654cf59be6136420ba1770.r2.dev/childhood/childhood-17.jpg": {
+  "stem": "childhood/childhood-17",
+  "hash": "4cf7dd7e",
+  "w": 1600,
+  "h": 900,
+  "widths": [
+   480,
+   960,
+   1600
+  ]
+ }
+}

@@ -19,3 +19,5 @@ masters/
 prototype/img/
 build/uploaded.json
 build/film-out/
+build/out-photos/
+build/uploaded-photos.json

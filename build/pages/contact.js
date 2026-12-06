@@ -8,7 +8,7 @@
       fetch('https://script.google.com/macros/s/AKfycbxOW7UbzYoJh888mfOREAfyPgH2zxU4Uo93clAHD0Cmqt9CIzzIzG0G1Go_wEy2g_ep/exec?' + params.toString(), { mode: 'no-cors' }).catch(() => {});
 
       const msg = document.getElementById('newsletterMessage');
-      msg.textContent = 'Got it — you\'ll be added to the list.';
+      msg.textContent = 'Got it, you\'ll be added.';
       msg.className = 'form-message success';
       msg.style.display = 'block';
       this.reset();
