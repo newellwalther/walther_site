@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Walther Air — Andrew Newell Walther</title>
+  <title>Walther Air | Andrew Newell Walther</title>
   <meta name="robots" content="noindex, nofollow">
   <link rel="icon" type="image/png" href="images/cheese-wedge.png">
   <link rel="stylesheet" href="style.css" />
@@ -50,7 +50,7 @@
       cursor: crosshair;
     }
 
-    /* Name entry overlay — sits centered over canvas */
+    /* Name entry overlay - sits centered over canvas */
     #nameEntry {
       display: none;
       position: absolute;
@@ -147,7 +147,7 @@
   </div>
 
   <div id="gameWrap">
-    <div id="scoreBar">HIGH SCORE: <span id="highScoreText">&nbsp;—</span></div>
+    <div id="scoreBar">HIGH SCORE: <span id="highScoreText">&nbsp;-</span></div>
     <div class="game-container">
       <canvas id="gameCanvas" width="800" height="400"></canvas>
       <div id="nameEntry">
@@ -207,7 +207,7 @@
     // Replace with your deployed GAS web app URL after setup
     var GAS_URL = 'https://script.google.com/macros/s/AKfycbxOW7UbzYoJh888mfOREAfyPgH2zxU4Uo93clAHD0Cmqt9CIzzIzG0G1Go_wEy2g_ep/exec';
 
-    // Plane PNG (150×84) — displayed at 100×56, nose at x≈+43 from pivot
+    // Plane PNG (150×84) - displayed at 100×56, nose at x≈+43 from pivot
     var planeImg = new Image();
     planeImg.src = 'images/cherokee-6-warped.png';
 
@@ -317,7 +317,7 @@
     });
 
     // ─────────────────────────────────────────
-    // DIFFICULTY — smooth ramp over time
+    // DIFFICULTY - smooth ramp over time
     // ─────────────────────────────────────────
     function getDiff() {
       var t = elapsed;
@@ -389,7 +389,7 @@
           plane.angle = 0.44;
         }
       } else if (postLoop) {
-        // Unrecoverable post-loop dive — no input, falls straight to ground
+        // Unrecoverable post-loop dive - no input, falls straight to ground
         plane.velY = Math.min(plane.velY + (GRAVITY + 0.6) * dt, 10);
         plane.y   += plane.velY * dt;
         plane.angle = 0.44;
@@ -406,7 +406,7 @@
         plane.angle += (targetAngle - plane.angle) * 0.13;
         plane.angle  = Math.max(-0.38, Math.min(0.44, plane.angle));
 
-        // Hypoxia check — 3-second countdown, then auto-descend triggers at 0
+        // Hypoxia check - 3-second countdown, then auto-descend triggers at 0
         if (plane.y < HYPOXIA_Y) {
           if (!hypoxiaActive) { hypoxiaActive = true; hypoxiaTimer = 0; }
           hypoxiaTimer += dt / 60;
@@ -441,7 +441,7 @@
       animals.forEach(function    (a) { a.x -= spd; });
       clouds.forEach(function     (c) { c.x -= spd; });
 
-      // Background scroll — mountain speed locked to runway liftoff speed
+      // Background scroll - mountain speed locked to runway liftoff speed
       bgOffset     -= bgSpeed * dt;
       // Ground hills scroll at tree speed
       groundOffset -= diff.speed * dt;
@@ -452,7 +452,7 @@
 
       // Lakes + fish
       lakes = lakes.filter(function (l) { return l.x > -l.w / 2 - 10; });
-      // Fish — remove if off-screen or shredded by prop
+      // Fish - remove if off-screen or shredded by prop
       var propX = PLANE_X + 42, propY = plane.y;
       fish = fish.filter(function (f) {
         if (f.y >= GROUND_Y + 8) return false;
@@ -487,7 +487,7 @@
       if (bearMilestone  > prevBearMilestone)  { prevBearMilestone  = bearMilestone;  animals.push({ x: W + 60, type: 'bear' }); }
       if (mooseMilestone > prevMooseMilestone) { prevMooseMilestone = mooseMilestone; animals.push({ x: W + 60, type: 'moose' }); }
 
-      // Collision — cloud → loop-de-loop, obstacle → crash (skip during loop)
+      // Collision - cloud → loop-de-loop, obstacle → crash (skip during loop)
       if (!looping) {
         var hit = checkCollision();
         if (hit === 'cloud') {
@@ -497,7 +497,7 @@
         }
       }
 
-      // Eagle diagonal swoop — ~4 seconds total
+      // Eagle diagonal swoop - ~4 seconds total
       if (eagleAnim) {
         eagleAnim.t += dt / 240;
         if (eagleAnim.t >= 1) eagleAnim = null;
@@ -543,12 +543,12 @@
       if (Math.random() < 0.022) {
         smallTrees.push({ x: W + 8, h: 12 + Math.random() * 30 });
       }
-      // Lakes — white ovals on the ground, source of jumping fish
+      // Lakes - white ovals on the ground, source of jumping fish
       if (Math.random() < 0.004) {
         var lw = 55 + Math.random() * 80;
         lakes.push({ x: W + lw / 2, w: lw });
       }
-      // Clouds — more height variation
+      // Clouds - more height variation
       if (Math.random() < diff.cloudChance) {
         var lastC = clouds[clouds.length - 1];
         if (!lastC || (W - lastC.x) >= 175) {
@@ -561,7 +561,7 @@
     }
 
     // ─────────────────────────────────────────
-    // COLLISION — forgiving AABB
+    // COLLISION - forgiving AABB
     // ─────────────────────────────────────────
     function checkCollision() {
       // Plane hitbox (smaller than visual)
@@ -580,7 +580,7 @@
         if (px < tRight && px + pw > tLeft && py + ph > tTop) return 'obstacle';
       }
 
-      // Clouds — returns 'cloud' so caller can trigger inversion instead of crash
+      // Clouds - returns 'cloud' so caller can trigger inversion instead of crash
       for (i = 0; i < clouds.length; i++) {
         c = clouds[i];
         var cLeft  = c.x - c.w / 2;
@@ -628,7 +628,7 @@
       var cx = PLANE_X, cy = plane.y;
       var flameColors = ['#ffdd00', '#ffaa00', '#ff6600', '#dd2200'];
       function rv(n) { return Math.random() * n; }
-      // Flames — shoot upward from impact point
+      // Flames - shoot upward from impact point
       for (var i = 0; i < 22; i++) {
         crashParticles.push({
           x: cx + (Math.random() - 0.5) * 28,
@@ -641,7 +641,7 @@
           color: flameColors[Math.floor(Math.random() * flameColors.length)]
         });
       }
-      // Blood — spray outward in all directions, heavy volume
+      // Blood - spray outward in all directions, heavy volume
       for (var i = 0; i < 55; i++) {
         var angle = Math.random() * Math.PI * 2;
         var spd   = 1.5 + rv(9);
@@ -772,14 +772,14 @@
     function updateScoreBar() {
       var el = document.getElementById('highScoreText');
       if (globalBest && globalBest.score > 0) {
-        el.textContent = '  ' + globalBest.user.toUpperCase() + '  —  ' + formatTime(globalBest.score);
+        el.textContent = '  ' + globalBest.user.toUpperCase() + '  -  ' + formatTime(globalBest.score);
       } else {
-        el.textContent = '  —';
+        el.textContent = '  -';
       }
     }
 
     // ─────────────────────────────────────────
-    // DRAWING — mountains (filled silhouettes, 3 distinct profiles)
+    // DRAWING - mountains (filled silhouettes, 3 distinct profiles)
     // ─────────────────────────────────────────
     var MTN_W = 800;
 
@@ -819,10 +819,10 @@
     }
 
     // ─────────────────────────────────────────
-    // DRAWING — ground (rolling hills)
+    // DRAWING - ground (rolling hills)
     // ─────────────────────────────────────────
     function hillY(x) {
-      // gentle compound sine — scrolls with groundOffset
+      // gentle compound sine - scrolls with groundOffset
       var o = x - groundOffset * 0.55;
       return GROUND_Y
         + Math.sin(o * 0.011) * 7
@@ -842,7 +842,7 @@
       ctx.closePath();
       ctx.fill();
 
-      // Lakes — white ovals sitting on the ground (Alaskan ponds)
+      // Lakes - white ovals sitting on the ground (Alaskan ponds)
       ctx.fillStyle = '#f0f0f0';
       lakes.forEach(function (l) {
         ctx.beginPath();
@@ -863,7 +863,7 @@
     }
 
     // ─────────────────────────────────────────
-    // DRAWING — trees (tiered pine silhouette)
+    // DRAWING - trees (tiered pine silhouette)
     // ─────────────────────────────────────────
     function drawTree(cx, totalH) {
       ctx.fillStyle = '#000';
@@ -894,7 +894,7 @@
     }
 
     // ─────────────────────────────────────────
-    // DRAWING — log cabin
+    // DRAWING - log cabin
     // ─────────────────────────────────────────
     function drawCabin(cx, h) {
       ctx.fillStyle = '#000';
@@ -917,7 +917,7 @@
     }
 
     // ─────────────────────────────────────────
-    // DRAWING — totem pole (PNG, canvas fallback)
+    // DRAWING - totem pole (PNG, canvas fallback)
     // ─────────────────────────────────────────
     function drawTotem(cx, h) {
       if (totemImg.complete && totemImg.naturalWidth) {
@@ -926,7 +926,7 @@
         var dw = Math.min(dh * aspect, 60); // cap width so it doesn't sprawl
         ctx.drawImage(totemImg, cx - dw / 2, GROUND_Y - dh, dw, dh);
       } else {
-        // Fallback: canvas totem — post + two horizontal crossarms
+        // Fallback: canvas totem - post + two horizontal crossarms
         ctx.fillStyle = '#000';
         var postW = Math.max(8, Math.round(h * 0.12));
         ctx.fillRect(cx - postW / 2, GROUND_Y - h, postW, h);
@@ -938,11 +938,11 @@
     }
 
     // ─────────────────────────────────────────
-    // DRAWING — igloo
+    // DRAWING - igloo
     // ─────────────────────────────────────────
     function drawIgloo(cx, h) {
       ctx.fillStyle = '#000';
-      // Main dome — h is the dome radius
+      // Main dome - h is the dome radius
       ctx.beginPath();
       ctx.arc(cx, GROUND_Y, h, Math.PI, 0);
       ctx.closePath();
@@ -956,7 +956,7 @@
     }
 
     // ─────────────────────────────────────────
-    // DRAWING — seal
+    // DRAWING - seal
     // ─────────────────────────────────────────
     function drawSeal(cx, h) {
       ctx.fillStyle = '#000';
@@ -989,7 +989,7 @@
     }
 
     // ─────────────────────────────────────────
-    // DRAWING — jumping fish
+    // DRAWING - jumping fish
     // ─────────────────────────────────────────
     function drawFish(f) {
       ctx.save();
@@ -1016,7 +1016,7 @@
     }
 
     // ─────────────────────────────────────────
-    // DRAWING — crash debris pieces
+    // DRAWING - crash debris pieces
     // ─────────────────────────────────────────
     function drawCrashPieces() {
       if (!planeImg.complete || !planeImg.naturalWidth) return;
@@ -1030,7 +1030,7 @@
       });
     }
 
-    // DRAWING — crash flames and blood particles
+    // DRAWING - crash flames and blood particles
     function drawCrashParticles() {
       crashParticles.forEach(function (p) {
         if (p.life <= 0) return;
@@ -1055,7 +1055,7 @@
     }
 
     // ─────────────────────────────────────────
-    // DRAWING — clouds (grey + black outline, round bubbles)
+    // DRAWING - clouds (grey + black outline, round bubbles)
     // ─────────────────────────────────────────
     function drawCloud(c) {
       var r     = c.bumpR;
@@ -1066,7 +1066,7 @@
 
       ctx.fillStyle = '#e2e2e2';
 
-      // Body fill (inset from sides — circles will round the edges)
+      // Body fill (inset from sides - circles will round the edges)
       if (c.w > 2 * r) {
         ctx.fillRect(left + r, 0, c.w - 2 * r, bottomY + r);
       }
@@ -1086,7 +1086,7 @@
     }
 
     // ─────────────────────────────────────────
-    // DRAWING — windsock (visible during runway)
+    // DRAWING - windsock (visible during runway)
     // ─────────────────────────────────────────
     function drawWindsock() {
       if (windsockX < -60 || windsockX > W + 20) return;
@@ -1097,7 +1097,7 @@
       ctx.fillRect(px - 2, GROUND_Y - poleH, 4, poleH);
       // Collar ring at top of pole
       ctx.fillRect(px - 5, GROUND_Y - poleH - 4, 10, 8);
-      // Sock body — tapers left (wind from right, plane taking off into wind)
+      // Sock body - tapers left (wind from right, plane taking off into wind)
       var ty = GROUND_Y - poleH + 2;
       ctx.beginPath();
       ctx.moveTo(px + 4, ty - 8);    // top of mouth
@@ -1108,7 +1108,7 @@
     }
 
     // ─────────────────────────────────────────
-    // DRAWING — fish shred bits
+    // DRAWING - fish shred bits
     // ─────────────────────────────────────────
     function drawFishBits() {
       fishBits.forEach(function (b) {
@@ -1122,7 +1122,7 @@
     }
 
     // ─────────────────────────────────────────
-    // DRAWING — plane PNG + spinning prop
+    // DRAWING - plane PNG + spinning prop
     // ─────────────────────────────────────────
     function drawPlane() {
       ctx.save();
@@ -1134,7 +1134,7 @@
         ctx.drawImage(planeImg, PLANE_IMG_X, PLANE_IMG_Y, PLANE_IMG_W, PLANE_IMG_H);
       }
 
-      // Propeller — overlaps nose cone
+      // Propeller - overlaps nose cone
       ctx.fillStyle = '#000';
       ctx.save();
       ctx.translate(40, 9);
@@ -1155,7 +1155,7 @@
     }
 
     // ─────────────────────────────────────────
-    // DRAWING — bear silhouette on ground
+    // DRAWING - bear silhouette on ground
     // ─────────────────────────────────────────
     function drawBear(x) {
       ctx.fillStyle = '#000';
@@ -1192,7 +1192,7 @@
     }
 
     // ─────────────────────────────────────────
-    // DRAWING — moose (PNG, canvas fallback)
+    // DRAWING - moose (PNG, canvas fallback)
     // ─────────────────────────────────────────
     function drawMoose(x) {
       if (mooseImg.complete && mooseImg.naturalWidth) {
@@ -1201,7 +1201,7 @@
         var dw = dh * aspect;
         ctx.drawImage(mooseImg, x - dw / 2, GROUND_Y - dh, dw, dh);
       } else {
-        // Fallback: canvas moose silhouette — legs, body, neck, head, antlers
+        // Fallback: canvas moose silhouette - legs, body, neck, head, antlers
         ctx.fillStyle = '#000';
         var base = GROUND_Y - 2;
         // Legs
@@ -1244,8 +1244,8 @@
     }
 
     // ─────────────────────────────────────────
-    // DRAWING — decorative eagle (diagonal swoop, top-right → bottom-center)
-    // Path stays in right half of screen — plane is at x=118, eagle never
+    // DRAWING - decorative eagle (diagonal swoop, top-right → bottom-center)
+    // Path stays in right half of screen - plane is at x=118, eagle never
     // reaches below x=400, so no visual confusion with obstacles.
     // ─────────────────────────────────────────
     function drawEagle() {
@@ -1270,7 +1270,7 @@
     }
 
     // ─────────────────────────────────────────
-    // DRAWING — timer + high score proximity (top-right)
+    // DRAWING - timer + high score proximity (top-right)
     // ─────────────────────────────────────────
     function drawTimer() {
       var boxH = (fishCount > 0) ? 70 : 53;
@@ -1305,7 +1305,7 @@
         var countStr = '\xD7' + fishCount;
         ctx.font = '11px Georgia, serif';
         var tw = ctx.measureText(countStr).width;
-        // Canvas fish icon — nose to the right, center at (iconX, 60)
+        // Canvas fish icon - nose to the right, center at (iconX, 60)
         var iconX = W - 8 - tw - 8;
         ctx.save();
         ctx.translate(iconX, 60);
@@ -1338,14 +1338,14 @@
     }
 
     // ─────────────────────────────────────────
-    // DRAWING — hypoxia alert (3-2-1 countdown)
+    // DRAWING - hypoxia alert (3-2-1 countdown)
     // ─────────────────────────────────────────
     function drawHypoxia() {
       ctx.textAlign = 'center';
       if (autoDescending) {
         ctx.font = 'bold 14px Georgia, serif';
         ctx.fillStyle = '#000';
-        ctx.fillText('HYPOXIA — AUTO DESCENDING', W / 2, HYPOXIA_Y + 24);
+        ctx.fillText('HYPOXIA: AUTO DESCENDING', W / 2, HYPOXIA_Y + 24);
       } else {
         // Pulsing countdown: 3-2-1, grows within each second
         var remain = HYPOXIA_DUR - hypoxiaTimer;
@@ -1356,13 +1356,13 @@
         ctx.fillStyle = '#000';
         ctx.fillText(count, W / 2, HYPOXIA_Y + sz + 2);
         ctx.font = 'bold 11px Georgia, serif';
-        ctx.fillText('HYPOXIA — DESCEND NOW', W / 2, HYPOXIA_Y + sz + 18);
+        ctx.fillText('HYPOXIA: DESCEND NOW', W / 2, HYPOXIA_Y + sz + 18);
       }
       ctx.textAlign = 'left';
     }
 
     // ─────────────────────────────────────────
-    // DRAWING — intro screen
+    // DRAWING - intro screen
     // ─────────────────────────────────────────
     function drawIntro() {
       ctx.fillStyle = 'rgba(255,255,255,0.92)';
@@ -1377,7 +1377,7 @@
       ctx.font = '13px Georgia, serif';
       var lines = [
         'Keep the plane aloft. Avoid trees and clouds.',
-        'Flying too high triggers a hypoxia alert — descend fast.',
+        'Flying too high triggers a hypoxia alert, so descend fast.',
         'Fish strikes earn a 3-second time bonus.',
         '',
         'Repeatedly press to climb.  Release to descend.',
@@ -1391,7 +1391,7 @@
     }
 
     // ─────────────────────────────────────────
-    // DRAWING — game over overlay
+    // DRAWING - game over overlay
     // ─────────────────────────────────────────
     function drawGameOver() {
       var bw = 282, bh = 112;
@@ -1426,7 +1426,7 @@
       ctx.fillStyle = '#fff';
       ctx.fillRect(0, 0, W, H);
 
-      // Mountain silhouettes — far to near, each with distinct profile
+      // Mountain silhouettes - far to near, each with distinct profile
       var scroll = -bgOffset;
       drawMtnSilhouette(MTN_FAR,  scroll);
       drawMtnSilhouette(MTN_MID,  scroll);
@@ -1489,7 +1489,7 @@
     fetchGlobalBest();
     requestAnimationFrame(loop);
 
-    // Hit counter — record this page visit and display total
+    // Hit counter - record this page visit and display total
     fetch(GAS_URL + '?type=air_hit')
       .then(function (r) { return r.json(); })
       .then(function (d) {
