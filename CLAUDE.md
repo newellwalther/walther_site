@@ -1,5 +1,30 @@
 # walther.website — Claude Code Reference
 
+## Where we stopped (languages, Phase 5; saved 2026-12-10)
+
+Committed locally on `main`, **not pushed**. The language build and 7 of 8
+locale drafts exist; see "Translations" below for how it works. Remaining:
+
+1. **`build/locales/id.json`** (Indonesian). Same shape as `ja.json`. Until it
+   exists, a full `node build.mjs` / `node pages.mjs` stops with a missing-file
+   error; `BUILD_LANGS=en,ja,...` works in the meantime.
+2. **Full build, then fix every `dataText` warning** that `build.mjs` prints,
+   run `node verify-i18n.mjs`, and check the output for em dashes and for
+   English left in translated pages.
+3. **Sitemap entries** for every language version of every generated page
+   (and keep the `hreflang` tags). Not built yet.
+4. **Back-translations file** (English, every language) of About, Contact and
+   the film text, for Mr. Walther to read. Fix drift, wait for his approval,
+   then set `review.status` in the locale files. Vietnamese and Chinese native
+   review is still pending.
+
+The regenerated English pages (`about.html`, `paintings/`, `drawings/` and so
+on) are deliberately **not** committed: they now carry the redirect script and
+`hreflang` links, and must not go live before the translated pages exist.
+Do not push until all four steps are done and he has approved. Also still
+waiting: `img.walther.website` (R2 custom domain) once he confirms the
+Cloudflare zone is Active.
+
 > Read `ARCHITECTURE.md` in full before making any structural change
 > (nav, hosting/deploy assumptions, the gallery system, TMAC). It documents
 > the site as verified directly against the code and the live site, and

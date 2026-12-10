@@ -1,0 +1,32 @@
+/* Loaded on translated pages only (/zh-hans/, /zh-hant/, /ja/, /ko/, /ar/, /vi/, /th/, /id/). English pages never load this.
+   Fonts: system fonts only, so no CJK/Arabic/Thai download. Source Serif 4 still handles any Latin text (names, titles). */
+:lang(zh-Hans){--serif:"Source Serif 4","Songti SC","Noto Serif CJK SC","Source Han Serif SC","SimSun",serif}
+:lang(zh-Hant){--serif:"Source Serif 4","Songti TC","Noto Serif CJK TC","Source Han Serif TC","PMingLiU",serif}
+:lang(ja){--serif:"Source Serif 4","Hiragino Mincho ProN","Yu Mincho","Noto Serif CJK JP","Source Han Serif JP",serif}
+:lang(ko){--serif:"Source Serif 4","AppleMyungjo","Nanum Myeongjo","Noto Serif CJK KR","Source Han Serif K",serif}
+:lang(ar){--serif:"Source Serif 4","Geeza Pro","Noto Naskh Arabic","Traditional Arabic","Times New Roman",serif}
+:lang(th){--serif:"Source Serif 4","Thonburi","Sarabun","Noto Serif Thai","Tahoma",serif}
+/* Line height: CJK and Thai need more air than Latin. */
+:lang(zh-Hans) body,:lang(zh-Hant) body,:lang(ja) body,:lang(ko) body{line-height:1.8}
+:lang(th) body{line-height:1.85}
+:lang(ar) body{line-height:1.9}
+/* Tracking breaks Arabic letter joining and looks wrong in CJK/Thai: switch it off everywhere it is set. */
+:lang(ar) *,:lang(th) *,:lang(zh-Hans) *,:lang(zh-Hant) *,:lang(ja) *,:lang(ko) *{letter-spacing:0!important}
+/* Italics are synthetic in these scripts; keep titles upright. */
+:lang(ar) em,:lang(th) em,:lang(zh-Hans) em,:lang(zh-Hant) em,:lang(ja) em,:lang(ko) em{font-style:normal}
+
+/* Right-to-left (Arabic). The base stylesheets use physical left/right in a few places; mirror them here. */
+[dir=rtl] .page h1,[dir=rtl] .page h2,[dir=rtl] .wip-center,[dir=rtl] footer.site{text-align:right}
+[dir=rtl] .page ul{padding-left:0;padding-right:1.25rem}
+[dir=rtl] .press-section h2 small{margin-left:0;margin-right:.75rem}
+[dir=rtl] .visitor-counter{margin-left:0;margin-right:.5rem}
+[dir=rtl] .skip{left:auto;right:-999px}
+[dir=rtl] .skip:focus{left:auto;right:0}
+/* Road numbers, file names and other Latin runs stay left-to-right inside Arabic text. */
+[dir=rtl] .roads-section p,[dir=rtl] .cv-section p{unicode-bidi:plaintext}
+/* The image viewer is a picture carousel, not text: keep its geometry (arrows, swipe, counters) left-to-right. */
+[dir=rtl] .vw{direction:ltr}
+[dir=rtl] .vw-t,[dir=rtl] .vw-links{direction:rtl}
+[dir=rtl] .vw-t{text-align:right}
+/* Dates in the press list: keep the numerals together. */
+[dir=rtl] .press-list .d{unicode-bidi:plaintext}

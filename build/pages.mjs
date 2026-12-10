@@ -3,7 +3,8 @@
 // inlined at the end of the page (used for the click-to-rotate title easter eggs on About and Contact; leave them alone).
 import fs from 'node:fs';
 import path from 'node:path';
-import { SITE, shell, write, esc, root } from './shell.mjs';
+import { SITE, L, lang, LANGS, setLang, fmt, shell, write, esc, root } from './shell.mjs';
+import { localizedBody } from './i18n-pages.mjs';
 import { filmPage } from './film-page.mjs';
 
 const here = path.dirname(new URL(import.meta.url).pathname);
@@ -25,17 +26,35 @@ function photoPictures(body) {
 const dir = path.join(here, 'pages');
 const SKIP = new Set(['press', 'text']); // built by their own code below
 
-for (const f of fs.readdirSync(dir).filter(f => f.endsWith('.html'))) {
-  const name = f.replace(/\.html$/, '');
-  if (SKIP.has(name)) continue;
-  const src = fs.readFileSync(path.join(dir, f), 'utf8');
-  const m = /^<!--meta (.*?) -->\n/s.exec(src); const meta = JSON.parse(m[1]); let body = src.slice(m[0].length);
-  body = pageBody(body, meta);
-  const js = path.join(dir, name + '.js');
-  const scripts = fs.existsSync(js) ? `<script>\n${fs.readFileSync(js, 'utf8')}</script>\n` : '';
-  const noDash = s => String(s || '').replace(/ \u2014 /g, ' | ');
-  write(`${name}.html`, shell({ title: noDash(meta.title), desc: noDash(meta.desc), path: meta.path, ogImage: meta.og || SITE + '/images/portrait-bw.png', ogWide: false, current: meta.current || '', body, scripts }));
-  console.log('page', name);
+function staticPages() {
+  for (const f of fs.readdirSync(dir).filter(f => f.endsWith('.html'))) {
+    const name = f.replace(/\.html$/, '');
+    if (SKIP.has(name)) continue;
+    const src = fs.readFileSync(path.join(dir, f), 'utf8');
+    const m = /^<!--meta (.*?) -->\n/s.exec(src); const meta = JSON.parse(m[1]); let body = src.slice(m[0].length);
+    const noDash = s => String(s || '').replace(/ \u2014 /g, ' | ');
+    let title = noDash(meta.title), desc = noDash(meta.desc), js = path.join(dir, name + '.js');
+    let scripts = fs.existsSync(js) ? `<script>\n${fs.readFileSync(js, 'utf8')}</script>\n` : '';
+    if (lang.code !== 'en') {
+      // Translated page: same meta (path, current, og, wide), translated title/description/body.
+      const T = L.pages[name];
+      title = T.title; desc = T.desc || '';
+      body = localizedBody(name, body);
+      if (name === 'contact') scripts = localizeContactJs(scripts);
+    }
+    body = pageBody(body, meta);
+    write(`${name}.html`, shell({ title, desc, path: meta.path, ogImage: meta.og || SITE + '/images/portrait-bw.png', ogWide: false, current: meta.current || '', body, scripts }));
+    console.log(lang.code, 'page', name);
+  }
+}
+
+// contact.js shows two messages on screen. Swap those two literals (and nothing else: the title easter egg in the same
+// file is left exactly as it is). The email subject/body stay English because they are written to the artist.
+function localizeContactJs(scripts) {
+  const C = L.pages.contact, one = (a, b) => { if (scripts.split(a).length !== 2) throw new Error('i18n: contact.js string not found once: ' + a); scripts = scripts.replace(a, () => b); };
+  one("'Got it, you\\'ll be added.'", JSON.stringify(C.subscribed));
+  one("'Opening your email client...'", JSON.stringify(C.opening));
+  return scripts;
 }
 
 // Turn a fragment into <main id="main" class="page ...">: drop its own <main> tags, keep its class.
@@ -47,14 +66,11 @@ export function pageBody(body, meta = {}) {
   return `<main id="main" class="${cls}">\n${body.trim()}\n</main>`;
 }
 
-filmPage();
-
 /* ---------- Press: rendered from press-data.json at build time ---------- */
-{
-  const SECTIONS = [['press', 'Press', 'newspapers & republications'], ['publication', 'Publications', 'comics & print'], ['exhibition', 'Exhibitions', 'records, booklets & catalogs'], ['profile', 'Profiles', 'institutional biographies']];
-  const LANGN = { vi: 'Tiếng Việt', en: 'English', fr: 'Français' };
-  const MON = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
-  const fd = d => { if (!d) return ''; const p = d.split('-'); return p.length === 1 ? p[0] : p.length === 2 ? `${MON[+p[1] - 1]} ${p[0]}` : `${+p[2]} ${MON[+p[1] - 1]} ${p[0]}`; };
+function pressPage() {
+  const X = L.press, SECTIONS = ['press', 'publication', 'exhibition', 'profile'].map(k => [k, X.sections[k][0], X.sections[k][1]]);
+  const LANGN = X.langNames, MON = L.date.months;
+  const fd = d => { if (!d) return ''; const p = d.split('-'); return p.length === 1 ? p[0] : p.length === 2 ? fmt(L.date.my, { m: MON[+p[1] - 1], y: p[0] }) : fmt(L.date.dmy, { d: +p[2], m: MON[+p[1] - 1], y: p[0] }); };
   const dt = e => e.dateLabel ? esc(e.dateLabel) : e.dateEnd ? `${fd(e.date)} –<br>${fd(e.dateEnd)}` : fd(e.date);
   const data = JSON.parse(fs.readFileSync(path.join(root, 'press-data.json'), 'utf8'));
   const all = data.entries || [];
@@ -66,9 +82,9 @@ filmPage();
   };
   const item = e => {
     const lang = e.lang || e.language; const notes = [];
-    if (e.kind === 'republication') notes.push('Republication' + (e.republicationOf ? ' · after ' + esc(e.republicationOf) : ''));
-    if (e.status === 'listed') notes.push('link not checked');
-    if (e.author) notes.push('by ' + esc(e.author));
+    if (e.kind === 'republication') notes.push(e.republicationOf ? fmt(X.republicationAfter, { pub: esc(e.republicationOf) }) : X.republication);
+    if (e.status === 'listed') notes.push(X.unchecked);
+    if (e.author) notes.push(fmt(X.by, { author: esc(e.author) }));
     return `<li lang="${esc(lang)}"><div class="d">${dt(e)}</div><div><p class="pub">${esc(e.publication)}${lang && lang !== 'en' ? ` &middot; ${esc(LANGN[lang] || lang)}` : ''}</p>` +
       `<h3 class="t"><a href="${esc(e.url)}" target="_blank" rel="noopener">${esc(e.title)}</a></h3>` +
       (e.translation ? `<p class="tr" lang="en">${esc(e.translation)}</p>` : '') +
@@ -81,12 +97,21 @@ filmPage();
     secs += `<section class="press-section"><h2>${label}<small>${note}</small></h2><ul class="press-list">${items.map(item).join('')}</ul></section>\n`;
   }
   const open = all.filter(e => e.status === 'unverified');
-  if (open.length) secs += `<section class="press-section"><h2>Still being traced</h2><p class="lede">Reported or remembered, not yet confirmed.</p><ul>${open.map(e => `<li><a href="${esc(e.url)}" target="_blank" rel="noopener">${esc(e.publication)}</a>, ${esc(fd(e.date))}. ${esc(e.description)}</li>`).join('')}</ul></section>`;
+  if (open.length) secs += `<section class="press-section"><h2>${esc(X.traced)}</h2><p class="lede">${esc(X.tracedLede)}</p><ul>${open.map(e => `<li><a href="${esc(e.url)}" target="_blank" rel="noopener">${esc(e.publication)}</a>, ${esc(fd(e.date))}. ${esc(e.description)}</li>`).join('')}</ul></section>`;
   const frag = fs.readFileSync(path.join(dir, 'press.html'), 'utf8');
   const meta = JSON.parse(/^<!--meta (.*?) -->/s.exec(frag)[1]);
-  const body = `<main id="main" class="page wide press"><header><h1>Press</h1></header>
-<p class="lede prose">An accumulating record of appearances in print and on screen: newspapers, comics, catalogs, exhibition papers, and the occasional wedding.</p>
-${secs}<p class="press-updated">Archive last updated November 2026</p></main>`;
-  write('press.html', shell({ title: 'Press | Andrew Newell Walther', desc: String(meta.desc || '').replace(/ — /g, ' | '), path: '/press.html', current: 'press', ogImage: meta.og || SITE + '/images/portrait-bw.png', ogWide: false, body }));
-  console.log('page press', all.length, 'entries');
+  const body = `<main id="main" class="page wide press"><header><h1>${esc(X.h1)}</h1></header>
+<p class="lede prose">${esc(X.lede)}</p>
+${secs}<p class="press-updated">${esc(X.updated)}</p></main>`;
+  write('press.html', shell({ title: X.title, desc: X.desc, path: '/press.html', current: 'press', ogImage: meta.og || SITE + '/images/portrait-bw.png', ogWide: false, body }));
+  console.log(lang.code, 'page press', all.length, 'entries');
+}
+
+// BUILD_LANGS=en (or a comma list) limits the run while a translation is unfinished.
+const only = process.env.BUILD_LANGS ? process.env.BUILD_LANGS.split(',') : null;
+for (const code of ['en', ...LANGS.map(l => l.code)].filter(c => !only || only.includes(c))) {
+  setLang(code);
+  staticPages();
+  filmPage();
+  pressPage();
 }

@@ -9,7 +9,7 @@ const here = path.dirname(new URL(import.meta.url).pathname);
 const root = path.resolve(here, '..');
 const cfg = JSON.parse(fs.readFileSync(path.join(here, 'config.json'), 'utf8'));
 const manifest = JSON.parse(fs.readFileSync(path.join(here, 'image-manifest.json'), 'utf8'));
-import { SITE, L, shell, esc, fmt, write, root as ROOT } from './shell.mjs';
+import { SITE, L, lang, LANGS, setLang, tr, missing, href, shell, esc, fmt, write, root as ROOT } from './shell.mjs';
 
 
 /* ---------- image helpers ---------- */
@@ -29,7 +29,7 @@ function picture(kind, series, work, im, o) {
     `width="${im.width}" height="${im.height}" alt="${esc(o.alt)}" ${o.eager ? (o.high ? 'fetchpriority="high"' : '') : 'loading="lazy" decoding="async"'}></picture>`;
 }
 
-const caption = w => [w.year, w.medium, w.dimensions].filter(Boolean).join(', ');
+const caption = w => [w.year, tr(w.medium), w.dimensions].filter(Boolean).join(', ');
 const availLabel = w => L.availability[w.availability] || '';
 function marker(w, withViews) {
   const parts = [];
@@ -43,14 +43,15 @@ const viewLabel = (w, k) => w.files[k].label || fmt(L.work.viewN, { n: k + 1 });
 /* ---------- pages ---------- */
 function seriesPath(kind, s) { return `/${kind}/${s.slug}/`; }
 function workPath(kind, s, w) { return `/${kind}/${s.slug}/${w.slug}/`; }
+const sLink = (kind, s) => href(seriesPath(kind, s)), wLink = (kind, s, w) => href(workPath(kind, s, w));
 
 function indexPage(kind, data) {
   const K = L.kinds[kind];
   const items = data.series.map(s => {
     const cover = s.works.find(w => w.slug === s.cover) || s.works[0];
     const im = manifest[`${kind}/${s.slug}/${cover.slug}`][0];
-    return `<li><a href="${seriesPath(kind, s)}"><span class="cover">${picture(kind, s, cover, im, { sizes: '(min-width:900px) 200px, 22vw', max: 960, alt: '', eager: true })}</span>` +
-      `<span><h2>${esc(s.title)}</h2><p>${esc(s.years)} &middot; ${esc(fmt(L.shown, { n: s.works.length }))}</p>${s.subtitle ? `<p>${esc(s.subtitle)}</p>` : ''}</span></a></li>`;
+    return `<li><a href="${sLink(kind, s)}"><span class="cover">${picture(kind, s, cover, im, { sizes: '(min-width:900px) 200px, 22vw', max: 960, alt: '', eager: true })}</span>` +
+      `<span><h2>${esc(s.title)}</h2><p>${esc(tr(s.years))} &middot; ${esc(fmt(L.shown, { n: s.works.length }))}</p>${s.subtitle ? `<p>${esc(tr(s.subtitle))}</p>` : ''}</span></a></li>`;
   }).join('\n');
   const first = data.series[0], fw = first.works.find(w => w.slug === first.cover) || first.works[0];
   write(`${kind}/index.html`, shell({
@@ -63,7 +64,7 @@ function viewerData(kind, s, works, mode) {
   return JSON.stringify({
     mode, base: imgBase(kind) + '/' + s.slug, s: L.viewer,
     works: works.map(w => ({
-      slug: w.slug, title: w.title, cap: caption(w), avail: availLabel(w), url: workPath(kind, s, w),
+      slug: w.slug, title: w.title, cap: caption(w), avail: availLabel(w), url: wLink(kind, s, w),
       images: manifest[`${kind}/${s.slug}/${w.slug}`].map((im, k) => ({ n: im.name, h: im.hash, w: im.width, hh: im.height, ws: im.widths, lq: im.lqip, l: w.files[k].label || '' }))
     }))
   }).replace(/</g, '\\u003c');
@@ -73,16 +74,16 @@ function seriesPage(kind, s) {
   const K = L.kinds[kind];
   const cells = s.works.map((w, i) => {
     const im = manifest[`${kind}/${s.slug}/${w.slug}`][0];
-    return `<li><a href="${workPath(kind, s, w)}" data-vw="${i}" data-i="${i}"><span class="mat">${picture(kind, s, w, im, { sizes: '(min-width:900px) 22vw, (min-width:560px) 30vw, 46vw', max: 960, alt: `${w.title}, ${w.year}`, eager: i < 4, high: i < 2 })}</span>` +
+    return `<li><a href="${wLink(kind, s, w)}" data-vw="${i}" data-i="${i}"><span class="mat">${picture(kind, s, w, im, { sizes: '(min-width:900px) 22vw, (min-width:560px) 30vw, 46vw', max: 960, alt: `${w.title}, ${w.year}`, eager: i < 4, high: i < 2 })}</span>` +
       `<span class="cap"><em>${esc(w.title)}</em><br>${esc(caption(w))}${marker(w, true)}</span></a></li>`;
   }).join('\n');
   const cover = s.works.find(w => w.slug === s.cover) || s.works[0];
-  const intro = s.description ? `<p class="intro">${esc(s.description)}</p>` : '';
+  const intro = s.description ? `<p class="intro">${esc(tr(s.description))}</p>` : '';
   write(`${kind}${'/' + s.slug}/index.html`, shell({
-    title: `${s.title} | ${K.title} | ${L.siteName}`, desc: s.description || `${s.title}, ${s.subtitle || K.title}. ${L.siteName}.`,
+    title: `${s.title} | ${K.title} | ${L.siteName}`, desc: tr(s.description) || `${s.title}, ${tr(s.subtitle) || K.title}. ${L.siteName}.`,
     path: seriesPath(kind, s), current: kind, ogImage: ogUrl(kind, s, cover),
-    body: `<main id="main" class="wrap"><p class="crumb"><a href="/${kind}/">${esc(K.title)}</a> / ${esc(s.title)}</p>
-<h1>${esc(s.title)}</h1><p class="meta">${esc(s.years)}${s.subtitle ? ' &middot; ' + esc(s.subtitle) : ''} &middot; ${esc(fmt(L.shown, { n: s.works.length }))}</p>
+    body: `<main id="main" class="wrap"><p class="crumb"><a href="${href('/' + kind + '/')}">${esc(K.title)}</a> / ${esc(s.title)}</p>
+<h1>${esc(s.title)}</h1><p class="meta">${esc(tr(s.years))}${s.subtitle ? ' &middot; ' + esc(tr(s.subtitle)) : ''} &middot; ${esc(fmt(L.shown, { n: s.works.length }))}</p>
 ${intro}<ul class="grid">\n${cells}\n</ul></main>`,
     scripts: `<script type="application/json" id="viewer-data">${viewerData(kind, s, s.works, 'series')}</script>\n<script src="/assets/viewer.js" defer></script>\n`
   }));
@@ -94,23 +95,23 @@ function workPage(kind, s, w, i, view = 0) {
   const big = im => imgUrl(kind, s, w, im, im.jpegWidths[im.jpegWidths.length - 1], 'jpg');
   const hero = ims[view], viewPath = workPath(kind, s, w) + (view ? `${view + 1}/` : '');
   const others = ims.map((im, k) => k).filter(k => k !== view);
-  const views = others.map(k => `<figure><a href="${workPath(kind, s, w)}${k ? `${k + 1}/` : ''}" data-vw="${k}">${picture(kind, s, w, ims[k], { sizes: '(min-width:1200px) 1200px, 100vw', alt: `${w.title}, ${viewLabel(w, k)}` })}</a><figcaption>${esc(viewLabel(w, k))}</figcaption></figure>`).join('\n');
+  const views = others.map(k => `<figure><a href="${wLink(kind, s, w)}${k ? `${k + 1}/` : ''}" data-vw="${k}">${picture(kind, s, w, ims[k], { sizes: '(min-width:1200px) 1200px, 100vw', alt: `${w.title}, ${viewLabel(w, k)}` })}</a><figcaption>${esc(viewLabel(w, k))}</figcaption></figure>`).join('\n');
   const subject = encodeURIComponent(fmt(L.work.inquirySubject, { title: w.title, year: w.year }));
   const dims = w.dimensions ? ', ' + w.dimensions : '';
-  const desc = fmt(L.work.descTemplate, { title: w.title, year: w.year, medium: w.medium, dims, series: s.title });
-  const lines = [w.year, w.medium, w.dimensions].filter(Boolean).map(esc).join('<br>');
+  const desc = fmt(L.work.descTemplate, { title: w.title, year: w.year, medium: tr(w.medium), dims, series: s.title });
+  const lines = [w.year, tr(w.medium), w.dimensions].filter(Boolean).map(esc).join('<br>');
   const heroLabel = ims.length > 1 ? `<figcaption class="hl">${w.files[view].label ? esc(w.files[view].label) + ' &middot; ' : ''}${view + 1} / ${ims.length}</figcaption>` : '';
   write(viewPath.slice(1) + 'index.html', shell({
     title: `${w.title}, ${w.year}${view ? ` (${viewLabel(w, view)})` : ''} | ${s.title} | ${L.siteName}`, desc, path: viewPath, canonicalPath: workPath(kind, s, w), current: kind,
     ogImage: view ? `${imgBase(kind)}/${s.slug}/${w.slug}/${hero.name}-og-${hero.hash}.jpg` : ogUrl(kind, s, w),
-    body: `<main id="main" class="work"><p class="crumb"><a href="/${kind}/">${esc(K.title)}</a> / <a href="${seriesPath(kind, s)}">${esc(s.title)}</a> / ${view ? `<a href="${workPath(kind, s, w)}">${esc(w.title)}</a>` : esc(w.title)}</p>
+    body: `<main id="main" class="work"><p class="crumb"><a href="${href('/' + kind + '/')}">${esc(K.title)}</a> / <a href="${sLink(kind, s)}">${esc(s.title)}</a> / ${view ? `<a href="${wLink(kind, s, w)}">${esc(w.title)}</a>` : esc(w.title)}</p>
 <figure class="hero"><a href="${big(hero)}" data-vw="${view}">${picture(kind, s, w, hero, { sizes: '(min-width:1200px) 1200px, 100vw', alt: `${w.title}, ${w.year}`, eager: true, high: true })}</a>${heroLabel}</figure>
 <div class="info"><h1>${esc(w.title)}</h1>
-<p class="cap2">${lines}<br>${esc(L.work.fromSeries)} <a href="${seriesPath(kind, s)}">${esc(s.title)}</a></p>
+<p class="cap2">${lines}<br>${esc(L.work.fromSeries)} <a href="${sLink(kind, s)}">${esc(s.title)}</a></p>
 ${w.availability ? `<p class="avail">${marker(w)}</p>` : ''}
 <p class="actions"><a href="mailto:andrewnewellwalther@gmail.com?subject=${subject}">${esc(L.work.inquire)}</a> <button type="button" class="needs-js" data-share>${esc(L.work.share)}</button> <button type="button" class="needs-js" data-copy>${esc(L.work.copy)}</button></p></div>
 ${views ? `<section class="views" aria-label="${esc(L.work.views)}"><h2>${esc(L.work.views)}</h2>\n${views}</section>` : ''}
-<nav class="pn" aria-label="${esc(L.work.seriesNav)}"><a href="${workPath(kind, s, prev)}" rel="prev">&larr; ${esc(prev.title)}</a><a href="${seriesPath(kind, s)}">${esc(s.title)}</a><a href="${workPath(kind, s, next)}" rel="next">${esc(next.title)} &rarr;</a></nav></main>`,
+<nav class="pn" aria-label="${esc(L.work.seriesNav)}"><a href="${wLink(kind, s, prev)}" rel="prev">${L.work.prevArrow} ${esc(prev.title)}</a><a href="${sLink(kind, s)}">${esc(s.title)}</a><a href="${wLink(kind, s, next)}" rel="next">${esc(next.title)} ${L.work.nextArrow}</a></nav></main>`,
     scripts: `<script type="application/json" id="viewer-data">${viewerData(kind, s, [w], 'work')}</script>\n<script src="/assets/viewer.js" defer></script>\n`
   }));
 }
@@ -129,13 +130,19 @@ function stub(kind) {
 }
 
 let nPages = 0;
-for (const [kind, k] of Object.entries(cfg.kinds)) {
-  const data = JSON.parse(fs.readFileSync(path.resolve(here, k.data), 'utf8'));
-  indexPage(kind, data); nPages++;
-  for (const s of data.series) {
-    seriesPage(kind, s); nPages++;
-    s.works.forEach((w, i) => { if (!manifest[`${kind}/${s.slug}/${w.slug}`]) throw new Error('no images in manifest for ' + w.slug); workPage(kind, s, w, i); nPages++; for (let v = 1; v < w.files.length; v++) { workPage(kind, s, w, i, v); nPages++; } });
+// BUILD_LANGS=en (or a comma list) limits the run while a translation is unfinished.
+const only = process.env.BUILD_LANGS ? process.env.BUILD_LANGS.split(',') : null;
+for (const code of ['en', ...LANGS.map(l => l.code)].filter(c => !only || only.includes(c))) {
+  setLang(code);
+  for (const [kind, k] of Object.entries(cfg.kinds)) {
+    const data = JSON.parse(fs.readFileSync(path.resolve(here, k.data), 'utf8'));
+    indexPage(kind, data); nPages++;
+    for (const s of data.series) {
+      seriesPage(kind, s); nPages++;
+      s.works.forEach((w, i) => { if (!manifest[`${kind}/${s.slug}/${w.slug}`]) throw new Error('no images in manifest for ' + w.slug); workPage(kind, s, w, i); nPages++; for (let v = 1; v < w.files.length; v++) { workPage(kind, s, w, i, v); nPages++; } });
+    }
+    if (code === 'en') stub(kind); // the old paintings.html / drawings.html redirects exist in English only
   }
-  stub(kind);
 }
 console.log(`Built ${nPages} pages + 2 redirect stubs.`);
+if (missing.size) console.log('UNTRANSLATED data strings (add to dataText in the locale files):\n  ' + [...missing].join('\n  '));

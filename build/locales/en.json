@@ -48,7 +48,9 @@
     "seriesNav": "Series",
     "descTemplate": "{title}, {year}. {medium}{dims}. From {series} by Andrew Newell Walther.",
     "views": "Views",
-    "viewN": "View {n}"
+    "viewN": "View {n}",
+    "prevArrow": "&larr;",
+    "nextArrow": "&rarr;"
   },
   "viewer": {
     "viewer": "Image viewer",
@@ -64,5 +66,209 @@
   "redirect": {
     "moved": "This page has moved to"
   },
-  "nViews": "{n} views"
+  "nViews": "{n} views",
+  "date": {
+    "months": [
+      "Jan",
+      "Feb",
+      "Mar",
+      "Apr",
+      "May",
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep",
+      "Oct",
+      "Nov",
+      "Dec"
+    ],
+    "dmy": "{d} {m} {y}",
+    "my": "{m} {y}"
+  },
+  "press": {
+    "title": "Press | Andrew Newell Walther",
+    "desc": "Press, publications, exhibition records and profiles: an accumulating archive of Andrew Newell Walther, multidisciplinary artist from Alaska, based in Ho Chi Minh City",
+    "h1": "Press",
+    "lede": "An accumulating record of appearances in print and on screen: newspapers, comics, catalogs, exhibition papers, and the occasional wedding.",
+    "sections": {
+      "press": [
+        "Press",
+        "newspapers & republications"
+      ],
+      "publication": [
+        "Publications",
+        "comics & print"
+      ],
+      "exhibition": [
+        "Exhibitions",
+        "records, booklets & catalogs"
+      ],
+      "profile": [
+        "Profiles",
+        "institutional biographies"
+      ]
+    },
+    "langNames": {
+      "vi": "Tiếng Việt",
+      "en": "English",
+      "fr": "Français"
+    },
+    "republication": "Republication",
+    "republicationAfter": "Republication · after {pub}",
+    "unchecked": "link not checked",
+    "by": "by {author}",
+    "traced": "Still being traced",
+    "tracedLede": "Reported or remembered, not yet confirmed.",
+    "updated": "Archive last updated November 2026"
+  },
+  "film": {
+    "lede": "Works made from a personally developed dataset of tens of thousands of images of words and phrases in text. Each image is labeled by literal content in file name.",
+    "channels": "Three-channel mockup, one excerpt for each of the three days",
+    "day": "Day {n}",
+    "frameAlt": "Frame from the Day {n} excerpt",
+    "playDay": "Play the Day {n} excerpt",
+    "play": "Play",
+    "playAll": "Play all three",
+    "chnote": "Excerpts of 90 seconds each, silent, at reduced resolution. Ideal presentation: all three days at once, side by side.",
+    "format": "Format",
+    "formatV": "Three silent 24-hour videos, 72 hours in total",
+    "fragments": "Fragments",
+    "fragmentsV": "12,343 per day, about 37,000 in total, each held for seven seconds",
+    "byHand": "Made by hand",
+    "byHandV": "Every fragment cut by hand and every image file labeled by hand, over more than ten years",
+    "version": "Version",
+    "versionV": "1.0, a closed portion of an ongoing collection",
+    "editions": "Editions",
+    "editionsV": "Each day in an edition of 5, and the complete set of all 3 days in an edition of 5, with 2 artist's proofs of each",
+    "dossier": "Dossier (PDF)",
+    "p1": "Each is a 24-hour-long silent digital video rendered as a deterministic slideshow of images, each containing a single word or short phrase, for seven seconds each. This dataset was obtained over more than ten years of persistent work. Images are derived from legal, administrative, historical, political, and personal documents by isolating text fragments and saving each as an image file whose filename exactly matches the visible text; filenames function as internal metadata and are not exposed during playback in this form but the process of labeling each manually applied throughout its collection.",
+    "p2": "The dataset is closed and does not repeat over the course of the 3-day-long work. Image order is intentionally randomized and fixed, with uniform timing producing three 24-hour runtimes; if looped, identical content appears at identical time offsets. Each day includes approximately 12,343 images.",
+    "p3": "Source documents are not shown intact and identifying context has been removed to eliminate traceability and functional reuse. Any modification to sequence, timing, or content constitutes a different work or version. Full files are available on request.",
+    "longer": "Longer excerpts",
+    "longerNote": "One 24-minute excerpt of each day, at 1/60 of its full length.",
+    "clip": "Day {n}, 24-minute excerpt on YouTube",
+    "collageAlt": "Text collage work by Andrew Newell Walther",
+    "metaDesc": "{film}: three silent 24-hour videos, 72 hours in total, made from about 37,000 text fragments cut and labeled by hand over more than ten years. By Andrew Newell Walther."
+  },
+  "pages": {
+    "roads": {
+      "title": "Roads Hitchhiked",
+      "selected": "Selected Roads Travelled:",
+      "route": "From Alaska → Ho Chi Minh City",
+      "performance": "Performance",
+      "i5": "INTERSTATE 5 NORTH & SOUTH: BC, WA, OR & CA",
+      "i5dates": "July 8, 2012 – Aug 16, 2016",
+      "countries": {
+        "usa": "USA",
+        "canada": "Canada",
+        "china": "China",
+        "germany": "Germany",
+        "czech": "Czech Republic",
+        "austria": "Austria"
+      }
+    },
+    "about": {
+      "title": "About | Andrew Newell Walther",
+      "desc": "About Andrew Newell Walther | multidisciplinary artist born in Alaska, 1993, based in Ho Chi Minh City",
+      "h1": "ABOUT A.N.WALTHER",
+      "photoAlt": "Andrew Newell Walther",
+      "p1": "Andrew Newell Walther (b.1993) is an American artist from the great state of Alaska. He is multidisciplinary, with a primary focus on painting. His work is very good and you would be a fool not to at least consider collecting it. Works are available for acquisition; inquire for details.",
+      "p2": "The son of Mormons and the oldest of seven children, Walther <a href=\"{p}/childhood.html\" target=\"_blank\">grew up</a> in Alaska and there allowed its unspeakable beauty to seep into his spirit. There he was, going to church with his family, singing in choir and flying around in little <a href=\"/air.html\" target=\"_blank\">airplanes</a> until his teenage years, when he first went to a boarding school of Scientologists and then became the greatest <a href=\"{p}/hitchhiking.html\" target=\"_blank\">hitchhiker</a> of his generation, living homeless and wandering around America for many years. He would go on to inspire many others to hitchhike and seek from the road whatever it might provide them. Some of those people have unfortunately died.",
+      "p3": "Eventually, he came off of the filthy street and forayed into the much cleaner worlds of construction management, law and <a href=\"https://www.youtube.com/watch?v=R6pLldbqIHM\" target=\"_blank\" rel=\"noopener\">politics</a>. It was in these fields that he demonstrated himself further as fitting nowhere in this wide world.",
+      "p4": "Later, because of his <a href=\"{p}/willow.html\" target=\"_blank\">cat</a> who also has since died, he would move to Ho Chi Minh City in <a href=\"{p}/vietnam.html\" target=\"_blank\">Vietnam</a>, where he now resides, working from a <a href=\"https://www.instagram.com/a.lat.xca/\" target=\"_blank\" rel=\"noopener\">modified slum-house</a> studio built on stilts at the banks of the Saigon River. It was there, under the glorious tropical sunset, invasive water hyacinth clustering with floating plastics all around him, that he wrote this bio.",
+      "p5": "He is an affiliate of the now-defunct <a href=\"https://www.discogs.com/label/718824-Psalmus-Diuersae\" target=\"_blank\" rel=\"noopener\">Psalmus Diuersae</a>, and makes the <a href=\"https://manhattanartreview.com/manhattanartcomic.html\" target=\"_blank\" rel=\"noopener\">Manhattan Art Comic</a> for the Manhattan Art Review.",
+      "cv": "Hitchhiking Curriculum Vitae",
+      "contact": "Contact"
+    },
+    "contact": {
+      "title": "Contact | Andrew Newell Walther",
+      "desc": "Contact Andrew Newell Walther | artist from Alaska, based in Ho Chi Minh City",
+      "h1": "CONTACT A.N.WALTHER",
+      "newsletter": "NEWSLETTER",
+      "message": "SEND A MESSAGE",
+      "name": "Name",
+      "optional": "(optional)",
+      "email": "Email",
+      "messageLabel": "Message",
+      "subscribe": "Subscribe",
+      "send": "Send",
+      "subscribed": "Got it, you'll be added.",
+      "opening": "Opening your email client..."
+    },
+    "exhibitions": {
+      "title": "Exhibitions / CV | Andrew Newell Walther",
+      "desc": "Exhibitions and CV for Andrew Newell Walther, multidisciplinary artist from Alaska, based in Ho Chi Minh City",
+      "h1": "EXHIBITIONS / CV",
+      "solo": "Solo Exhibitions",
+      "two": "Two Person Exhibitions",
+      "group": "Group Exhibitions",
+      "and": "{a} and {b}",
+      "curated": "Curated by {name}",
+      "places": {
+        "sanRafael": "San Rafael, CA",
+        "seattle": "Seattle, WA",
+        "hcmc": "Ho Chi Minh City, Vietnam",
+        "portland": "Portland, OR"
+      },
+      "dates": {
+        "d1": "Oct 1 – Oct 31, 2016",
+        "d2": "Jan 22 – Mar 1, 2016",
+        "d3": "Jan 22, 2026",
+        "d4": "Sep 11, 2025",
+        "d5": "Aug 4 – Sep 11, 2017",
+        "d6": "2018",
+        "d7": "Feb 4, 2026",
+        "d8": "Oct 2 – Nov 2, 2014"
+      }
+    },
+    "video": {
+      "title": "Video | Andrew Newell Walther",
+      "desc": "Video works by Andrew Newell Walther, multidisciplinary artist from Alaska, based in Ho Chi Minh City",
+      "h1": "Video",
+      "youtube": "YouTube"
+    },
+    "store": {
+      "title": "Store | Andrew Newell Walther",
+      "h1": "Store",
+      "p1": "Experimental merch store.",
+      "p2": "Coming soon..."
+    },
+    "alaska": {
+      "title": "Alaska | Andrew Newell Walther",
+      "h1": "Alaska",
+      "p1": "Featuring beautiful pictures of Alaska.",
+      "p2": "Coming soon..."
+    },
+    "vietnam": {
+      "title": "Vietnam | Andrew Newell Walther",
+      "h1": "Vietnam",
+      "p1": "Featuring pictures of Vietnam.",
+      "p2": "Coming soon..."
+    },
+    "hitchhiking": {
+      "title": "Hitchhiking | Andrew Newell Walther",
+      "h1": "Hitchhiking",
+      "p1": "Featuring a map of where I hitchhiked across the USA.",
+      "p2": "Perhaps some writing.",
+      "p3": "Coming soon..."
+    },
+    "writing": {
+      "title": "Wash & Be Wash'd | Writing",
+      "h1": "Writing",
+      "p1": "Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor.",
+      "wipAlt": "Work in progress illustration",
+      "wip": "WORK IN PROGRESS"
+    },
+    "willow": {
+      "title": "Willow Walther | Andrew Newell Walther",
+      "h1": "In Memory of Willow",
+      "p1": "Willow Walther was the most special of cats. She loved people, especially me. I was very sorry to see her go. This page is in memory of her. I love you Willow! -ANW"
+    },
+    "childhood": {
+      "title": "Childhood | Andrew Newell Walther",
+      "h1": "Childhood",
+      "p1": "Photos of my childhood.",
+      "alt": "Childhood"
+    }
+  }
 }
