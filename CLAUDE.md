@@ -11,10 +11,14 @@ This is Andrew's personal artist site, not an institutional one. Checked
 actual page copy before assuming anything carried over from the
 motplusplusplus.com project:
 
-- **Em dashes are used freely and naturally** — in body copy and even in
-  page `<title>` tags themselves ("About — Andrew Newell Walther", "Alaska
-  — Andrew Newell Walther", etc.). The MoT+++ "no em dashes" rule does
-  **not** apply here. Don't go remove them.
+- **No em dashes anywhere in site text, English or translated** (updated by
+  Mr. Walther; this replaces an older note that allowed them). That covers
+  body copy, headings, page titles, meta descriptions, locale files and the
+  generated pages. Use a comma, colon, period or " | " instead. Generated page
+  titles already convert " — " in the source fragments to " | ", and the
+  `build/pages/*.html` meta lines still contain " — " for that reason; do not
+  put an em dash in anything that reaches a visible page. Existing
+  hand-written pages that still contain one should be fixed when next edited.
 - **Casing is conventional, not the MoT+++ all-lowercase convention** —
   page titles use Title Case, and headings are a genuine mix (some Title
   Case, some ALL CAPS, e.g. `EXHIBITIONS / CV`, `ABOUT A.N.WALTHER`). There
@@ -134,3 +138,67 @@ rather than guessing. Verify against the live site and/or DNS directly
 where it matters (see the hosting correction above as the canonical example
 of why) rather than trusting an existing doc, including this one and
 `ARCHITECTURE.md`, without spot-checking anything that looks stale.
+
+## Translations
+
+The site is published in English plus **zh-Hans, zh-Hant, ja, ko, ar, vi, th, id**.
+English lives at the site root; every other language is a full copy of the
+generated pages under `/<lang>/` (`/zh-hans/`, `/zh-hant/`, `/ja/`, `/ko/`,
+`/ar/`, `/vi/`, `/th/`, `/id/`), with `hreflang` tags on every page and a
+sitemap entry for every language version. There is no language toggle: an
+inline script in the `<head>` of every English generated page reads
+`navigator.languages` and redirects once. `?lang=en` stores an English
+preference and stops the redirect. The hand-written pages (`index.html`,
+`tieng-viet.html`, `lpt.html` and the like) are not generated and stay English.
+
+**Rules**
+
+- Any change to visible English text (pages, nav, labels, series or work
+  descriptions, meta descriptions) must update **all 8 locale files in the same
+  commit**. Never ship English-only changes.
+- New pages get all 8 language versions generated at the same time.
+- Before committing changed **About, Contact or film** text, show Mr. Walther
+  English back-translations of every language and wait. Mark the locales
+  reviewed (`review.status` in each locale file) only after he approves. Native
+  review of Vietnamese and Chinese is still pending; do not claim it happened.
+- Never translate "Andrew Newell Walther's Super-Feature Text Movie", painting
+  or drawing titles, series titles, or exhibition names. Wherever the film is
+  described, say every fragment was cut and labeled by hand.
+- **No em dashes in any language**, in locale text and in the output of the
+  generated pages (see "Voice & style").
+
+**Where the translations live**
+
+- `build/locales/en.json` is the source of truth for every string. Each of
+  `build/locales/<code>.json` has the same shape and is merged over English, so
+  a missing key falls back to English instead of breaking the build.
+- Keys: UI labels (`nav`, `footer`, `kinds`, `work`, `viewer`, `availability`),
+  `dataText` (English medium, series subtitle, years and series description
+  strings from `paintings-data.json` / `drawings-data.json`, matched exactly),
+  `date`, `press`, `film`, and `pages.<name>` for the text pages.
+- Page structure for About, Contact and Exhibitions is in
+  `build/i18n-pages.mjs`. The small pages (video, store, alaska, vietnam,
+  hitchhiking, writing, willow, childhood) swap exact English strings in the
+  English fragment under `build/pages/`; the build stops if one is not found
+  exactly once. The film page strings are in `build/film-page.mjs`.
+- Language list, detection script, `hreflang` and the nav live in
+  `build/shell.mjs`. Fonts and right-to-left rules for translated pages are in
+  `assets/i18n.css`.
+
+**Rebuild** (run from `build/`; it never deletes files)
+
+    node build.mjs                      gallery pages, all languages
+    node pages.mjs                      text pages, film and press, all languages
+    node verify-i18n.mjs                checks templates still match the English pages
+    BUILD_LANGS=en node build.mjs       one language only (comma list allowed)
+
+`build.mjs` prints any `dataText` string a language is missing. After
+rebuilding, `git status` must show only files you expect; English output should
+change only when English text changed.
+
+## Deploy rules
+
+- Never `git add .` and never run `deploy.sh`. Stage files by name only.
+- Do not delete files on the live site, including `duong_thuy/images`.
+- Show the changes and wait for approval before any push (a push to `main`
+  deploys immediately; see "Deploy behavior").
