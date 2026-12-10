@@ -1,29 +1,29 @@
 # walther.website — Claude Code Reference
 
-## Where we stopped (languages, Phase 5; saved 2026-12-10)
+## Where we stopped (languages, Phase 5; updated 2026-12-10)
 
-Committed locally on `main`, **not pushed**. The language build and 7 of 8
-locale drafts exist; see "Translations" below for how it works. Remaining:
+Committed locally on `main`, **not pushed**. All 8 locale drafts exist
+(`id.json` included), the full build runs clean (no `dataText` warnings, no em
+dashes, `verify-i18n.mjs` all "same"), and `build/sitemap.mjs` writes the
+sitemap. Waiting on Mr. Walther:
 
-1. **`build/locales/id.json`** (Indonesian). Same shape as `ja.json`. Until it
-   exists, a full `node build.mjs` / `node pages.mjs` stops with a missing-file
-   error; `BUILD_LANGS=en,ja,...` works in the meantime.
-2. **Full build, then fix every `dataText` warning** that `build.mjs` prints,
-   run `node verify-i18n.mjs`, and check the output for em dashes and for
-   English left in translated pages.
-3. **Sitemap entries** for every language version of every generated page
-   (and keep the `hreflang` tags). Not built yet.
-4. **Back-translations file** (English, every language) of About, Contact and
-   the film text, for Mr. Walther to read. Fix drift, wait for his approval,
-   then set `review.status` in the locale files. Vietnamese and Chinese native
-   review is still pending.
+1. **Approve the back-translations** in `build/back-translations.md` (About,
+   Contact, film text, all languages). Then set `review.status` to `"reviewed"`
+   in each locale file. Leave `nativeReview` as `"pending"` for vi and
+   zh-hans/zh-hant until a native speaker has actually checked them.
+2. **Commit the generated output, by name, only after step 1**: the 8 language
+   folders (`ar/ id/ ja/ ko/ th/ vi/ zh-hans/ zh-hant/`), the regenerated English
+   pages (`about.html`, `paintings/`, `drawings/` and so on) and `sitemap.xml`
+   (run `node sitemap.mjs` from `build/` first; it fails if any language page is
+   missing). They are deliberately **not** committed yet: the English pages now
+   carry the redirect script and `hreflang` links, and the sitemap lists
+   translated URLs, so none of it may go live before the translated pages do.
+3. **Heads-up, then push**, only when he says so.
+4. Still waiting: `img.walther.website` (R2 custom domain) once he confirms
+   the Cloudflare zone is Active.
 
-The regenerated English pages (`about.html`, `paintings/`, `drawings/` and so
-on) are deliberately **not** committed: they now carry the redirect script and
-`hreflang` links, and must not go live before the translated pages exist.
-Do not push until all four steps are done and he has approved. Also still
-waiting: `img.walther.website` (R2 custom domain) once he confirms the
-Cloudflare zone is Active.
+Not covered by the sitemap or translated: the ~150 individual gallery work pages
+(not in the old sitemap either), hand-written pages, and press data entries.
 
 > Read `ARCHITECTURE.md` in full before making any structural change
 > (nav, hosting/deploy assumptions, the gallery system, TMAC). It documents
@@ -215,6 +215,7 @@ preference and stops the redirect. The hand-written pages (`index.html`,
     node build.mjs                      gallery pages, all languages
     node pages.mjs                      text pages, film and press, all languages
     node verify-i18n.mjs                checks templates still match the English pages
+    node sitemap.mjs                    rewrites ../sitemap.xml with all language versions
     BUILD_LANGS=en node build.mjs       one language only (comma list allowed)
 
 `build.mjs` prints any `dataText` string a language is missing. After
