@@ -9,6 +9,8 @@ Each translation below was turned back into English as literally as possible, th
 - Arabic About paragraph 4 (earlier): "around his eyes" was wrong. Now "all around him".
 - Japanese About: the name was once written in katakana. Now "Walther" in Latin letters, as everywhere else.
 
+**Update 2026-12-11:** Mr. Walther approved these as written. The last sentence of film P1 was then reworded in English ("Filenames function as internal metadata and are not shown during playback, but every file was labeled by hand throughout the collection.") and all 8 languages were changed to match that sentence only. The P1 back-translations below show the earlier wording of that one sentence.
+
 **Not translated, by rule:** "Andrew Newell Walther's Super-Feature Text Movie", painting and drawing titles, series titles, exhibition names. The name "Andrew Newell Walther" stays in Latin letters. Link text in brackets [like this] is a link.
 
 **Notes on style the back-translation cannot show**
@@ -40,7 +42,7 @@ Each translation below was turned back into English as literally as possible, th
 - Made by hand: Every fragment cut by hand and every image file labeled by hand, over more than ten years.
 - Version: 1.0, a closed portion of an ongoing collection.
 - Editions: Each day in an edition of 5, and the complete set of all 3 days in an edition of 5, with 2 artist's proofs of each.
-- P1: Each is a 24-hour-long silent digital video rendered as a deterministic slideshow of images, each containing a single word or short phrase, for seven seconds each. This dataset was obtained over more than ten years of persistent work. Images are derived from legal, administrative, historical, political, and personal documents by isolating text fragments and saving each as an image file whose filename exactly matches the visible text; filenames function as internal metadata and are not exposed during playback in this form but the process of labeling each manually applied throughout its collection.
+- P1: Each is a 24-hour-long silent digital video rendered as a deterministic slideshow of images, each containing a single word or short phrase, for seven seconds each. This dataset was obtained over more than ten years of persistent work. Images are derived from legal, administrative, historical, political, and personal documents by isolating text fragments and saving each as an image file whose filename exactly matches the visible text. Filenames function as internal metadata and are not shown during playback, but every file was labeled by hand throughout the collection.
 - P2: The dataset is closed and does not repeat over the course of the 3-day-long work. Image order is intentionally randomized and fixed, with uniform timing producing three 24-hour runtimes; if looped, identical content appears at identical time offsets. Each day includes approximately 12,343 images.
 - P3: Source documents are not shown intact and identifying context has been removed to eliminate traceability and functional reuse. Any modification to sequence, timing, or content constitutes a different work or version. Full files are available on request.
 - Longer excerpts: One 24-minute excerpt of each day, at 1/60 of its full length.

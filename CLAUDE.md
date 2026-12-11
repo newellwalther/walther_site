@@ -1,29 +1,23 @@
 # walther.website — Claude Code Reference
 
-## Where we stopped (languages, Phase 5; updated 2026-12-10)
+## Where we stopped (languages, Phase 5; updated 2026-12-11)
 
-Committed locally on `main`, **not pushed**. All 8 locale drafts exist
-(`id.json` included), the full build runs clean (no `dataText` warnings, no em
-dashes, `verify-i18n.mjs` all "same"), and `build/sitemap.mjs` writes the
-sitemap. Waiting on Mr. Walther:
+Everything is committed locally on `main` and **not pushed**: 8 locales, the
+generated pages in all languages, the sitemap and the language menu. Mr.
+Walther approved the back-translations (`build/back-translations.md`);
+ja, ko, ar, th and id are marked `reviewed`. vi, zh-hans and zh-hant stay
+`draft` until a native speaker checks them. Remaining:
 
-1. **Approve the back-translations** in `build/back-translations.md` (About,
-   Contact, film text, all languages). Then set `review.status` to `"reviewed"`
-   in each locale file. Leave `nativeReview` as `"pending"` for vi and
-   zh-hans/zh-hant until a native speaker has actually checked them.
-2. **Commit the generated output, by name, only after step 1**: the 8 language
-   folders (`ar/ id/ ja/ ko/ th/ vi/ zh-hans/ zh-hant/`), the regenerated English
-   pages (`about.html`, `paintings/`, `drawings/` and so on) and `sitemap.xml`
-   (run `node sitemap.mjs` from `build/` first; it fails if any language page is
-   missing). They are deliberately **not** committed yet: the English pages now
-   carry the redirect script and `hreflang` links, and the sitemap lists
-   translated URLs, so none of it may go live before the translated pages do.
-3. **Heads-up, then push**, only when he says so.
-4. Still waiting: `img.walther.website` (R2 custom domain) once he confirms
-   the Cloudflare zone is Active.
+1. **Push**, only on his explicit OK, after a heads-up (it deploys live in about
+   2 minutes).
+2. After the push, open a translated page and the English page on the live
+   site and try the globe menu, `?lang=xx`, and a phone.
+3. `img.walther.website` (R2 custom domain) once he confirms the Cloudflare
+   zone is Active.
 
 Not covered by the sitemap or translated: the ~150 individual gallery work pages
-(not in the old sitemap either), hand-written pages, and press data entries.
+(not in the old sitemap either), hand-written pages (no language menu), and
+press data entries.
 
 > Read `ARCHITECTURE.md` in full before making any structural change
 > (nav, hosting/deploy assumptions, the gallery system, TMAC). It documents
@@ -170,11 +164,18 @@ The site is published in English plus **zh-Hans, zh-Hant, ja, ko, ar, vi, th, id
 English lives at the site root; every other language is a full copy of the
 generated pages under `/<lang>/` (`/zh-hans/`, `/zh-hant/`, `/ja/`, `/ko/`,
 `/ar/`, `/vi/`, `/th/`, `/id/`), with `hreflang` tags on every page and a
-sitemap entry for every language version. There is no language toggle: an
-inline script in the `<head>` of every English generated page reads
-`navigator.languages` and redirects once. `?lang=en` stores an English
-preference and stops the redirect. The hand-written pages (`index.html`,
-`tieng-viet.html`, `lpt.html` and the like) are not generated and stay English.
+sitemap entry for every language version. Every generated page has a small
+globe menu at the top right of the header (`switcher()` in `build/shell.mjs`,
+styles in `assets/site.css`, behavior at the end of `assets/site.js`) listing
+the 9 languages in their own scripts as plain links to the same page. Choosing
+one stores `localStorage.lang`; `?lang=xx` (any of the 9 codes) does the same
+and goes to that language. An inline script (`LANG_SCRIPT`, in the `<head>` of
+every generated page) applies it: on an English page a stored choice wins,
+otherwise `navigator.languages` is used once and never stored; a translated
+page opened by address is never redirected. The menu label ("Language") is
+`nav.language` in every locale file. The hand-written pages (`index.html`,
+`tieng-viet.html`, `lpt.html` and the like) are not generated, have no menu,
+and stay English.
 
 **Rules**
 

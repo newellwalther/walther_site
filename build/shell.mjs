@@ -7,7 +7,7 @@ export const root = path.resolve(here, '..');
 export const SITE = 'https://walther.website';
 
 // Languages. English lives at the site root; every other language is a full copy of the generated pages under /<code>/.
-// The visitor's language is detected in the browser (see DETECT below); there is no language toggle.
+// The visitor's language is remembered or detected in the browser (see LANG_SCRIPT below); the header has a small globe menu (see switcher()).
 export const LANGS = [
   { code: 'zh-hans', tag: 'zh-Hans', dir: 'ltr' }, { code: 'zh-hant', tag: 'zh-Hant', dir: 'ltr' },
   { code: 'ja', tag: 'ja', dir: 'ltr' }, { code: 'ko', tag: 'ko', dir: 'ltr' }, { code: 'ar', tag: 'ar', dir: 'rtl' },
@@ -38,10 +38,23 @@ export const write = (rel, html) => { const f = path.join(root, lang.prefix.slic
 // Main navigation. Home is the site name. Order and labels live here and in locales/*.json, nowhere else.
 export const NAV = [['paintings', '/paintings/'], ['drawings', '/drawings/'], ['text', '/text.html'], ['exhibitions', '/exhibitions.html'], ['video', '/video.html'], ['press', '/press.html'], ['about', '/about.html'], ['contact', '/contact.html']];
 
-// Language detection, English pages only. Runs before first paint. Sends the visitor to the same page under /<code>/ when
-// their browser's most-preferred supported language is one of ours. English as the first choice never redirects.
-// ?lang=en is the way back: it stores that choice and the redirect stops for this browser.
-const DETECT = `<script>(function(){try{var l=location,s=l.search;if(/[?&]lang=en(&|$)/.test(s)){localStorage.setItem('lang','en');return}if(localStorage.getItem('lang')==='en')return;var M={ja:'ja',ko:'ko',ar:'ar',vi:'vi',th:'th',id:'id','in':'id'},ls=navigator.languages&&navigator.languages.length?navigator.languages:[navigator.language||''];for(var i=0;i<ls.length;i++){var t=String(ls[i]).toLowerCase(),b=t.split('-')[0],c;if(b==='en')return;if(b==='zh')c=/^zh-(tw|hk|mo)|hant/.test(t)?'zh-hant':'zh-hans';else c=M[b];if(c){l.replace('/'+c+l.pathname+s+l.hash);return}}}catch(e){}})()</script>
+// Names shown in the language menu, each in its own script. Order is the order shown.
+export const LANG_NAMES = [['en', 'English'], ['zh-hans', '简体中文'], ['zh-hant', '繁體中文'], ['ja', '日本語'], ['ko', '한국어'], ['ar', 'العربية'], ['vi', 'Tiếng Việt'], ['th', 'ไทย'], ['id', 'Bahasa Indonesia']];
+const TAGS = { en: 'en', ...Object.fromEntries(LANGS.map(l => [l.code, l.tag])) };
+
+// Language memory and detection. Inline in the <head> of every generated page, before first paint.
+//  1. ?lang=xx (any of the 9 codes) stores that choice in localStorage ('lang'), drops the parameter and goes to that language's copy of the page.
+//  2. On a translated page nothing else happens: the address the visitor opened is respected.
+//  3. On an English page: a stored choice wins ('en' stays, any other code redirects to it). With no stored choice, the browser's
+//     most-preferred supported language is used; English as first choice never redirects. Detection itself is never stored,
+//     so only an explicit choice (menu or ?lang=) is remembered.
+const LANG_SCRIPT = `<script>(function(){try{var l=location,V={en:1,'zh-hans':1,'zh-hant':1,ja:1,ko:1,ar:1,vi:1,th:1,id:1},m=l.pathname.match(/^\\/(zh-hans|zh-hant|ja|ko|ar|vi|th|id)(?=\\/|$)/),cur=m?m[1]:'en',rest=m?l.pathname.slice(m[0].length)||'/':l.pathname,s=l.search,go=function(c){l.replace((c==='en'?'':'/'+c)+rest+s+l.hash)},q=s.match(/[?&]lang=([A-Za-z-]+)/),c;if(q){c=q[1].toLowerCase();if(V[c]){localStorage.setItem('lang',c);s=s.replace(/([?&])lang=[^&]*&?/,'$1').replace(/[?&]$/,'');if(c===cur)history.replaceState(null,'',l.pathname+s+l.hash);else go(c);return}}if(cur!=='en')return;c=localStorage.getItem('lang');if(V[c]){if(c!=='en')go(c);return}var M={ja:'ja',ko:'ko',ar:'ar',vi:'vi',th:'th',id:'id','in':'id'},ls=navigator.languages&&navigator.languages.length?navigator.languages:[navigator.language||''];for(var i=0;i<ls.length;i++){var t=String(ls[i]).toLowerCase(),b=t.split('-')[0];if(b==='en')return;c=b==='zh'?(/^zh-(tw|hk|mo)|hant/.test(t)?'zh-hant':'zh-hans'):M[b];if(c){go(c);return}}}catch(e){}})()</script>
+`;
+
+// Header language menu: globe button + one real link per language to the same page (works as plain links, remembers the choice via site.js).
+const GLOBE = '<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="12" cy="12" r="9.25"/><ellipse cx="12" cy="12" rx="4.1" ry="9.25"/><path d="M2.75 12h18.5M4.2 7.2h15.6M4.2 16.8h15.6"/></svg>';
+const switcher = p => `<div class="lang"><button type="button" class="lang-btn" aria-expanded="false" aria-controls="lang-menu" aria-label="${esc(L.nav.language)}" title="${esc(L.nav.language)}">${GLOBE}</button>
+<ul id="lang-menu" class="lang-menu">${LANG_NAMES.map(([c, n]) => `<li><a href="${c === 'en' ? '' : '/' + c}${p}" lang="${TAGS[c]}" hreflang="${TAGS[c]}" data-lang="${c}"${c === lang.code ? ' aria-current="true"' : ''}>${n}</a></li>`).join('')}</ul></div>
 `;
 
 const SYM = 'font-variant-emoji:text;font-family:\'Segoe UI Symbol\',\'Apple Symbols\',\'DejaVu Sans\',sans-serif';
@@ -55,7 +68,7 @@ export function shell({ title, desc, path: p, canonicalPath, ogImage, ogWide = t
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-${lang.code === 'en' ? DETECT : ''}<title>${esc(title)}</title>
+${LANG_SCRIPT}<title>${esc(title)}</title>
 <meta name="description" content="${esc(desc)}">
 <link rel="canonical" href="${canon}">
 ${alts}<meta property="og:type" content="website">
@@ -81,7 +94,8 @@ ${headExtra}</head>
 <a class="skip" href="#main">${esc(L.nav.skip)}</a>
 <header class="site"><a class="name" href="/">${esc(L.siteName)}</a>
 <button type="button" class="nav-toggle" aria-expanded="false" aria-controls="site-nav">${esc(L.nav.menu)}</button>
-<nav id="site-nav" aria-label="${esc(L.nav.main)}"><ul>${nav}</ul></nav></header>
+<nav id="site-nav" aria-label="${esc(L.nav.main)}"><ul>${nav}</ul></nav>
+${switcher(p)}</header>
 ${body}
 <footer class="site">
 <div class="foot-social"><a href="https://instagram.com/newellwalther" target="_blank" rel="noopener" aria-label="Instagram" title="Instagram"><span style="${SYM}">&#x26C7;</span></a>

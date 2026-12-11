@@ -1,6 +1,6 @@
 {
   "review": { "status": "draft", "translator": "Claude (machine draft)", "nativeReview": "pending" },
-  "nav": { "paintings": "Tranh", "drawings": "Tranh vẽ", "text": "Tác phẩm chữ", "exhibitions": "Triển lãm / CV", "video": "Video", "press": "Báo chí", "about": "Giới thiệu", "contact": "Liên hệ", "menu": "Menu", "main": "Chính", "skip": "Bỏ qua đến nội dung" },
+  "nav": { "paintings": "Tranh", "drawings": "Tranh vẽ", "text": "Tác phẩm chữ", "exhibitions": "Triển lãm / CV", "video": "Video", "press": "Báo chí", "about": "Giới thiệu", "contact": "Liên hệ", "menu": "Menu", "main": "Chính", "language": "Ngôn ngữ", "skip": "Bỏ qua đến nội dung" },
   "footer": { "location": "Thành phố Hồ Chí Minh", "newsletter": "Bản tin", "rights": "Bảo lưu mọi quyền." },
   "kinds": {
     "paintings": { "title": "Tranh", "desc": "Tranh sơn dầu của Andrew Newell Walther, nghệ sĩ đến từ Alaska, hiện sống ở Thành phố Hồ Chí Minh." },
@@ -51,7 +51,7 @@
     "version": "Phiên bản", "versionV": "1.0, một phần đã khép lại của một bộ sưu tập vẫn đang tiếp tục",
     "editions": "Ấn bản", "editionsV": "Mỗi ngày phát hành 5 bản, và bộ đầy đủ cả 3 ngày cũng phát hành 5 bản, kèm 2 bản thử của nghệ sĩ cho mỗi loại",
     "dossier": "Hồ sơ (PDF)",
-    "p1": "Mỗi tác phẩm là một video kỹ thuật số không tiếng dài 24 giờ, được dựng thành một chuỗi trình chiếu hình ảnh có thứ tự xác định, trong đó mỗi hình chứa một từ hoặc một cụm từ ngắn và hiện trong bảy giây. Bộ dữ liệu này có được sau hơn mười năm làm việc bền bỉ. Các hình ảnh được lấy từ tài liệu pháp lý, hành chính, lịch sử, chính trị và cá nhân bằng cách tách các mảnh chữ ra và lưu từng mảnh thành một tệp hình ảnh có tên tệp trùng khớp hoàn toàn với chữ nhìn thấy được; tên tệp đóng vai trò siêu dữ liệu nội bộ và không hiện ra khi phát ở dạng này, nhưng việc gắn nhãn từng tệp đều được thực hiện thủ công trong suốt quá trình thu thập.",
+    "p1": "Mỗi tác phẩm là một video kỹ thuật số không tiếng dài 24 giờ, được dựng thành một chuỗi trình chiếu hình ảnh có thứ tự xác định, trong đó mỗi hình chứa một từ hoặc một cụm từ ngắn và hiện trong bảy giây. Bộ dữ liệu này có được sau hơn mười năm làm việc bền bỉ. Các hình ảnh được lấy từ tài liệu pháp lý, hành chính, lịch sử, chính trị và cá nhân bằng cách tách các mảnh chữ ra và lưu từng mảnh thành một tệp hình ảnh có tên tệp trùng khớp hoàn toàn với chữ nhìn thấy được. Tên tệp đóng vai trò siêu dữ liệu nội bộ và không hiện ra khi phát, nhưng mọi tệp đều được gắn nhãn thủ công trong suốt quá trình thu thập.",
     "p2": "Bộ dữ liệu đã khép lại và không lặp lại trong suốt tác phẩm dài ba ngày. Thứ tự hình ảnh được xáo trộn có chủ ý rồi cố định, với thời lượng đồng đều tạo nên ba thời lượng phát 24 giờ; nếu phát lặp lại, nội dung giống hệt sẽ xuất hiện ở đúng những thời điểm giống hệt. Mỗi ngày gồm khoảng 12.343 hình ảnh.",
     "p3": "Tài liệu gốc không được cho xem nguyên vẹn, và những bối cảnh có thể nhận ra danh tính đã bị loại bỏ để không thể truy ngược hay tái sử dụng. Mọi thay đổi về trình tự, thời lượng hoặc nội dung đều tạo thành một tác phẩm hoặc phiên bản khác. Có thể cung cấp tệp đầy đủ theo yêu cầu.",
     "longer": "Đoạn trích dài hơn", "longerNote": "Một đoạn trích dài 24 phút cho mỗi ngày, bằng 1/60 độ dài đầy đủ.",

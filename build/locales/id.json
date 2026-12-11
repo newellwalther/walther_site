@@ -1,6 +1,6 @@
 {
-  "review": { "status": "draft", "translator": "Claude (machine draft)", "nativeReview": "pending" },
-  "nav": { "paintings": "Lukisan", "drawings": "Gambar", "text": "Karya Berbasis Teks", "exhibitions": "Pameran / CV", "video": "Video", "press": "Pers", "about": "Tentang", "contact": "Kontak", "menu": "Menu", "main": "Utama", "skip": "Langsung ke konten" },
+  "review": {"status":"reviewed","translator":"Claude (machine draft)","reviewedBy":"Back-translation approved by Mr. Walther, 2026-12-11","nativeReview":"pending"},
+  "nav": { "paintings": "Lukisan", "drawings": "Gambar", "text": "Karya Berbasis Teks", "exhibitions": "Pameran / CV", "video": "Video", "press": "Pers", "about": "Tentang", "contact": "Kontak", "menu": "Menu", "main": "Utama", "language": "Bahasa", "skip": "Langsung ke konten" },
   "footer": { "location": "Kota Ho Chi Minh", "newsletter": "Buletin", "rights": "Hak cipta dilindungi." },
   "kinds": {
     "paintings": { "title": "Lukisan", "desc": "Lukisan cat minyak karya Andrew Newell Walther, seniman asal Alaska yang tinggal di Kota Ho Chi Minh." },
@@ -51,7 +51,7 @@
     "version": "Versi", "versionV": "1.0, bagian tertutup dari koleksi yang terus berlanjut",
     "editions": "Edisi", "editionsV": "Setiap hari dalam edisi 5, dan set lengkap ketiga hari dalam edisi 5, masing-masing dengan 2 artist's proof",
     "dossier": "Dosier (PDF)",
-    "p1": "Masing-masing adalah video digital tanpa suara berdurasi 24 jam, yang dirender sebagai tayangan slide deterministik berisi gambar, tiap gambar memuat satu kata atau frasa pendek, ditampilkan selama tujuh detik. Kumpulan data ini diperoleh melalui kerja yang tekun selama lebih dari sepuluh tahun. Gambar-gambarnya diambil dari dokumen hukum, administrasi, sejarah, politik, dan pribadi dengan memisahkan potongan teks dan menyimpan masing-masing sebagai file gambar yang namanya persis sama dengan teks yang terlihat. Nama file berfungsi sebagai metadata internal dan tidak ditampilkan saat pemutaran dalam bentuk ini, tetapi proses pelabelan dilakukan secara manual untuk setiap gambar sepanjang pengumpulannya.",
+    "p1": "Masing-masing adalah video digital tanpa suara berdurasi 24 jam, yang dirender sebagai tayangan slide deterministik berisi gambar, tiap gambar memuat satu kata atau frasa pendek, ditampilkan selama tujuh detik. Kumpulan data ini diperoleh melalui kerja yang tekun selama lebih dari sepuluh tahun. Gambar-gambarnya diambil dari dokumen hukum, administrasi, sejarah, politik, dan pribadi dengan memisahkan potongan teks dan menyimpan masing-masing sebagai file gambar yang namanya persis sama dengan teks yang terlihat. Nama file berfungsi sebagai metadata internal dan tidak ditampilkan saat pemutaran, tetapi setiap file diberi label secara manual sepanjang pengumpulan.",
     "p2": "Kumpulan data ini tertutup dan tidak berulang selama karya yang berlangsung tiga hari ini. Urutan gambar sengaja diacak lalu dikunci, dengan waktu tampil yang seragam sehingga menghasilkan tiga durasi 24 jam. Jika diputar berulang, isi yang sama muncul pada selisih waktu yang sama. Setiap hari memuat sekitar 12.343 gambar.",
     "p3": "Dokumen sumber tidak ditampilkan utuh, dan konteks yang dapat mengidentifikasi telah dihapus agar tidak dapat dilacak maupun dipakai ulang secara fungsional. Setiap perubahan pada urutan, waktu, atau isi merupakan karya atau versi yang berbeda. File lengkap tersedia atas permintaan.",
     "longer": "Cuplikan lebih panjang",
