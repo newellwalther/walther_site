@@ -52,24 +52,25 @@ for (const url of srcs) {
   console.log('made', stem, `${w0}x${h0}`);
 }
 // Local originals (not on R2 yet): [manifest key, source file, stem under photos/]. Gallery-style widths, and a small blurred preview for the image viewer.
-const LOCAL = [['local:about/anw-landscape-2004', path.join(here, 'incoming/anw-landscape-2004.jpg'), 'about/anw-landscape-2004']];
-for (const [key, file, stem] of LOCAL) {
+// The About painting is a flatbed scan with a white margin; CROP trims it to the painting (10px inside the edge), after rotation.
+const LOCAL = [['local:about/anw-landscape-2004', path.join(here, 'incoming/anw-landscape-2004.jpg'), 'about/anw-landscape-2004', { left: 138, top: 118, width: 2310, height: 1856 }]];
+for (const [key, file, stem, crop] of LOCAL) {
   if (manifest[key] || !fs.existsSync(file)) continue;
   const buf = fs.readFileSync(file);
-  const hash = crypto.createHash('sha1').update(buf).digest('hex').slice(0, 8);
-  const meta = await sharp(buf).rotate().metadata();
-  const rotated = meta.orientation && meta.orientation >= 5;
-  const w0 = rotated ? meta.height : meta.width, h0 = rotated ? meta.width : meta.height;
+  const hash = crypto.createHash('sha1').update(buf).update(JSON.stringify(crop || {})).digest('hex').slice(0, 8);
+  const src = crop ? await sharp(buf).rotate().extract(crop).toBuffer() : await sharp(buf).rotate().toBuffer();
+  const meta = await sharp(src).metadata();
+  const w0 = meta.width, h0 = meta.height;
   const widths = [480, 960, 1600, 2400].filter(w => w < w0).concat([Math.min(w0, 2400)]).filter((v, i, a) => a.indexOf(v) === i);
   fs.mkdirSync(path.join(outDir, path.dirname(stem)), { recursive: true });
   for (const w of widths) {
-    const base = sharp(buf).rotate().resize({ width: w, withoutEnlargement: true });
+    const base = sharp(src).resize({ width: w, withoutEnlargement: true });
     const n = `${stem}-${w}-${hash}`;
     await base.clone().avif({ quality: 50, effort: 4 }).toFile(path.join(outDir, `${n}.avif`));
     await base.clone().webp({ quality: 74 }).toFile(path.join(outDir, `${n}.webp`));
     if (w === 960 || w === 1600) await base.clone().jpeg({ quality: 78, mozjpeg: true }).toFile(path.join(outDir, `${n}.jpg`));
   }
-  const lq = await sharp(buf).rotate().resize({ width: 24 }).jpeg({ quality: 45 }).toBuffer();
+  const lq = await sharp(src).resize({ width: 24 }).jpeg({ quality: 45 }).toBuffer();
   manifest[key] = { stem, hash, w: w0, h: h0, widths, lqip: 'data:image/jpeg;base64,' + lq.toString('base64') };
   console.log('made', stem, `${w0}x${h0}`, widths.join(','));
 }
