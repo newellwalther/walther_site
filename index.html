@@ -126,12 +126,14 @@
     }
     .nav-col-left .nav-btn:nth-child(1) { transform: translateY(-60px); }
     .nav-col-left .nav-btn:nth-child(1):hover { transform: translateY(-60px) scale(1.12); }
-    .nav-col-left .nav-btn:nth-child(2) { transform: translateY(-20px); }
-    .nav-col-left .nav-btn:nth-child(2):hover { transform: translateY(-20px) scale(1.12); }
-    .nav-col-left .nav-btn:nth-child(3) { transform: translateY(20px); }
-    .nav-col-left .nav-btn:nth-child(3):hover { transform: translateY(20px) scale(1.12); }
-    .nav-col-left .nav-btn:nth-child(4) { transform: translateY(60px); }
-    .nav-col-left .nav-btn:nth-child(4):hover { transform: translateY(60px) scale(1.12); }
+    .nav-col-left .nav-btn:nth-child(2) { transform: translateY(-30px); }
+    .nav-col-left .nav-btn:nth-child(2):hover { transform: translateY(-30px) scale(1.12); }
+    .nav-col-left .nav-btn:nth-child(3) { transform: translateY(0px); }
+    .nav-col-left .nav-btn:nth-child(3):hover { transform: translateY(0px) scale(1.12); }
+    .nav-col-left .nav-btn:nth-child(4) { transform: translateY(30px); }
+    .nav-col-left .nav-btn:nth-child(4):hover { transform: translateY(30px) scale(1.12); }
+    .nav-col-left .nav-btn:nth-child(5) { transform: translateY(60px); }
+    .nav-col-left .nav-btn:nth-child(5):hover { transform: translateY(60px) scale(1.12); }
     .nav-col-right .nav-btn:nth-child(1) { transform: translateY(-60px); }
     .nav-col-right .nav-btn:nth-child(1):hover { transform: translateY(-60px) scale(1.12); }
     .nav-col-right .nav-btn:nth-child(2) { transform: translateY(-20px); }
@@ -223,22 +225,6 @@
 </head>
 <body>
 
-  <div class="menu">
-    <button class="menu-trigger" aria-label="Open site menu">MENU</button>
-    <ul class="dropdown" role="menu">
-      <li><a href="index.html">Home</a></li>
-      <li><a href="paintings/">Paintings</a></li>
-      <li><a href="drawings/">Drawings</a></li>
-      <li><a href="text.html">Text-Based Work</a></li>
-      <li><a href="exhibitions.html">Exhibitions / CV</a></li>
-      <li><a href="video.html">Video</a></li>
-      <li><a href="press.html">Press</a></li>
-      <li><a href="https://19933.biz/manhattanartcomic.html" target="_blank">🔗 Manhattan Art Comic</a></li>
-      <li><a href="about.html">About</a></li>
-      <li><a href="contact.html">Contact</a></li>
-    </ul>
-  </div>
-
   <!-- Language menu (same behavior as the other pages; this page has no translated copy, so each link opens that language's Paintings page) -->
   <style>
     .lang { position: absolute; top: 20px; right: 20px; z-index: 9999; }
@@ -253,9 +239,7 @@
     .lang-menu a[aria-current] { font-weight: 600; }
     @media (max-width: 768px) {
       .lang { top: 0; right: 0; }
-      .lang-btn { width: 46px; height: 46px; color: #fff; }
-      .lang-btn:hover { color: #ccc; }
-      .lang-btn:focus-visible { outline-color: #fff; outline-offset: -4px; }
+      .lang-btn { width: 46px; height: 46px; }
       .lang-menu a { padding: 13px 16px; }
     }
   </style>
@@ -299,6 +283,7 @@
       <a href="drawings/" class="nav-btn">Drawings</a>
       <a href="text.html" class="nav-btn" style="white-space: normal; text-align: center;">Text-Based Work</a>
       <a href="video.html" class="nav-btn">Video</a>
+      <a href="press.html" class="nav-btn">Press</a>
     </div>
 
     <a href="links.html" class="globe-wrapper" aria-label="Links">
@@ -351,7 +336,8 @@
       <a href="text.html" class="nav-btn" style="white-space: normal; text-align: center;">Text-Based Work</a>
       <a href="contact.html" class="nav-btn">Contact</a>
       <a href="video.html" class="nav-btn">Video</a>
-      <a href="https://19933.biz/manhattanartcomic.html" target="_blank" class="nav-btn">Manhattan Art Comic</a>
+      <a href="press.html" class="nav-btn">Press</a>
+      <a href="https://19933.biz/manhattanartcomic.html" target="_blank" class="nav-btn" style="grid-column: 1 / -1;">Manhattan Art Comic</a>
     </div>
   </div>
 
