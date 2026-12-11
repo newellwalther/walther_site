@@ -25,6 +25,8 @@ function photoPictures(body) {
 
 const dir = path.join(here, 'pages');
 const SKIP = new Set(['press', 'text']); // built by their own code below
+// Placeholder pages: kept, but hidden from search (noindex, no hreflang, not in sitemap.xml) until they have content. Remove a name here to bring it back.
+const NOINDEX = new Set(['alaska', 'vietnam', 'store', 'hitchhiking', 'writing', 'childhood']);
 
 function staticPages() {
   for (const f of fs.readdirSync(dir).filter(f => f.endsWith('.html'))) {
@@ -43,7 +45,7 @@ function staticPages() {
       if (name === 'contact') scripts = localizeContactJs(scripts);
     }
     body = pageBody(body, meta);
-    write(`${name}.html`, shell({ title, desc, path: meta.path, ogImage: meta.og || SITE + '/images/portrait-bw.png', ogWide: false, current: meta.current || '', body, scripts }));
+    write(`${name}.html`, shell({ title, desc, path: meta.path, ogImage: meta.og || SITE + '/images/portrait-bw.png', ogWide: false, current: meta.current || '', body, scripts, noindex: NOINDEX.has(name) }));
     console.log(lang.code, 'page', name);
   }
 }

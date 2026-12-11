@@ -59,9 +59,9 @@ const switcher = p => `<div class="lang"><button type="button" class="lang-btn" 
 
 const SYM = 'font-variant-emoji:text;font-family:\'Segoe UI Symbol\',\'Apple Symbols\',\'DejaVu Sans\',sans-serif';
 
-export function shell({ title, desc, path: p, canonicalPath, ogImage, ogWide = true, current, body, scripts = '', headExtra = '', bodyClass = '', mainOnly = false }) {
+export function shell({ title, desc, path: p, canonicalPath, ogImage, ogWide = true, current, body, scripts = '', headExtra = '', bodyClass = '', mainOnly = false, noindex = false }) {
   const canon = SITE + lang.prefix + (canonicalPath || p);
-  const alts = `<link rel="alternate" hreflang="en" href="${SITE + p}">\n` + LANGS.map(l => `<link rel="alternate" hreflang="${l.tag}" href="${SITE}/${l.code}${p}">\n`).join('') + `<link rel="alternate" hreflang="x-default" href="${SITE + p}">\n`;
+  const alts = noindex ? '' : `<link rel="alternate" hreflang="en" href="${SITE + p}">\n` + LANGS.map(l => `<link rel="alternate" hreflang="${l.tag}" href="${SITE}/${l.code}${p}">\n`).join('') + `<link rel="alternate" hreflang="x-default" href="${SITE + p}">\n`;
   const nav = NAV.map(([k, h]) => `<li><a href="${href(h)}"${k === current ? ' aria-current="page"' : ''}>${esc(L.nav[k])}</a></li>`).join('');
   return `<!doctype html>
 <html lang="${lang.tag}" dir="${lang.dir}">
@@ -71,7 +71,7 @@ export function shell({ title, desc, path: p, canonicalPath, ogImage, ogWide = t
 ${LANG_SCRIPT}<title>${esc(title)}</title>
 <meta name="description" content="${esc(desc)}">
 <link rel="canonical" href="${canon}">
-${alts}<meta property="og:type" content="website">
+${noindex ? '<meta name="robots" content="noindex">\n' : ''}${alts}<meta property="og:type" content="website">
 <meta property="og:site_name" content="${esc(L.siteName)}">
 <meta property="og:title" content="${esc(title)}">
 <meta property="og:description" content="${esc(desc)}">

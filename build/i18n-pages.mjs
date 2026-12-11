@@ -70,7 +70,7 @@ ${entry('show-off.html', 'Show OFF', [esc(fmt(E.and, { a: 'Andrew Newell Walther
 ${entry('the-tower.html', 'the Tower', [esc(fmt(E.and, { a: 'Andrew Newell Walther', b: 'Sandrine Llouquet' })), esc(fmt(E.curated, { name: 'David Willis' }))], 'CuLao Lab', 'https://www.instagram.com/culaolab/', hcmc, D.d4)}
 ${entry('p-spot.html', 'P Spot', [], 'ON PURPOSE', 'https://19933.biz/pspot.html', PL.sanRafael, D.d5)}
 <h2>${esc(E.group)}</h2>
-${entry('all-animals-are-equal.html', 'All animals are equal', [], 'A. Farm', 'https://motplusplusplus.com/2018/06/17/all-animals-are-equal-1/', hcmc, D.d6)}
+${entry('all-animals-are-equal.html', 'All animals are equal', [], 'a.Farm', 'https://motplusplusplus.com/2018/06/17/all-animals-are-equal-1/', hcmc, D.d6)}
 ${entry('opening-show.html', 'opening show', [], 'permanently closed', 'https://permanentlyclosed.gallery/', hcmc, D.d7)}
 ${entry('furpile.html', 'FURPILE', [], 'whose', 'https://whose.neocities.org/', '', '')}
 ${entry('cool-sun-on-display.html', 'Cool Sun On Display', [], 'PARLIAMENT', '', PL.portland, D.d8)}

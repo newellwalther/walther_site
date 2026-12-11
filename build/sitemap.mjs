@@ -1,6 +1,7 @@
 // Writes ../sitemap.xml. Run from build/:  node sitemap.mjs
 // English entries keep their original priority/changefreq. Every generated page also lists
 // its 8 language versions (xhtml:link alternates) and gets one <url> per language.
+// Left out on purpose: the six noindex placeholder pages (see NOINDEX in pages.mjs) and the paintings.html / drawings.html redirect stubs.
 // Hand-written pages (home) are English only. Gallery work pages are not in the sitemap.
 import fs from 'fs';
 import path from 'path';
@@ -11,8 +12,6 @@ const ROOT = path.resolve(import.meta.dirname, '..');
 // [path, priority, changefreq, generated in every language?]
 const PAGES = [
   ['/', 1, 'monthly', false],
-  ['/paintings.html', 0.9, 'weekly', false],   // redirect stub, kept as before
-  ['/drawings.html', 0.9, 'weekly', false],    // redirect stub, kept as before
   ['/paintings/', 0.9, 'weekly', true],
   ['/drawings/', 0.9, 'weekly', true],
   ['/exhibitions.html', 0.9, 'monthly', true],
@@ -20,13 +19,7 @@ const PAGES = [
   ['/about.html', 0.8, 'monthly', true],
   ['/video.html', 0.8, 'monthly', true],
   ['/text.html', 0.8, 'monthly', true],
-  ['/writing.html', 0.7, 'monthly', true],
-  ['/alaska.html', 0.7, 'monthly', true],
-  ['/vietnam.html', 0.7, 'monthly', true],
-  ['/childhood.html', 0.7, 'monthly', true],
-  ['/hitchhiking.html', 0.7, 'monthly', true],
   ['/willow.html', 0.7, 'monthly', true],
-  ['/store.html', 0.7, 'monthly', true],
   ['/contact.html', 0.6, 'monthly', true],
 ];
 const file = (pre, p) => path.join(ROOT, pre.slice(1), p.endsWith('/') ? p + 'index.html' : p);

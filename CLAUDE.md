@@ -44,6 +44,7 @@ motplusplusplus.com project:
   is no single enforced casing rule to "fix" pages toward — match whatever
   the specific page already does, don't impose a sitewide standard that
   doesn't exist.
+- **The studio is always spelled "a.Farm"** (lowercase a, period, capital F, no space), in every context and every language. Never "A. Farm", "A.Farm" or "a. farm".
 - US spelling is used where it comes up, consistent with the artist being
   US-born (Alaska) — no evidence of a deliberate US-vs-UK spelling policy
   either way; just don't introduce inconsistency.
@@ -192,6 +193,8 @@ and stay English.
   described, say every fragment was cut and labeled by hand.
 - **No em dashes in any language**, in locale text and in the output of the
   generated pages (see "Voice & style").
+
+- **Placeholder pages** (`alaska`, `vietnam`, `store`, `hitchhiking`, `writing`, `childhood`) are generated in all 9 languages but carry `noindex`, have no `hreflang`, and are not in `sitemap.xml`. The list is `NOINDEX` in `build/pages.mjs` (plus the list in `build/sitemap.mjs`). When one gets real content, remove it from both, rebuild, and run `node sitemap.mjs`. `paintings.html` and `drawings.html` are English-only redirect stubs (meta refresh, canonical, `noindex`) and are not in the sitemap.
 
 **Where the translations live**
 
