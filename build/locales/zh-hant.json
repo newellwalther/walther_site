@@ -62,7 +62,7 @@
   "pages": {
     "roads": { "title": "搭便車走過的路", "selected": "部分走過的路線:", "route": "從阿拉斯加 → 胡志明市", "performance": "行為表演", "i5": "5 號州際公路 北行與南行:BC、WA、OR 與 CA", "i5dates": "2012 年 7 月 8 日 – 2016 年 8 月 16 日",
       "countries": { "usa": "美國", "canada": "加拿大", "china": "中國", "germany": "德國", "czech": "捷克", "austria": "奧地利" } },
-    "about": { "title": "關於 | Andrew Newell Walther", "desc": "關於 Andrew Newell Walther | 1993 年生於阿拉斯加、現居胡志明市的跨領域藝術家", "h1": "關於 A.N.WALTHER", "photoAlt": "Andrew Newell Walther",
+    "about": { "title": "關於 | Andrew Newell Walther", "desc": "關於 Andrew Newell Walther | 1993 年生於阿拉斯加、現居胡志明市的跨領域藝術家", "h1": "關於 A.N.WALTHER", "photoAlt": "Andrew Newell Walther", "photoCaption": "Andrew Newell Walther 的畫作,約 2004 年,時年 11 歲。",
       "p1": "Andrew Newell Walther(1993 年生)是來自偉大的阿拉斯加州的美國藝術家。他的創作橫跨多個領域,主要專注於繪畫。他的作品非常好,你要是連收藏的念頭都不曾有過,那就是傻瓜。作品可供購買;詳情請來信洽詢。",
       "p2": "Walther 是摩門教徒的兒子,七個孩子中的老大,在阿拉斯加<a href=\"{p}/childhood.html\" target=\"_blank\">長大</a>,讓那裡無法言說的美滲進了他的靈魂。他曾經和家人一起上教堂,在詩班唱歌,搭著小<a href=\"/air.html\" target=\"_blank\">飛機</a>到處飛,一直到十幾歲,先是進了山達基教徒辦的寄宿學校,後來成了他那一代最偉大的<a href=\"{p}/hitchhiking.html\" target=\"_blank\">搭便車旅行者</a>,多年來無家可歸,在美國各地漂泊。後來他啟發了許多人去搭便車,去從路上尋找路能給予他們的一切。其中有些人不幸已經過世。",
       "p3": "後來,他離開了骯髒的街頭,涉足乾淨得多的營建管理、法律和<a href=\"https://www.youtube.com/watch?v=R6pLldbqIHM\" target=\"_blank\" rel=\"noopener\">政治</a>世界。正是在這些領域裡,他進一步證明了自己在這廣闊的世界上哪裡都格格不入。",

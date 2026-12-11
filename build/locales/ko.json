@@ -62,7 +62,7 @@
   "pages": {
     "roads": { "title": "히치하이킹한 길", "selected": "주요 이동 경로:", "route": "알래스카 → 호치민시", "performance": "퍼포먼스", "i5": "5번 주간 고속도로 북행 및 남행: BC, WA, OR, CA", "i5dates": "2012년 7월 8일 – 2016년 8월 16일",
       "countries": { "usa": "미국", "canada": "캐나다", "china": "중국", "germany": "독일", "czech": "체코", "austria": "오스트리아" } },
-    "about": { "title": "소개 | Andrew Newell Walther", "desc": "Andrew Newell Walther 소개 | 1993년 알래스카 출생, 호치민시에서 활동하는 다분야 작가", "h1": "A.N.WALTHER 소개", "photoAlt": "Andrew Newell Walther",
+    "about": { "title": "소개 | Andrew Newell Walther", "desc": "Andrew Newell Walther 소개 | 1993년 알래스카 출생, 호치민시에서 활동하는 다분야 작가", "h1": "A.N.WALTHER 소개", "photoAlt": "Andrew Newell Walther", "photoCaption": "Andrew Newell Walther의 그림, 2004년경, 11세.",
       "p1": "Andrew Newell Walther(1993년생)는 위대한 알래스카주 출신의 미국 작가다. 여러 분야를 넘나들며 작업하고, 주된 관심사는 회화다. 그의 작품은 아주 훌륭하니, 수집을 고려조차 하지 않는다면 바보다. 작품은 구입할 수 있으며, 자세한 내용은 문의 바란다.",
       "p2": "모르몬교도 부모 밑에서 일곱 남매의 맏이로 태어난 Walther는 알래스카에서 <a href=\"{p}/childhood.html\" target=\"_blank\">자랐고</a>, 그곳의 말로 다 할 수 없는 아름다움이 영혼에 스며들게 했다. 가족과 함께 교회에 다니고, 성가대에서 노래하고, 작은 <a href=\"/air.html\" target=\"_blank\">비행기</a>를 타고 이곳저곳을 날아다니던 그는 십 대가 되자 먼저 사이언톨로지 신자들이 세운 기숙학교에 들어갔고, 이어 자기 세대에서 가장 위대한 <a href=\"{p}/hitchhiking.html\" target=\"_blank\">히치하이커</a>가 되어 집 없이 수년간 미국 곳곳을 떠돌았다. 그는 훗날 수많은 이들이 히치하이킹을 하고, 길이 줄 수 있는 무엇이든 길에서 구하도록 영감을 주게 된다. 그중 몇몇은 안타깝게도 세상을 떠났다.",
       "p3": "결국 그는 더러운 거리에서 벗어나, 훨씬 깨끗한 건설 관리, 법, 그리고 <a href=\"https://www.youtube.com/watch?v=R6pLldbqIHM\" target=\"_blank\" rel=\"noopener\">정치</a>의 세계로 발을 들였다. 이 분야들에서 그는 이 넓은 세상 어디에도 맞지 않는 사람임을 한층 더 보여 주었다.",

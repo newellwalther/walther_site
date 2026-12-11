@@ -288,3 +288,18 @@ The two scripts were read side by side, sentence by sentence. They say the same 
 1. The film lines "cut by hand and labeled by hand" are present in every language (Made by hand row and search description). Paragraph 1 of the film text says only that labeling was manual, which matches the English original.
 2. The line "you would be a fool not to at least consider collecting it" kept its edge in every language. The Chinese reads slightly sharper ("if you haven't even considered it, you're a fool"). Say if you want any of these softened.
 3. Nothing is marked reviewed. Once you approve, the `review.status` in each locale file changes from "draft" to "reviewed", except Vietnamese and Chinese, where `nativeReview` stays "pending".
+
+---
+
+## Added 2026-12-11: About page photo caption
+
+English: "Painting by Andrew Newell Walther, circa 2004, age 11." The name stays in Latin letters in every language. These were written after your approval of the rest, so they have not been checked by you yet.
+
+- Chinese Simplified: "Painting by Andrew Newell Walther, about 2004, at age 11."
+- Chinese Traditional: "Painting by Andrew Newell Walther, about 2004, at age 11."
+- Japanese: "A painting by Andrew Newell Walther, around 2004, when he was 11."
+- Korean: "Andrew Newell Walther's painting, around 2004, age 11."
+- Arabic: "A painting by the brush of Andrew Newell Walther, around the year 2004, when he was 11 years old." ("by the brush of" is the usual way to say "painted by".)
+- Vietnamese: "Painting of Andrew Newell Walther, around 2004, at age 11."
+- Thai: "Painting by Andrew Newell Walther, around 2004, age 11."
+- Indonesian: "Painting by Andrew Newell Walther, around the year 2004, age 11."

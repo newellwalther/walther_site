@@ -12,6 +12,17 @@ const PHOTO_OLD = 'https://pub-1a24c863e9654cf59be6136420ba1770.r2.dev/';
 const PHOTO_NEW = 'https://pub-1a24c863e9654cf59be6136420ba1770.r2.dev/photos/';
 const photoManifest = fs.existsSync(path.join(root, 'build/photos-manifest.json')) ? JSON.parse(fs.readFileSync(path.join(root, 'build/photos-manifest.json'), 'utf8')) : {};
 // Photo walls: <img src=old original> becomes <picture> with AVIF/WebP/JPEG derivatives (see build/photos.mjs).
+// About page photo (build/incoming/anw-landscape-2004.jpg, see build/photos.mjs): picture + caption + data for the image viewer.
+const ABOUT_PHOTO = photoManifest['local:about/anw-landscape-2004'];
+const aboutPhotoUrl = (w, ext) => `${PHOTO_NEW}${ABOUT_PHOTO.stem}-${w}-${ABOUT_PHOTO.hash}.${ext}`;
+function aboutFigure() {
+  const m = ABOUT_PHOTO, cap = L.pages.about.photoCaption, set = ext => m.widths.map(w => `${aboutPhotoUrl(w, ext)} ${w}w`).join(', '), sizes = '(max-width:760px) 92vw, 700px';
+  return `<figure class="about-figure"><a href="${aboutPhotoUrl(1600, 'jpg')}" data-vw="0" aria-label="${esc(cap)}"><picture><source type="image/avif" srcset="${set('avif')}" sizes="${sizes}"><source type="image/webp" srcset="${set('webp')}" sizes="${sizes}"><img src="${aboutPhotoUrl(960, 'jpg')}" srcset="${aboutPhotoUrl(960, 'jpg')} 960w, ${aboutPhotoUrl(1600, 'jpg')} 1600w" sizes="${sizes}" width="${m.w}" height="${m.h}" alt="${esc(cap)}" loading="lazy" decoding="async"></picture></a><figcaption>${esc(cap)}</figcaption></figure>`;
+}
+function aboutViewerScripts() {
+  const m = ABOUT_PHOTO, data = { mode: 'photo', base: '', s: L.viewer, works: [{ slug: 'about', title: '', cap: L.pages.about.photoCaption, avail: '', url: '', images: [{ n: '', h: m.hash, w: m.w, hh: m.h, ws: m.widths, lq: m.lqip, l: '', u: aboutPhotoUrl('{w}', 'webp') }] }] };
+  return `<script type="application/json" id="viewer-data">${JSON.stringify(data).replace(/</g, '\\u003c')}</script>\n<script src="/assets/viewer.js" defer></script>\n`;
+}
 function photoPictures(body) {
   return body.replace(/<img src="(https:\/\/pub-1a24c863e9654cf59be6136420ba1770\.r2\.dev\/(?:willow|childhood)\/[^"]+)"([^>]*)>/g, (all, url, rest) => {
     const m = photoManifest[url]; if (!m) return all;
@@ -44,6 +55,7 @@ function staticPages() {
       body = localizedBody(name, body);
       if (name === 'contact') scripts = localizeContactJs(scripts);
     }
+    if (name === 'about') { body = body.replace('<!--about-photo-->', aboutFigure()); scripts += aboutViewerScripts(); }
     body = pageBody(body, meta);
     write(`${name}.html`, shell({ title, desc, path: meta.path, ogImage: meta.og || SITE + '/images/portrait-bw.png', ogWide: false, current: meta.current || '', body, scripts, noindex: NOINDEX.has(name) }));
     console.log(lang.code, 'page', name);

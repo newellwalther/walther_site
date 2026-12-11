@@ -13,6 +13,10 @@
 .about-photo{margin:0 0 2rem}
 .about-photo img{width:75px;height:auto;border:1px solid #000}
 .about-text a{color:inherit}
+.about-figure{margin:3rem 0 0;max-width:44rem}
+.about-figure a{display:block;cursor:zoom-in}
+.about-figure img{display:block;width:100%;height:auto;border:1px solid #000}
+.about-figure figcaption{font:.8rem var(--mono);color:var(--mute);margin-top:.6rem}
 .bio-symbols{margin:2rem 0;font-size:1.75rem;font-variant-emoji:text}
 .cv-section{border-top:1px solid #000;margin-top:3rem;padding-top:2rem}
 .contact-btn,.btn{display:inline-block;font:.85rem var(--mono);color:#000;background:#fff;border:1px solid #000;border-radius:0;padding:.6rem 1rem;text-decoration:none;cursor:pointer}

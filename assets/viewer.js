@@ -15,7 +15,7 @@
   var slides = [];
   D.works.forEach(function (w, wi) { w.images.forEach(function (im, ii) { slides.push({ w: w, wi: wi, im: im, ii: ii, n: w.images.length, url: w.url + (ii ? (ii + 1) + '/' : '') }); }); });
   if (!slides.length) return;
-  function imgUrl(s, width) { var im = s.im; return D.base + '/' + s.w.slug + '/' + im.n + '-' + width + '-' + im.h + '.webp'; }
+  function imgUrl(s, width) { var im = s.im; if (im.u) return im.u.replace('{w}', width); return D.base + '/' + s.w.slug + '/' + im.n + '-' + width + '-' + im.h + '.webp'; }
   function pick(im, cssW) {
     var need = cssW * Math.min(window.devicePixelRatio || 1, 2.5), ws = im.ws;
     for (var i = 0; i < ws.length; i++) { if (ws[i] >= need && ws[i] <= 1600) return ws[i]; }
@@ -25,7 +25,7 @@
 
   /* ---------- DOM ---------- */
   var el = document.createElement('div');
-  el.className = 'vw'; el.hidden = true; el.setAttribute('role', 'dialog'); el.setAttribute('aria-modal', 'true'); el.setAttribute('aria-label', S.viewer);
+  el.className = 'vw' + (D.mode === 'photo' ? ' vw-photo' : ''); el.hidden = true; el.setAttribute('role', 'dialog'); el.setAttribute('aria-modal', 'true'); el.setAttribute('aria-label', S.viewer);
   el.innerHTML =
     '<div class="vw-bg"></div>' +
     '<div class="vw-stage"><div class="vw-track"></div></div>' +
@@ -66,7 +66,7 @@
   function fill(c, idx) {
     var s = slides[idx]; c.idx = idx; c.full = false;
     c.box.style.transition = 'none'; c.box.style.transform = '';
-    c.lq.src = s.im.lq; c.hi.classList.remove('on'); c.hi.alt = s.w.title; layout(c);
+    c.lq.src = s.im.lq; c.hi.classList.remove('on'); c.hi.alt = s.w.title || s.w.cap; layout(c);
     var u = imgUrl(s, pick(s.im, c.rest.w)); c.hi.onload = null; c.hi.src = u;
     var h = c.hi; (h.decode ? h.decode() : Promise.resolve()).then(function () { h.classList.add('on'); }, function () { h.classList.add('on'); });
   }
@@ -159,6 +159,7 @@
   var basePath = location.pathname;
   function urlFor(s) { return s.url; }
   function sync(push) {
+    if (D.mode === 'photo') return; /* single photo: the address never changes */
     var u = urlFor(slides[cur]);
     if (push) { history.pushState({ vw: 1 }, '', u); pushed = true; } else if (pushed) history.replaceState({ vw: 1 }, '', u);
   }

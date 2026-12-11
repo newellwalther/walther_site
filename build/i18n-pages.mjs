@@ -38,6 +38,7 @@ function about() {
 <p>${pr(A.p5)}</p>
 <div class="bio-symbols">🐓 ♐</div>
 </div>
+<!--about-photo-->
 <div class="cv-section">
 <h2>${esc(A.cv)}</h2>
 <h3>☞ ${esc(R.selected)}</h3>
