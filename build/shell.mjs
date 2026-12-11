@@ -54,7 +54,7 @@ const LANG_SCRIPT = `<script>(function(){try{var l=location,V={en:1,'zh-hans':1,
 // Header language menu: globe button + one real link per language to the same page (works as plain links, remembers the choice via site.js).
 const GLOBE = '<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="12" cy="12" r="9.25"/><ellipse cx="12" cy="12" rx="4.1" ry="9.25"/><path d="M2.75 12h18.5M4.2 7.2h15.6M4.2 16.8h15.6"/></svg>';
 const switcher = p => `<div class="lang"><button type="button" class="lang-btn" aria-expanded="false" aria-controls="lang-menu" aria-label="${esc(L.nav.language)}" title="${esc(L.nav.language)}">${GLOBE}</button>
-<ul id="lang-menu" class="lang-menu">${LANG_NAMES.map(([c, n]) => `<li><a href="${c === 'en' ? '' : '/' + c}${p}" lang="${TAGS[c]}" hreflang="${TAGS[c]}" data-lang="${c}"${c === lang.code ? ' aria-current="true"' : ''}>${n}</a></li>`).join('')}</ul></div>
+<ul id="lang-menu" class="lang-menu" hidden>${LANG_NAMES.map(([c, n]) => `<li><a href="${c === 'en' ? '' : '/' + c}${p}" lang="${TAGS[c]}" hreflang="${TAGS[c]}" data-lang="${c}"${c === lang.code ? ' aria-current="true"' : ''}>${n}</a></li>`).join('')}</ul></div>
 `;
 
 const SYM = 'font-variant-emoji:text;font-family:\'Segoe UI Symbol\',\'Apple Symbols\',\'DejaVu Sans\',sans-serif';

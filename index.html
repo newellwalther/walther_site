@@ -247,6 +247,7 @@
     .lang-btn:focus-visible, .lang-menu a:focus-visible { outline: 2px solid #000; outline-offset: 3px; }
     .lang-menu { display: none; position: absolute; right: 0; top: 100%; margin: 4px 0 0; padding: 5px 0; min-width: 184px; list-style: none; background: #fff; border: 1px solid #000; font: 15px/1.3 Georgia, "Times New Roman", serif; text-align: left; }
     .lang.open .lang-menu { display: block; }
+    .lang-menu[hidden] { display: none !important; }
     .lang-menu a { display: block; padding: 9px 16px; color: #000; text-decoration: none; white-space: nowrap; }
     .lang-menu a:hover { text-decoration: underline; }
     .lang-menu a[aria-current] { font-weight: 600; }
@@ -260,15 +261,21 @@
   </style>
   <div class="lang">
     <button type="button" class="lang-btn" aria-expanded="false" aria-controls="lang-menu" aria-label="Language" title="Language"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="12" cy="12" r="9.25"/><ellipse cx="12" cy="12" rx="4.1" ry="9.25"/><path d="M2.75 12h18.5M4.2 7.2h15.6M4.2 16.8h15.6"/></svg></button>
-    <ul id="lang-menu" class="lang-menu"><li><a href="/" lang="en" hreflang="en" data-lang="en" aria-current="true">English</a></li><li><a href="/zh-hans/paintings/" lang="zh-Hans" hreflang="zh-Hans" data-lang="zh-hans">简体中文</a></li><li><a href="/zh-hant/paintings/" lang="zh-Hant" hreflang="zh-Hant" data-lang="zh-hant">繁體中文</a></li><li><a href="/ja/paintings/" lang="ja" hreflang="ja" data-lang="ja">日本語</a></li><li><a href="/ko/paintings/" lang="ko" hreflang="ko" data-lang="ko">한국어</a></li><li><a href="/ar/paintings/" lang="ar" hreflang="ar" data-lang="ar">العربية</a></li><li><a href="/vi/paintings/" lang="vi" hreflang="vi" data-lang="vi">Tiếng Việt</a></li><li><a href="/th/paintings/" lang="th" hreflang="th" data-lang="th">ไทย</a></li><li><a href="/id/paintings/" lang="id" hreflang="id" data-lang="id">Bahasa Indonesia</a></li></ul>
+    <ul id="lang-menu" class="lang-menu" hidden><li><a href="/" lang="en" hreflang="en" data-lang="en" aria-current="true">English</a></li><li><a href="/zh-hans/paintings/" lang="zh-Hans" hreflang="zh-Hans" data-lang="zh-hans">简体中文</a></li><li><a href="/zh-hant/paintings/" lang="zh-Hant" hreflang="zh-Hant" data-lang="zh-hant">繁體中文</a></li><li><a href="/ja/paintings/" lang="ja" hreflang="ja" data-lang="ja">日本語</a></li><li><a href="/ko/paintings/" lang="ko" hreflang="ko" data-lang="ko">한국어</a></li><li><a href="/ar/paintings/" lang="ar" hreflang="ar" data-lang="ar">العربية</a></li><li><a href="/vi/paintings/" lang="vi" hreflang="vi" data-lang="vi">Tiếng Việt</a></li><li><a href="/th/paintings/" lang="th" hreflang="th" data-lang="th">ไทย</a></li><li><a href="/id/paintings/" lang="id" hreflang="id" data-lang="id">Bahasa Indonesia</a></li></ul>
   </div>
   <script>
     (function () {
       var w = document.querySelector('.lang'), b = w.querySelector('.lang-btn');
-      function set(o) { w.classList.toggle('open', o); b.setAttribute('aria-expanded', o ? 'true' : 'false'); }
-      b.addEventListener('click', function (e) { e.stopPropagation(); set(!w.classList.contains('open')); });
-      document.addEventListener('click', function (e) { if (!w.contains(e.target)) set(false); });
-      document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && w.classList.contains('open')) { set(false); b.focus(); } });
+      var m = w.querySelector('.lang-menu');
+      function set(o) { m.hidden = !o; w.classList.toggle('open', o); b.setAttribute('aria-expanded', o ? 'true' : 'false'); }
+      set(false);
+      b.addEventListener('click', function (e) { e.stopPropagation(); set(m.hidden); });
+      function outside(e) { if (!m.hidden && !w.contains(e.target)) set(false); }
+      document.addEventListener('pointerdown', outside, true);
+      document.addEventListener('click', outside);
+      document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !m.hidden) { set(false); b.focus(); } });
+      window.addEventListener('pageshow', function () { set(false); });
+      window.addEventListener('pagehide', function () { set(false); });
       w.addEventListener('click', function (e) {
         var a = e.target.closest && e.target.closest('a[data-lang]');
         if (a) { try { localStorage.setItem('lang', a.getAttribute('data-lang')); } catch (x) {} }

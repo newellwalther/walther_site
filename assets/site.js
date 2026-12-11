@@ -8,16 +8,22 @@
   });
 })();
 
-/* Language menu: open/close, and remember an explicit choice so detection never overrides it. */
+/* Language menu: the globe toggles it; a tap or click outside, Escape, a page change and a back/forward restore all close it.
+   It always starts closed. Remembers an explicit choice so detection never overrides it. */
 (function () {
-  var w = document.querySelector('.lang'), b = w && w.querySelector('.lang-btn');
-  if (!w || !b) return;
-  function set(open) { w.classList.toggle('open', open); b.setAttribute('aria-expanded', open ? 'true' : 'false'); }
-  b.addEventListener('click', function (e) { e.stopPropagation(); set(!w.classList.contains('open')); });
-  document.addEventListener('click', function (e) { if (!w.contains(e.target)) set(false); });
-  document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && w.classList.contains('open')) { set(false); b.focus(); } });
+  var w = document.querySelector('.lang'), b = w && w.querySelector('.lang-btn'), m = w && w.querySelector('.lang-menu');
+  if (!w || !b || !m) return;
+  function set(open) { m.hidden = !open; w.classList.toggle('open', open); b.setAttribute('aria-expanded', open ? 'true' : 'false'); }
+  set(false);
+  b.addEventListener('click', function (e) { e.stopPropagation(); set(m.hidden); });
+  function outside(e) { if (!m.hidden && !w.contains(e.target)) set(false); }
+  document.addEventListener('pointerdown', outside, true); /* first, and works for taps on iOS, where taps on plain areas send no click */
+  document.addEventListener('click', outside);
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !m.hidden) { set(false); b.focus(); } });
+  window.addEventListener('pageshow', function () { set(false); }); /* includes pages restored from the back/forward cache */
+  window.addEventListener('pagehide', function () { set(false); });
   w.addEventListener('click', function (e) {
     var a = e.target.closest && e.target.closest('a[data-lang]');
-    if (a) { try { localStorage.setItem('lang', a.getAttribute('data-lang')); } catch (x) {} }
+    if (a) { try { localStorage.setItem('lang', a.getAttribute('data-lang')); } catch (x) {} set(false); }
   });
 })();
