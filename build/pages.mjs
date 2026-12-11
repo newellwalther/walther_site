@@ -96,8 +96,6 @@ function pressPage() {
     const items = order(all.filter(e => e.category === k && e.status !== 'unverified')); if (!items.length) continue;
     secs += `<section class="press-section"><h2>${label}<small>${note}</small></h2><ul class="press-list">${items.map(item).join('')}</ul></section>\n`;
   }
-  const open = all.filter(e => e.status === 'unverified');
-  if (open.length) secs += `<section class="press-section"><h2>${esc(X.traced)}</h2><p class="lede">${esc(X.tracedLede)}</p><ul>${open.map(e => `<li><a href="${esc(e.url)}" target="_blank" rel="noopener">${esc(e.publication)}</a>, ${esc(fd(e.date))}. ${esc(e.description)}</li>`).join('')}</ul></section>`;
   const frag = fs.readFileSync(path.join(dir, 'press.html'), 'utf8');
   const meta = JSON.parse(/^<!--meta (.*?) -->/s.exec(frag)[1]);
   const body = `<main id="main" class="page wide press"><header><h1>${esc(X.h1)}</h1></header>

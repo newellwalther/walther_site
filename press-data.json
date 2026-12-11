@@ -1,5 +1,5 @@
 {
-  "_readme": "Data for press.html. Add new entries to 'entries'. category: press | publication | exhibition | profile | archive. status: verified | listed (shown, link not checked) | unverified. kind: original | republication | primary. date is ISO (YYYY-MM-DD, YYYY-MM or YYYY). Entries with status 'unverified' appear only in the research list at the bottom of the page.",
+  "_readme": "Data for press.html. Add new entries to 'entries'. category: press | publication | exhibition | profile | archive. status: verified | listed (shown, link not checked) | reported (shown, no note; source reported by the artist) | unverified. kind: original | republication | primary. date is ISO (YYYY-MM-DD, YYYY-MM or YYYY). Entries with status 'unverified' appear only in the research list at the bottom of the page.",
   "entries": [
     {
       "title": "Đi ngang đường, nhóm khách Mỹ bất ngờ được mời vào đám cưới miền Tây",
@@ -178,17 +178,6 @@
       "internal": "show-off.html"
     },
     {
-      "title": "SHOW|off: exhibition booklet",
-      "publication": "Scribd (upload)",
-      "date": "2026-01",
-      "category": "exhibition",
-      "url": "https://www.scribd.com/document/1068409276/Show-off-Booklet2-No-Bookfold",
-      "description": "The original booklet. Includes Andrew Newell Walther's Super-Feature Text Movie: three separate 24-hour videos built from a large text-image dataset. A primary document, not press.",
-      "language": "en",
-      "status": "verified",
-      "kind": "primary"
-    },
-    {
       "title": "Furpile",
       "publication": "Whose",
       "date": "2026-05-23",
@@ -247,15 +236,13 @@
       "republicationOf": "Dân trí"
     },
     {
-      "title": "Kitsap Sun reporting on the 2021 Broughton campaign for mayor of Bremerton",
+      "title": "Interviewed as campaign manager",
       "publication": "Kitsap Sun",
-      "author": "Josh Farley",
       "date": "2021",
       "category": "press",
       "url": "https://www.kitsapsun.com/",
-      "description": "The artist was campaign manager and was interviewed in person; the article quoting him has not been found online. The election-night story (via Yahoo News) does not name him.",
       "language": "en",
-      "status": "unverified",
+      "status": "reported",
       "kind": "original"
     }
   ]

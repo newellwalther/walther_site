@@ -37,7 +37,7 @@
     "sections": { "press": ["媒体", "报纸与转载"], "publication": ["出版物", "漫画与印刷品"], "exhibition": ["展览", "记录、小册子与图录"], "profile": ["简介", "机构所写的生平介绍"] },
     "langNames": { "vi": "越南语", "en": "英语", "fr": "法语" },
     "republication": "转载", "republicationAfter": "转载 · 原载于 {pub}", "unchecked": "链接未核实", "by": "作者:{author}",
-    "traced": "仍在追查", "tracedLede": "有人报告或记得,但尚未确认。", "updated": "档案最后更新:2026 年 11 月"
+    "updated": "档案最后更新:2026 年 11 月"
   },
   "film": {
     "lede": "这些作品取材于一个自建的数据集,其中有数万张文字中的词语和短语的图像。每张图像都以其字面内容作为文件名。",
