@@ -37,7 +37,7 @@
     "sections": { "press": ["媒體", "報紙與轉載"], "publication": ["出版品", "漫畫與印刷品"], "exhibition": ["展覽", "紀錄、小冊子與圖錄"], "profile": ["簡介", "機構撰寫的生平介紹"] },
     "langNames": { "vi": "越南語", "en": "英語", "fr": "法語" },
     "republication": "轉載", "republicationAfter": "轉載 · 原載於 {pub}", "unchecked": "連結未查證", "by": "作者:{author}",
-    "updated": "檔案最後更新:2026 年 11 月"
+    "updated": "檔案最後更新:2026 年 12 月"
   },
   "film": {
     "lede": "這些作品取材自一個自行建立的資料集,其中有數萬張文字中的詞語和短句的影像。每張影像都以其字面內容作為檔名。",

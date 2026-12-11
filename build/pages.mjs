@@ -86,7 +86,7 @@ function pressPage() {
     if (e.status === 'listed') notes.push(X.unchecked);
     if (e.author) notes.push(fmt(X.by, { author: esc(e.author) }));
     return `<li lang="${esc(lang)}"><div class="d">${dt(e)}</div><div><p class="pub">${esc(e.publication)}${lang && lang !== 'en' ? ` &middot; ${esc(LANGN[lang] || lang)}` : ''}</p>` +
-      `<h3 class="t"><a href="${esc(e.url)}" target="_blank" rel="noopener">${esc(e.title)}</a></h3>` +
+      `<h3 class="t">${e.url ? `<a href="${esc(e.url)}" target="_blank" rel="noopener">${esc(e.title)}</a>` : esc(e.title)}</h3>` +
       (e.translation ? `<p class="tr" lang="en">${esc(e.translation)}</p>` : '') +
       (e.description ? `<p class="ds" lang="en">${esc(e.description)}</p>` : '') +
       (notes.length ? `<p class="nt" lang="en">${notes.join(' · ')}</p>` : '') + '</div></li>';

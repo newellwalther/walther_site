@@ -37,7 +37,7 @@
     "sections": { "press": ["Báo chí", "báo và bài đăng lại"], "publication": ["Ấn phẩm", "truyện tranh và bản in"], "exhibition": ["Triển lãm", "hồ sơ, tập sách nhỏ và catalogue"], "profile": ["Tiểu sử", "tiểu sử của các tổ chức"] },
     "langNames": { "vi": "Tiếng Việt", "en": "Tiếng Anh", "fr": "Tiếng Pháp" },
     "republication": "Đăng lại", "republicationAfter": "Đăng lại · theo {pub}", "unchecked": "chưa kiểm tra liên kết", "by": "tác giả: {author}",
-    "updated": "Kho lưu trữ cập nhật lần cuối: tháng 11 năm 2026"
+    "updated": "Kho lưu trữ cập nhật lần cuối: tháng 12 năm 2026"
   },
   "film": {
     "lede": "Các tác phẩm được làm từ một bộ dữ liệu do chính nghệ sĩ xây dựng, gồm hàng chục nghìn hình ảnh của từ và cụm từ trong văn bản. Mỗi hình ảnh được gắn nhãn bằng tên tệp đúng với nội dung chữ của nó.",

@@ -37,7 +37,7 @@
     "sections": { "press": ["Pers", "surat kabar & terbitan ulang"], "publication": ["Publikasi", "komik & cetakan"], "exhibition": ["Pameran", "catatan, buklet & katalog"], "profile": ["Profil", "biografi dari lembaga"] },
     "langNames": { "vi": "Bahasa Vietnam", "en": "Bahasa Inggris", "fr": "Bahasa Prancis" },
     "republication": "Terbitan ulang", "republicationAfter": "Terbitan ulang · dari {pub}", "unchecked": "tautan belum diperiksa", "by": "oleh {author}",
-    "updated": "Arsip terakhir diperbarui November 2026"
+    "updated": "Arsip terakhir diperbarui Desember 2026"
   },
   "film": {
     "lede": "Karya yang dibuat dari kumpulan data yang dikembangkan sendiri, berisi puluhan ribu gambar kata dan frasa dalam bentuk teks. Setiap gambar diberi nama file sesuai isi tulisannya.",
