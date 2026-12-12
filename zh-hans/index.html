@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <script>(function(){try{var l=location,V={en:1,'zh-hans':1,'zh-hant':1,ja:1,ko:1,ar:1,vi:1,th:1,id:1},m=l.pathname.match(/^\/(zh-hans|zh-hant|ja|ko|ar|vi|th|id)(?=\/|$)/),cur=m?m[1]:'en',rest=m?l.pathname.slice(m[0].length)||'/':l.pathname,s=l.search,go=function(c){l.replace((c==='en'?'':'/'+c)+rest+s+l.hash)},q=s.match(/[?&]lang=([A-Za-z-]+)/),c;if(q){c=q[1].toLowerCase();if(V[c]){localStorage.setItem('lang',c);s=s.replace(/([?&])lang=[^&]*&?/,'$1').replace(/[?&]$/,'');if(c===cur)history.replaceState(null,'',l.pathname+s+l.hash);else go(c);return}}if(cur!=='en')return;c=localStorage.getItem('lang');if(V[c]){if(c!=='en')go(c);return}var M={ja:'ja',ko:'ko',ar:'ar',vi:'vi',th:'th',id:'id','in':'id'},ls=navigator.languages&&navigator.languages.length?navigator.languages:[navigator.language||''];for(var i=0;i<ls.length;i++){var t=String(ls[i]).toLowerCase(),b=t.split('-')[0];if(b==='en')return;c=b==='zh'?(/^zh-(tw|hk|mo)|hant/.test(t)?'zh-hant':'zh-hans'):M[b];if(c){go(c);return}}}catch(e){}})()</script>
+  <title>Walther Worldwide | Andrew Newell Walther</title>
+  <meta name="description" content="Andrew Newell Walther | 来自阿拉斯加、现居胡志明市的多领域艺术家。绘画、素描、漫画、影像和文字类作品。">
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Andrew Newell Walther">
+  <meta property="og:title" content="Walther Worldwide | Andrew Newell Walther">
+  <meta property="og:description" content="Andrew Newell Walther | 来自阿拉斯加、现居胡志明市的多领域艺术家。绘画、素描、漫画、影像和文字类作品。">
+  <meta property="og:url" content="https://walther.website/zh-hans/">
+  <meta property="og:image" content="https://walther.website/images/portrait-bw.png">
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:site" content="@newellwalther">
+  <!-- Canonical -->
+  <link rel="canonical" href="https://walther.website/zh-hans/">
+  <link rel="alternate" hreflang="en" href="https://walther.website/">
+  <link rel="alternate" hreflang="zh-Hans" href="https://walther.website/zh-hans/">
+  <link rel="alternate" hreflang="zh-Hant" href="https://walther.website/zh-hant/">
+  <link rel="alternate" hreflang="ja" href="https://walther.website/ja/">
+  <link rel="alternate" hreflang="ko" href="https://walther.website/ko/">
+  <link rel="alternate" hreflang="ar" href="https://walther.website/ar/">
+  <link rel="alternate" hreflang="vi" href="https://walther.website/vi/">
+  <link rel="alternate" hreflang="th" href="https://walther.website/th/">
+  <link rel="alternate" hreflang="id" href="https://walther.website/id/">
+  <link rel="alternate" hreflang="x-default" href="https://walther.website/">
+  <!-- JSON-LD -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Andrew Newell Walther",
+    "url": "https://walther.website",
+    "image": "https://walther.website/images/portrait-bw.png",
+    "jobTitle": "Artist",
+    "description": "Multidisciplinary artist from Alaska, based in Ho Chi Minh City, Vietnam. Works across painting, drawing, comics, video, and text.",
+    "birthPlace": { "@type": "Place", "name": "Alaska, USA" },
+    "workLocation": { "@type": "Place", "name": "Ho Chi Minh City, Vietnam" },
+    "sameAs": [
+      "https://www.instagram.com/newellwalther",
+      "https://motplusplusplus.com/profiles/andrew-newell-walther"
+    ]
+  }
+  </script>
+  <link rel="icon" type="image/png" href="/images/cheese-wedge.png">
+  <link rel="stylesheet" href="/style.css" />
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-6XGRYTSC23"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-6XGRYTSC23');
+  </script>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; }
+    html, body {
+      margin: 0; padding: 0;
+      width: 100%; max-width: 100vw;
+      overflow-x: hidden;
+    }
+    .easter-egg-floor { width: 100%; height: 80px; position: relative; }
+    #main-title {
+      font-size: 3.2rem;
+      text-transform: uppercase;
+      letter-spacing: 4px;
+      margin: 1rem 0 0 0;
+      padding: 0;
+      display: block;
+      text-align: center;
+      white-space: nowrap;
+    }
+    #main-title .title-letter { display: inline-block; transition: transform 0.15s ease; cursor: pointer; }
+    #main-title .title-letter:hover { transform: scale(1.2); }
+    .desktop-layout {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      position: relative;
+      width: 100%;
+      max-width: 1400px;
+      margin: 1rem auto 2rem;
+      height: 420px;
+    }
+    .globe-wrapper {
+      position: absolute;
+      left: 50%; top: 38%;
+      transform: translate(-50%, -50%);
+      width: 380px; height: 380px;
+      display: block;
+      cursor: pointer;
+      transition: transform 0.3s ease;
+      z-index: 10;
+      text-decoration: none;
+    }
+    .globe-wrapper:hover { transform: translate(-50%, -50%) scale(1.1); }
+    .links-label {
+      position: absolute;
+      top: 50%; left: 50%;
+      transform: translate(-50%, -50%);
+      font-size: 1.8rem;
+      font-weight: bold;
+      letter-spacing: 4px;
+      text-transform: uppercase;
+      font-family: Georgia, serif;
+      color: #000;
+      opacity: 0;
+      transition: opacity 0.4s ease;
+      pointer-events: none;
+      z-index: 15;
+      white-space: nowrap;
+    }
+    .globe-wrapper:hover .links-label,
+    .mobile-globe-link:hover .links-label { opacity: 0.85; }
+    .nav-col-left {
+      position: absolute;
+      right: calc(50% + 220px);
+      top: 50%;
+      transform: translateY(-50%);
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+      align-items: flex-end;
+    }
+    .nav-col-right {
+      position: absolute;
+      left: calc(50% + 220px);
+      top: 50%;
+      transform: translateY(-50%);
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+      align-items: flex-start;
+    }
+    .nav-col-left .nav-btn:nth-child(1) { transform: translateY(-60px); }
+    .nav-col-left .nav-btn:nth-child(1):hover { transform: translateY(-60px) scale(1.12); }
+    .nav-col-left .nav-btn:nth-child(2) { transform: translateY(-30px); }
+    .nav-col-left .nav-btn:nth-child(2):hover { transform: translateY(-30px) scale(1.12); }
+    .nav-col-left .nav-btn:nth-child(3) { transform: translateY(0px); }
+    .nav-col-left .nav-btn:nth-child(3):hover { transform: translateY(0px) scale(1.12); }
+    .nav-col-left .nav-btn:nth-child(4) { transform: translateY(30px); }
+    .nav-col-left .nav-btn:nth-child(4):hover { transform: translateY(30px) scale(1.12); }
+    .nav-col-left .nav-btn:nth-child(5) { transform: translateY(60px); }
+    .nav-col-left .nav-btn:nth-child(5):hover { transform: translateY(60px) scale(1.12); }
+    .nav-col-right .nav-btn:nth-child(1) { transform: translateY(-60px); }
+    .nav-col-right .nav-btn:nth-child(1):hover { transform: translateY(-60px) scale(1.12); }
+    .nav-col-right .nav-btn:nth-child(2) { transform: translateY(-20px); }
+    .nav-col-right .nav-btn:nth-child(2):hover { transform: translateY(-20px) scale(1.12); }
+    .nav-col-right .nav-btn:nth-child(3) { transform: translateY(20px); }
+    .nav-col-right .nav-btn:nth-child(3):hover { transform: translateY(20px) scale(1.12); }
+    .nav-col-right .nav-btn:nth-child(4) { transform: translateY(60px); }
+    .nav-col-right .nav-btn:nth-child(4):hover { transform: translateY(60px) scale(1.12); }
+    .nav-btn {
+      display: block;
+      width: 210px;
+      padding: 0.65rem 1rem;
+      background: #fff;
+      border: 2px solid #000;
+      color: #000;
+      text-decoration: none;
+      font-size: 0.82rem;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      text-align: center;
+      white-space: nowrap;
+      transition: background 0.2s, color 0.2s, transform 0.2s;
+    }
+    .nav-btn:hover { background: #000; color: #fff; transform: scale(1.12); }
+    .homepage-social { margin: 1.5rem 0; text-align: center; }
+    .social-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.35rem;
+      padding: 0.35rem 0.9rem;
+      border: 1px solid #000;
+      background: #fff;
+      color: #000;
+      text-decoration: none;
+      font-size: 0.88rem;
+      line-height: 1.4;
+      transition: background 0.2s, color 0.2s, transform 0.2s ease;
+      margin: 0.2rem;
+    }
+    .social-btn:hover { background: #000; color: #fff; transform: scale(1.1); }
+    .social-btn:hover .social-icon { filter: invert(1); }
+    .social-icon { width: 15px; height: 15px; object-fit: contain; flex-shrink: 0; }
+    footer {
+      text-align: center;
+      padding: 0.75rem 1rem;
+      font-size: 0.82rem;
+      width: 100%;
+    }
+    .visitor-counter { display: inline-block; margin-left: 0.75rem; vertical-align: middle; font-size: 0.82rem; color: #666; }
+    .mobile-layout { display: none; }
+    @media (max-width: 1000px) {
+      .desktop-layout { display: none; }
+      .mobile-layout { display: flex; flex-direction: column; align-items: center; width: 100%; padding: 0 1rem; }
+      #main-title { font-size: 1.8rem; letter-spacing: 2px; margin: 1rem 0 0.5rem; white-space: nowrap; }
+      .mobile-globe-link {
+        display: block;
+        width: 280px; height: 280px;
+        position: relative;
+        cursor: pointer;
+        transition: transform 0.3s ease;
+        text-decoration: none;
+        margin: 0.5rem auto;
+      }
+      .mobile-globe-link:hover { transform: scale(1.06); }
+      .mobile-globe-link .globe-container { width: 280px; height: 280px; position: relative; }
+      .mobile-globe-link img.globe { width: 100%; height: 100%; display: block; }
+      .mobile-globe-link .rotating-text { position: absolute; top: 0; left: 0; width: 100%; height: 100%; }
+      .animation-space { width: 100%; height: 18vh; min-height: 105px; flex-shrink: 0; }
+      .mobile-nav-grid {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 0.7rem;
+        width: calc(100% - 2rem);
+        max-width: 380px;
+        margin: 0 auto 1.5rem;
+      }
+      .mobile-nav-grid .nav-btn { width: auto; white-space: normal; font-size: 0.8rem; padding: 0.6rem 0.5rem; }
+      .mobile-nav-grid .nav-btn:hover { transform: none; }
+    }
+    @media (max-width: 1000px) and (orientation: landscape) {
+      #main-title { margin-top: 2.0rem; margin-bottom: 0.05rem; font-size: 1.4rem; line-height: 1.0; }
+      .mobile-globe-link, .mobile-globe-link .globe-container { width: 188px; height: 188px; margin-top: 0.1rem; margin-bottom: 0; }
+      .animation-space { display: none; }
+      .mobile-nav-grid { max-width: 500px; gap: 0.5rem; margin-top: 7rem; margin-bottom: 1rem; }
+      .mobile-nav-grid .nav-btn { font-size: 0.78rem; padding: 0.5rem 0.4rem; }
+    }
+  </style>
+  <link rel="stylesheet" href="/assets/type.css">
+</head>
+<body>
+
+  <!-- Language menu (same behavior as the other pages; each link opens this page in that language, see build/home.mjs) -->
+  <style>
+    .lang { position: absolute; top: 20px; right: 20px; z-index: 9999; }
+    .lang-btn { display: inline-flex; align-items: center; justify-content: center; width: 38px; height: 38px; padding: 0; background: none; color: #000; border: 0; border-radius: 0; cursor: pointer; }
+    .lang-btn:hover { color: #666; }
+    .lang-btn:focus-visible, .lang-menu a:focus-visible { outline: 2px solid #000; outline-offset: 3px; }
+    .lang-menu { display: none; position: absolute; right: 0; top: 100%; margin: 4px 0 0; padding: 5px 0; min-width: 184px; list-style: none; background: #fff; border: 1px solid #000; font: 15px/1.3 Georgia, "Times New Roman", serif; text-align: left; }
+    .lang.open .lang-menu { display: block; }
+    .lang-menu[hidden] { display: none !important; }
+    .lang-menu a { display: block; padding: 9px 16px; color: #000; text-decoration: none; white-space: nowrap; }
+    .lang-menu a:hover { text-decoration: underline; }
+    .lang-menu a[aria-current] { font-weight: 600; }
+    @media (max-width: 768px) {
+      .lang { top: 0; right: 0; }
+      .lang-btn { width: 46px; height: 46px; }
+      .lang-menu a { padding: 13px 16px; }
+    }
+  </style>
+  <div class="lang">
+    <button type="button" class="lang-btn" aria-expanded="false" aria-controls="lang-menu" aria-label="语言" title="语言"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="12" cy="12" r="9.25"/><ellipse cx="12" cy="12" rx="4.1" ry="9.25"/><path d="M2.75 12h18.5M4.2 7.2h15.6M4.2 16.8h15.6"/></svg></button>
+    <ul id="lang-menu" class="lang-menu" hidden><li><a href="/" lang="en" hreflang="en" data-lang="en">English</a></li><li><a href="/zh-hans/" lang="zh-Hans" hreflang="zh-Hans" data-lang="zh-hans" aria-current="true">简体中文</a></li><li><a href="/zh-hant/" lang="zh-Hant" hreflang="zh-Hant" data-lang="zh-hant">繁體中文</a></li><li><a href="/ja/" lang="ja" hreflang="ja" data-lang="ja">日本語</a></li><li><a href="/ko/" lang="ko" hreflang="ko" data-lang="ko">한국어</a></li><li><a href="/ar/" lang="ar" hreflang="ar" data-lang="ar">العربية</a></li><li><a href="/vi/" lang="vi" hreflang="vi" data-lang="vi">Tiếng Việt</a></li><li><a href="/th/" lang="th" hreflang="th" data-lang="th">ไทย</a></li><li><a href="/id/" lang="id" hreflang="id" data-lang="id">Bahasa Indonesia</a></li></ul>
+  </div>
+  <script>
+    (function () {
+      var w = document.querySelector('.lang'), b = w.querySelector('.lang-btn');
+      var m = w.querySelector('.lang-menu');
+      function set(o) { m.hidden = !o; w.classList.toggle('open', o); b.setAttribute('aria-expanded', o ? 'true' : 'false'); }
+      set(false);
+      b.addEventListener('click', function (e) { e.stopPropagation(); set(m.hidden); });
+      function outside(e) { if (!m.hidden && !w.contains(e.target)) set(false); }
+      document.addEventListener('pointerdown', outside, true);
+      document.addEventListener('click', outside);
+      document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !m.hidden) { set(false); b.focus(); } });
+      window.addEventListener('pageshow', function () { set(false); });
+      window.addEventListener('pagehide', function () { set(false); });
+      w.addEventListener('click', function (e) {
+        var a = e.target.closest && e.target.closest('a[data-lang]');
+        if (a) { try { localStorage.setItem('lang', a.getAttribute('data-lang')); } catch (x) {} }
+      });
+    })();
+  </script>
+
+  <header style="text-align:center; width:100%;">
+    <h1 id="main-title">WALTHER&nbsp;&nbsp;WORLDWIDE</h1>
+  </header>
+
+  <!-- ===== DESKTOP LAYOUT ===== -->
+  <div class="desktop-layout">
+    <div class="nav-col-left">
+      <a href="/zh-hans/paintings/" class="nav-btn">绘画</a>
+      <a href="/zh-hans/drawings/" class="nav-btn">素描</a>
+      <a href="/zh-hans/text.html" class="nav-btn" style="white-space: normal; text-align: center;">文字类作品</a>
+      <a href="/zh-hans/video.html" class="nav-btn">影像</a>
+      <a href="/zh-hans/press.html" class="nav-btn">媒体</a>
+    </div>
+
+    <a href="/links.html" class="globe-wrapper" aria-label="链接">
+      <div class="globe-container">
+        <img src="/images/world-icon-hand-drawn-illustration-editable-line-stroke-vector.png" alt="地球仪" class="globe" />
+        <svg class="rotating-text" viewBox="0 0 500 500" aria-hidden="true">
+          <defs>
+            <path id="circlePath" d="M 250,250 m -200,0 a 200,200 0 1,1 400,0 a 200,200 0 1,1 -400,0"/>
+          </defs>
+          <text font-size="18" fill="black">
+            <textPath href="#circlePath" startOffset="0%">• World Wide Web Walther • World Wide Walther Web • World Web Wide Walther • World Web Walther Wide • World Walther Wide Web • World Walther Web Wide • Wide World Web Walther • Wide World Walther Web • Wide Web World Walther • Wide Web Walther World • Wide Walther World Web • Wide Walther Web World • Web World Wide Walther • Web World Walther Wide • Web Wide World Walther • Web Wide Walther World • Web Walther World Wide • Web Walther Wide World • Walther World Wide Web • Walther World Web Wide • Walther Wide World Web • Walther Wide Web World • Walther Web World Wide • Walther Web Wide World</textPath>
+          </text>
+        </svg>
+        <div class="links-label">链接</div>
+      </div>
+    </a>
+
+    <div class="nav-col-right">
+      <a href="/zh-hans/exhibitions.html" class="nav-btn">展览 / 履历</a>
+      <a href="/zh-hans/about.html" class="nav-btn">关于</a>
+      <a href="/zh-hans/contact.html" class="nav-btn">联系</a>
+      <a href="https://19933.biz/manhattanartcomic.html" target="_blank" class="nav-btn">Manhattan Art Comic</a>
+    </div>
+  </div>
+
+  <!-- ===== MOBILE LAYOUT ===== -->
+  <div class="mobile-layout">
+    <a href="/links.html" class="mobile-globe-link" aria-label="链接">
+      <div class="globe-container">
+        <img src="/images/world-icon-hand-drawn-illustration-editable-line-stroke-vector.png" alt="地球仪" class="globe" />
+        <svg class="rotating-text" viewBox="0 0 500 500" aria-hidden="true">
+          <defs>
+            <path id="circlePathMobile" d="M 250,250 m -200,0 a 200,200 0 1,1 400,0 a 200,200 0 1,1 -400,0"/>
+          </defs>
+          <text font-size="18" fill="black">
+            <textPath href="#circlePathMobile" startOffset="0%">• World Wide Web Walther • World Wide Walther Web • World Web Wide Walther • World Web Walther Wide • World Walther Wide Web • World Walther Web Wide • Wide World Web Walther • Wide World Walther Web • Wide Web World Walther • Wide Web Walther World • Wide Walther World Web • Wide Walther Web World • Web World Wide Walther • Web World Walther Wide • Web Wide World Walther • Web Wide Walther World • Web Walther World Wide • Web Walther Wide World • Walther World Wide Web • Walther World Web Wide • Walther Wide World Web • Walther Wide Web World • Walther Web World Wide • Walther Web Wide World</textPath>
+          </text>
+        </svg>
+        <div class="links-label">链接</div>
+      </div>
+    </a>
+
+    <div class="animation-space"></div>
+
+    <div class="mobile-nav-grid">
+      <a href="/zh-hans/paintings/" class="nav-btn">绘画</a>
+      <a href="/zh-hans/exhibitions.html" class="nav-btn">展览 / 履历</a>
+      <a href="/zh-hans/drawings/" class="nav-btn">素描</a>
+      <a href="/zh-hans/about.html" class="nav-btn">关于</a>
+      <a href="/zh-hans/text.html" class="nav-btn" style="white-space: normal; text-align: center;">文字类作品</a>
+      <a href="/zh-hans/contact.html" class="nav-btn">联系</a>
+      <a href="/zh-hans/video.html" class="nav-btn">影像</a>
+      <a href="/zh-hans/press.html" class="nav-btn">媒体</a>
+      <a href="https://19933.biz/manhattanartcomic.html" target="_blank" class="nav-btn" style="grid-column: 1 / -1;">Manhattan Art Comic</a>
+    </div>
+  </div>
+
+  <div class="social-buttons homepage-social">
+    <a class="social-btn" href="https://instagram.com/newellwalther" target="_blank" rel="noopener">
+      <span class="social-sym" aria-hidden="true" style="font-variant-emoji:text;font-family:'Segoe UI Symbol','Apple Symbols','DejaVu Sans',sans-serif;">⛇</span> Instagram
+    </a>
+    <a class="social-btn" href="https://twitter.com/newellwalther" target="_blank" rel="noopener">
+      𓅂 Twitter
+    </a>
+    <a class="social-btn" href="https://wa.me/84339441925" target="_blank" rel="noopener">
+      <span class="social-sym" aria-hidden="true" style="font-variant-emoji:text;font-family:'Segoe UI Symbol','Apple Symbols','DejaVu Sans',sans-serif;">☏</span> WhatsApp
+    </a>
+  </div>
+
+  <div class="easter-egg-floor"></div>
+
+  <footer>
+    <p style="margin-bottom: 0.5rem;">
+      <a href="/zh-hans/contact.html#newsletter" class="newsletter-link" style="display: inline-block; padding: 0.4rem 0.8rem; font-size: 0.8rem;">
+        <span class="sym">🗞️</span> 通讯订阅 <span class="sym">🗞️</span>
+      </a>
+    </p>
+    <p>
+      © 2025–2026 Andrew Newell Walther. 版权所有。
+      <span id="site-visits" class="visitor-counter"></span>
+    </p>
+  </footer>
+
+  <script src="/menu.js"></script>
+  <script src="/counter.js"></script>
+  <script src="/script.js"></script>
+  <script src="/easter-egg.js"></script>
+  <script>
+    const title = document.getElementById('main-title');
+    const words = ['WALTHER', 'WORLDWIDE'];
+    let letterHTML = '';
+    words.forEach((word, wi) => {
+      word.split('').forEach(ch => {
+        letterHTML += `<span class="title-letter" data-char="${ch}">${ch}</span>`;
+      });
+      if (wi === 0) letterHTML += '<span class="title-space">&nbsp;&nbsp;</span>';
+    });
+    title.innerHTML = letterHTML;
+  </script>
+</body>
+</html>

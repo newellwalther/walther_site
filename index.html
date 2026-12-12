@@ -3,6 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <script>(function(){try{var l=location,V={en:1,'zh-hans':1,'zh-hant':1,ja:1,ko:1,ar:1,vi:1,th:1,id:1},m=l.pathname.match(/^\/(zh-hans|zh-hant|ja|ko|ar|vi|th|id)(?=\/|$)/),cur=m?m[1]:'en',rest=m?l.pathname.slice(m[0].length)||'/':l.pathname,s=l.search,go=function(c){l.replace((c==='en'?'':'/'+c)+rest+s+l.hash)},q=s.match(/[?&]lang=([A-Za-z-]+)/),c;if(q){c=q[1].toLowerCase();if(V[c]){localStorage.setItem('lang',c);s=s.replace(/([?&])lang=[^&]*&?/,'$1').replace(/[?&]$/,'');if(c===cur)history.replaceState(null,'',l.pathname+s+l.hash);else go(c);return}}if(cur!=='en')return;c=localStorage.getItem('lang');if(V[c]){if(c!=='en')go(c);return}var M={ja:'ja',ko:'ko',ar:'ar',vi:'vi',th:'th',id:'id','in':'id'},ls=navigator.languages&&navigator.languages.length?navigator.languages:[navigator.language||''];for(var i=0;i<ls.length;i++){var t=String(ls[i]).toLowerCase(),b=t.split('-')[0];if(b==='en')return;c=b==='zh'?(/^zh-(tw|hk|mo)|hant/.test(t)?'zh-hant':'zh-hans'):M[b];if(c){go(c);return}}}catch(e){}})()</script>
   <title>Walther Worldwide | Andrew Newell Walther</title>
   <meta name="description" content="Andrew Newell Walther | multidisciplinary artist from Alaska, based in Ho Chi Minh City. Paintings, drawings, comics, video, and text-based work.">
   <!-- Open Graph -->
@@ -225,7 +226,7 @@
 </head>
 <body>
 
-  <!-- Language menu (same behavior as the other pages; this page has no translated copy, so each link opens that language's Paintings page) -->
+  <!-- Language menu (same behavior as the other pages; each link opens this page in that language, see build/home.mjs) -->
   <style>
     .lang { position: absolute; top: 20px; right: 20px; z-index: 9999; }
     .lang-btn { display: inline-flex; align-items: center; justify-content: center; width: 38px; height: 38px; padding: 0; background: none; color: #000; border: 0; border-radius: 0; cursor: pointer; }
@@ -245,7 +246,7 @@
   </style>
   <div class="lang">
     <button type="button" class="lang-btn" aria-expanded="false" aria-controls="lang-menu" aria-label="Language" title="Language"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="12" cy="12" r="9.25"/><ellipse cx="12" cy="12" rx="4.1" ry="9.25"/><path d="M2.75 12h18.5M4.2 7.2h15.6M4.2 16.8h15.6"/></svg></button>
-    <ul id="lang-menu" class="lang-menu" hidden><li><a href="/" lang="en" hreflang="en" data-lang="en" aria-current="true">English</a></li><li><a href="/zh-hans/paintings/" lang="zh-Hans" hreflang="zh-Hans" data-lang="zh-hans">简体中文</a></li><li><a href="/zh-hant/paintings/" lang="zh-Hant" hreflang="zh-Hant" data-lang="zh-hant">繁體中文</a></li><li><a href="/ja/paintings/" lang="ja" hreflang="ja" data-lang="ja">日本語</a></li><li><a href="/ko/paintings/" lang="ko" hreflang="ko" data-lang="ko">한국어</a></li><li><a href="/ar/paintings/" lang="ar" hreflang="ar" data-lang="ar">العربية</a></li><li><a href="/vi/paintings/" lang="vi" hreflang="vi" data-lang="vi">Tiếng Việt</a></li><li><a href="/th/paintings/" lang="th" hreflang="th" data-lang="th">ไทย</a></li><li><a href="/id/paintings/" lang="id" hreflang="id" data-lang="id">Bahasa Indonesia</a></li></ul>
+    <ul id="lang-menu" class="lang-menu" hidden><li><a href="/" lang="en" hreflang="en" data-lang="en" aria-current="true">English</a></li><li><a href="/zh-hans/" lang="zh-Hans" hreflang="zh-Hans" data-lang="zh-hans">简体中文</a></li><li><a href="/zh-hant/" lang="zh-Hant" hreflang="zh-Hant" data-lang="zh-hant">繁體中文</a></li><li><a href="/ja/" lang="ja" hreflang="ja" data-lang="ja">日本語</a></li><li><a href="/ko/" lang="ko" hreflang="ko" data-lang="ko">한국어</a></li><li><a href="/ar/" lang="ar" hreflang="ar" data-lang="ar">العربية</a></li><li><a href="/vi/" lang="vi" hreflang="vi" data-lang="vi">Tiếng Việt</a></li><li><a href="/th/" lang="th" hreflang="th" data-lang="th">ไทย</a></li><li><a href="/id/" lang="id" hreflang="id" data-lang="id">Bahasa Indonesia</a></li></ul>
   </div>
   <script>
     (function () {
@@ -264,11 +265,6 @@
         var a = e.target.closest && e.target.closest('a[data-lang]');
         if (a) { try { localStorage.setItem('lang', a.getAttribute('data-lang')); } catch (x) {} }
       });
-      // ?lang=xx remembers that language; any language other than English opens its Paintings page.
-      try {
-        var q = location.search.match(/[?&]lang=([A-Za-z-]+)/), c = q && q[1].toLowerCase(), a = c && w.querySelector('a[data-lang="' + c + '"]');
-        if (a) { localStorage.setItem('lang', c); if (c !== 'en') location.replace(a.getAttribute('href')); }
-      } catch (x) {}
     })();
   </script>
 

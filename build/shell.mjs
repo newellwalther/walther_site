@@ -48,7 +48,7 @@ const TAGS = { en: 'en', ...Object.fromEntries(LANGS.map(l => [l.code, l.tag])) 
 //  3. On an English page: a stored choice wins ('en' stays, any other code redirects to it). With no stored choice, the browser's
 //     most-preferred supported language is used; English as first choice never redirects. Detection itself is never stored,
 //     so only an explicit choice (menu or ?lang=) is remembered.
-const LANG_SCRIPT = `<script>(function(){try{var l=location,V={en:1,'zh-hans':1,'zh-hant':1,ja:1,ko:1,ar:1,vi:1,th:1,id:1},m=l.pathname.match(/^\\/(zh-hans|zh-hant|ja|ko|ar|vi|th|id)(?=\\/|$)/),cur=m?m[1]:'en',rest=m?l.pathname.slice(m[0].length)||'/':l.pathname,s=l.search,go=function(c){l.replace((c==='en'?'':'/'+c)+rest+s+l.hash)},q=s.match(/[?&]lang=([A-Za-z-]+)/),c;if(q){c=q[1].toLowerCase();if(V[c]){localStorage.setItem('lang',c);s=s.replace(/([?&])lang=[^&]*&?/,'$1').replace(/[?&]$/,'');if(c===cur)history.replaceState(null,'',l.pathname+s+l.hash);else go(c);return}}if(cur!=='en')return;c=localStorage.getItem('lang');if(V[c]){if(c!=='en')go(c);return}var M={ja:'ja',ko:'ko',ar:'ar',vi:'vi',th:'th',id:'id','in':'id'},ls=navigator.languages&&navigator.languages.length?navigator.languages:[navigator.language||''];for(var i=0;i<ls.length;i++){var t=String(ls[i]).toLowerCase(),b=t.split('-')[0];if(b==='en')return;c=b==='zh'?(/^zh-(tw|hk|mo)|hant/.test(t)?'zh-hant':'zh-hans'):M[b];if(c){go(c);return}}}catch(e){}})()</script>
+export const LANG_SCRIPT = `<script>(function(){try{var l=location,V={en:1,'zh-hans':1,'zh-hant':1,ja:1,ko:1,ar:1,vi:1,th:1,id:1},m=l.pathname.match(/^\\/(zh-hans|zh-hant|ja|ko|ar|vi|th|id)(?=\\/|$)/),cur=m?m[1]:'en',rest=m?l.pathname.slice(m[0].length)||'/':l.pathname,s=l.search,go=function(c){l.replace((c==='en'?'':'/'+c)+rest+s+l.hash)},q=s.match(/[?&]lang=([A-Za-z-]+)/),c;if(q){c=q[1].toLowerCase();if(V[c]){localStorage.setItem('lang',c);s=s.replace(/([?&])lang=[^&]*&?/,'$1').replace(/[?&]$/,'');if(c===cur)history.replaceState(null,'',l.pathname+s+l.hash);else go(c);return}}if(cur!=='en')return;c=localStorage.getItem('lang');if(V[c]){if(c!=='en')go(c);return}var M={ja:'ja',ko:'ko',ar:'ar',vi:'vi',th:'th',id:'id','in':'id'},ls=navigator.languages&&navigator.languages.length?navigator.languages:[navigator.language||''];for(var i=0;i<ls.length;i++){var t=String(ls[i]).toLowerCase(),b=t.split('-')[0];if(b==='en')return;c=b==='zh'?(/^zh-(tw|hk|mo)|hant/.test(t)?'zh-hant':'zh-hans'):M[b];if(c){go(c);return}}}catch(e){}})()</script>
 `;
 
 // Header language menu: globe button + one real link per language to the same page (works as plain links, remembers the choice via site.js).
@@ -92,7 +92,7 @@ ${headExtra}</head>
 <body${bodyClass ? ` class="${bodyClass}"` : ''}>
 <div id="page">
 <a class="skip" href="#main">${esc(L.nav.skip)}</a>
-<header class="site"><a class="name" href="/">${esc(L.siteName)}</a>
+<header class="site"><a class="name" href="${lang.prefix}/">${esc(L.siteName)}</a>
 <button type="button" class="nav-toggle" aria-expanded="false" aria-controls="site-nav">${esc(L.nav.menu)}</button>
 <nav id="site-nav" aria-label="${esc(L.nav.main)}"><ul>${nav}</ul></nav>
 ${switcher(p)}</header>

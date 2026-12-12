@@ -60,7 +60,7 @@
     "metaDesc": "{film}:音声のない24時間の映像3本、合計72時間。10年以上にわたり手で切り出しラベルを付けた約37,000点のテキスト断片から制作。Andrew Newell Walther 作。"
   },
   "pages": {
-    "roads": { "title": "ヒッチハイクした道", "selected": "主な走破ルート:", "route": "アラスカ → ホーチミン市", "performance": "パフォーマンス", "i5": "州間高速5号線 北行き&南行き:BC、WA、OR、CA", "i5dates": "2012年7月8日〜2016年8月16日",
+    "home": {"desc": "Andrew Newell Walther | アラスカ出身でホーチミン市を拠点とする多分野のアーティスト。絵画、ドローイング、コミック、映像、テキストベースの作品。", "links": "リンク", "globe": "地球儀"}, "roads": { "title": "ヒッチハイクした道", "selected": "主な走破ルート:", "route": "アラスカ → ホーチミン市", "performance": "パフォーマンス", "i5": "州間高速5号線 北行き&南行き:BC、WA、OR、CA", "i5dates": "2012年7月8日〜2016年8月16日",
       "countries": { "usa": "アメリカ", "canada": "カナダ", "china": "中国", "germany": "ドイツ", "czech": "チェコ", "austria": "オーストリア" } },
     "about": { "title": "プロフィール | Andrew Newell Walther", "desc": "Andrew Newell Walther のプロフィール | 1993年アラスカ生まれ、ホーチミン市を拠点とする多分野のアーティスト", "h1": "A.N.WALTHER について", "photoAlt": "Andrew Newell Walther", "photoCaption": "Andrew Newell Walther による絵画、2004年頃、11歳のとき。",
       "p1": "Andrew Newell Walther(1993年生まれ)は、偉大なるアラスカ州出身のアメリカ人アーティスト。ジャンルを横断して活動し、中心は絵画。作品は非常に優れており、せめてコレクションを検討しないのは愚かというものです。作品は購入可能です。詳細はお問い合わせください。",

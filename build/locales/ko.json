@@ -60,7 +60,7 @@
     "metaDesc": "{film}: 소리 없는 24시간짜리 영상 3편, 총 72시간. 10년 넘게 손으로 오려 이름을 붙인 약 37,000개의 글자 조각으로 만들었다. Andrew Newell Walther 작."
   },
   "pages": {
-    "roads": { "title": "히치하이킹한 길", "selected": "주요 이동 경로:", "route": "알래스카 → 호치민시", "performance": "퍼포먼스", "i5": "5번 주간 고속도로 북행 및 남행: BC, WA, OR, CA", "i5dates": "2012년 7월 8일 – 2016년 8월 16일",
+    "home": {"desc": "Andrew Newell Walther | 알래스카 출신으로 호치민시에 기반을 둔 다분야 아티스트. 회화, 드로잉, 만화, 영상, 텍스트 기반 작업.", "links": "링크", "globe": "지구본"}, "roads": { "title": "히치하이킹한 길", "selected": "주요 이동 경로:", "route": "알래스카 → 호치민시", "performance": "퍼포먼스", "i5": "5번 주간 고속도로 북행 및 남행: BC, WA, OR, CA", "i5dates": "2012년 7월 8일 – 2016년 8월 16일",
       "countries": { "usa": "미국", "canada": "캐나다", "china": "중국", "germany": "독일", "czech": "체코", "austria": "오스트리아" } },
     "about": { "title": "소개 | Andrew Newell Walther", "desc": "Andrew Newell Walther 소개 | 1993년 알래스카 출생, 호치민시에서 활동하는 다분야 작가", "h1": "A.N.WALTHER 소개", "photoAlt": "Andrew Newell Walther", "photoCaption": "Andrew Newell Walther의 그림, 2004년경, 11세.",
       "p1": "Andrew Newell Walther(1993년생)는 위대한 알래스카주 출신의 미국 작가다. 여러 분야를 넘나들며 작업하고, 주된 관심사는 회화다. 그의 작품은 아주 훌륭하니, 수집을 고려조차 하지 않는다면 바보다. 작품은 구입할 수 있으며, 자세한 내용은 문의 바란다.",

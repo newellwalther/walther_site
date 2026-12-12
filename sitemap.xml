@@ -2,6 +2,136 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://walther.website/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://walther.website/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://walther.website/zh-hans/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://walther.website/zh-hant/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://walther.website/ja/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://walther.website/ko/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://walther.website/ar/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://walther.website/vi/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://walther.website/th/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://walther.website/id/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://walther.website/"/>
+    <priority>1</priority>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://walther.website/zh-hans/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://walther.website/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://walther.website/zh-hans/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://walther.website/zh-hant/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://walther.website/ja/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://walther.website/ko/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://walther.website/ar/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://walther.website/vi/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://walther.website/th/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://walther.website/id/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://walther.website/"/>
+    <priority>1</priority>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://walther.website/zh-hant/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://walther.website/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://walther.website/zh-hans/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://walther.website/zh-hant/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://walther.website/ja/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://walther.website/ko/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://walther.website/ar/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://walther.website/vi/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://walther.website/th/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://walther.website/id/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://walther.website/"/>
+    <priority>1</priority>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://walther.website/ja/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://walther.website/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://walther.website/zh-hans/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://walther.website/zh-hant/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://walther.website/ja/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://walther.website/ko/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://walther.website/ar/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://walther.website/vi/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://walther.website/th/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://walther.website/id/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://walther.website/"/>
+    <priority>1</priority>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://walther.website/ko/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://walther.website/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://walther.website/zh-hans/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://walther.website/zh-hant/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://walther.website/ja/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://walther.website/ko/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://walther.website/ar/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://walther.website/vi/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://walther.website/th/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://walther.website/id/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://walther.website/"/>
+    <priority>1</priority>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://walther.website/ar/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://walther.website/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://walther.website/zh-hans/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://walther.website/zh-hant/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://walther.website/ja/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://walther.website/ko/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://walther.website/ar/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://walther.website/vi/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://walther.website/th/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://walther.website/id/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://walther.website/"/>
+    <priority>1</priority>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://walther.website/vi/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://walther.website/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://walther.website/zh-hans/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://walther.website/zh-hant/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://walther.website/ja/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://walther.website/ko/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://walther.website/ar/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://walther.website/vi/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://walther.website/th/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://walther.website/id/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://walther.website/"/>
+    <priority>1</priority>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://walther.website/th/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://walther.website/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://walther.website/zh-hans/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://walther.website/zh-hant/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://walther.website/ja/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://walther.website/ko/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://walther.website/ar/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://walther.website/vi/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://walther.website/th/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://walther.website/id/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://walther.website/"/>
+    <priority>1</priority>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://walther.website/id/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://walther.website/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://walther.website/zh-hans/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://walther.website/zh-hant/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://walther.website/ja/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://walther.website/ko/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://walther.website/ar/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://walther.website/vi/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://walther.website/th/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://walther.website/id/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://walther.website/"/>
     <priority>1</priority>
     <changefreq>monthly</changefreq>
   </url>

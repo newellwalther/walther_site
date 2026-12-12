@@ -60,7 +60,7 @@
     "metaDesc": "{film}:三段無聲的 24 小時影像,總計 72 小時,取材自十多年來手工裁切並標註的約 37,000 個文字片段。作者 Andrew Newell Walther。"
   },
   "pages": {
-    "roads": { "title": "搭便車走過的路", "selected": "部分走過的路線:", "route": "從阿拉斯加 → 胡志明市", "performance": "行為表演", "i5": "5 號州際公路 北行與南行:BC、WA、OR 與 CA", "i5dates": "2012 年 7 月 8 日 – 2016 年 8 月 16 日",
+    "home": {"desc": "Andrew Newell Walther | 來自阿拉斯加、現居胡志明市的多領域藝術家。繪畫、素描、漫畫、影像和文字類作品。", "links": "連結", "globe": "地球儀"}, "roads": { "title": "搭便車走過的路", "selected": "部分走過的路線:", "route": "從阿拉斯加 → 胡志明市", "performance": "行為表演", "i5": "5 號州際公路 北行與南行:BC、WA、OR 與 CA", "i5dates": "2012 年 7 月 8 日 – 2016 年 8 月 16 日",
       "countries": { "usa": "美國", "canada": "加拿大", "china": "中國", "germany": "德國", "czech": "捷克", "austria": "奧地利" } },
     "about": { "title": "關於 | Andrew Newell Walther", "desc": "關於 Andrew Newell Walther | 1993 年生於阿拉斯加、現居胡志明市的跨領域藝術家", "h1": "關於 A.N.WALTHER", "photoAlt": "Andrew Newell Walther", "photoCaption": "Andrew Newell Walther 的畫作,約 2004 年,時年 11 歲。",
       "p1": "Andrew Newell Walther(1993 年生)是來自偉大的阿拉斯加州的美國藝術家。他的創作橫跨多個領域,主要專注於繪畫。他的作品非常好,你要是連收藏的念頭都不曾有過,那就是傻瓜。作品可供購買;詳情請來信洽詢。",

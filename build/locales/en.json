@@ -149,6 +149,7 @@
     "metaDesc": "{film}: three silent 24-hour videos, 72 hours in total, made from about 37,000 text fragments cut and labeled by hand over more than ten years. By Andrew Newell Walther."
   },
   "pages": {
+    "home": {"desc": "Andrew Newell Walther | multidisciplinary artist from Alaska, based in Ho Chi Minh City. Paintings, drawings, comics, video, and text-based work.", "links": "LINKS", "globe": "Globe"},
     "roads": {
       "title": "Roads Hitchhiked",
       "selected": "Selected Roads Travelled:",

@@ -2,7 +2,7 @@
 // English entries keep their original priority/changefreq. Every generated page also lists
 // its 8 language versions (xhtml:link alternates) and gets one <url> per language.
 // Left out on purpose: the six noindex placeholder pages (see NOINDEX in pages.mjs) and the paintings.html / drawings.html redirect stubs.
-// Hand-written pages (home) are English only. Gallery work pages are not in the sitemap.
+// Gallery work pages are not in the sitemap.
 import fs from 'fs';
 import path from 'path';
 import { LANGS } from './shell.mjs';
@@ -11,7 +11,7 @@ const SITE = 'https://walther.website';
 const ROOT = path.resolve(import.meta.dirname, '..');
 // [path, priority, changefreq, generated in every language?]
 const PAGES = [
-  ['/', 1, 'monthly', false],
+  ['/', 1, 'monthly', true],   // home: hand-written English index.html + generated /<lang>/index.html (home.mjs)
   ['/paintings/', 0.9, 'weekly', true],
   ['/drawings/', 0.9, 'weekly', true],
   ['/exhibitions.html', 0.9, 'monthly', true],
