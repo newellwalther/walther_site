@@ -33,7 +33,6 @@
     "title": "언론 | Andrew Newell Walther",
     "desc": "언론 보도, 출판물, 전시 기록, 프로필: 알래스카 출신으로 호치민시에서 활동하는 다분야 작가 Andrew Newell Walther의 쌓여 가는 아카이브",
     "h1": "언론",
-    "lede": "인쇄물과 화면에 등장한 기록을 쌓아 가는 곳: 신문, 만화, 도록, 전시 자료, 그리고 가끔 결혼식.",
     "sections": { "art": "미술 관련 보도", "covers": "앨범 커버 회화", "profiles": "프로필과 카탈로그", "other": "기타 보도", "karaoke": "노래방", "crash": "비행기 추락 사고, 알래스카 셀도비아, 2019년 7월 6일" },
     "langNames": { "vi": "베트남어", "en": "영어", "fr": "프랑스어" },
     "republication": "재수록", "republicationAfter": "재수록 · 원출처: {pub}", "unchecked": "링크 미확인", "by": "글: {author}",

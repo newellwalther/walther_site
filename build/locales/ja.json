@@ -33,7 +33,6 @@
     "title": "プレス | Andrew Newell Walther",
     "desc": "プレス、出版物、展覧会記録、プロフィール:アラスカ出身でホーチミン市を拠点とする多分野のアーティスト、Andrew Newell Walther の蓄積されたアーカイブ",
     "h1": "プレス",
-    "lede": "印刷物や映像への登場の蓄積された記録:新聞、コミック、カタログ、展覧会の資料、そしてときどき結婚式。",
     "sections": { "art": "アート関連の報道", "covers": "アルバムカバーの絵画", "profiles": "プロフィールとカタログ", "other": "その他の報道", "karaoke": "カラオケ", "crash": "飛行機事故、アラスカ州セルドビア、2019年7月6日" },
     "langNames": { "vi": "ベトナム語", "en": "英語", "fr": "フランス語" },
     "republication": "転載", "republicationAfter": "転載 · 元:{pub}", "unchecked": "リンク未確認", "by": "{author} 著",

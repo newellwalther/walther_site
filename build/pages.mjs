@@ -128,7 +128,6 @@ function pressPage() {
   const frag = fs.readFileSync(path.join(dir, 'press.html'), 'utf8');
   const meta = JSON.parse(/^<!--meta (.*?) -->/s.exec(frag)[1]);
   const body = `<main id="main" class="page wide press"><header><h1>${esc(X.h1)}</h1></header>
-<p class="lede prose">${esc(X.lede)}</p>
 ${secs}<p class="press-updated">${esc(X.updated)}</p></main>`;
   write('press.html', shell({ title: X.title, desc: X.desc, path: '/press.html', current: 'press', ogImage: meta.og || SITE + '/images/portrait-bw.png', ogWide: false, body }));
   console.log(lang.code, 'page press', all.length, 'entries');

@@ -33,7 +33,6 @@
     "title": "Pers | Andrew Newell Walther",
     "desc": "Pers, publikasi, catatan pameran, dan profil: arsip yang terus bertambah tentang Andrew Newell Walther, seniman multidisiplin asal Alaska yang tinggal di Kota Ho Chi Minh",
     "h1": "Pers",
-    "lede": "Catatan yang terus bertambah tentang kemunculan di media cetak dan layar: surat kabar, komik, katalog, dokumen pameran, dan sesekali sebuah pernikahan.",
     "sections": { "art": "Pers seni", "covers": "Lukisan sampul album", "profiles": "Profil dan katalog", "other": "Pers lainnya", "karaoke": "Karaoke", "crash": "Kecelakaan pesawat, Seldovia, Alaska, 6 Juli 2019" },
     "langNames": { "vi": "Bahasa Vietnam", "en": "Bahasa Inggris", "fr": "Bahasa Prancis" },
     "republication": "Terbitan ulang", "republicationAfter": "Terbitan ulang · dari {pub}", "unchecked": "tautan belum diperiksa", "by": "oleh {author}",

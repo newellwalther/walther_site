@@ -33,7 +33,6 @@
     "title": "Báo chí | Andrew Newell Walther",
     "desc": "Báo chí, ấn phẩm, hồ sơ triển lãm và tiểu sử: kho lưu trữ đang được bổ sung về Andrew Newell Walther, nghệ sĩ đa lĩnh vực đến từ Alaska, sống ở Thành phố Hồ Chí Minh",
     "h1": "Báo chí",
-    "lede": "Bản ghi chép ngày một dày thêm về những lần xuất hiện trên báo in và màn ảnh: báo, truyện tranh, catalogue, tài liệu triển lãm, và thỉnh thoảng là một đám cưới.",
     "sections": { "art": "Báo chí nghệ thuật", "covers": "Tranh bìa album", "profiles": "Hồ sơ và danh mục", "other": "Báo chí khác", "karaoke": "Karaoke", "crash": "Máy bay rơi, Seldovia, Alaska, ngày 6 tháng 7 năm 2019" },
     "langNames": { "vi": "Tiếng Việt", "en": "Tiếng Anh", "fr": "Tiếng Pháp" },
     "republication": "Đăng lại", "republicationAfter": "Đăng lại · theo {pub}", "unchecked": "chưa kiểm tra liên kết", "by": "tác giả: {author}",

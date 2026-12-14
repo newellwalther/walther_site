@@ -33,7 +33,6 @@
     "title": "媒體 | Andrew Newell Walther",
     "desc": "媒體報導、出版品、展覽紀錄與簡介:Andrew Newell Walther(來自阿拉斯加、現居胡志明市的跨領域藝術家)持續累積的檔案",
     "h1": "媒體",
-    "lede": "在紙媒與螢幕上現身的持續紀錄:報紙、漫畫、圖錄、展覽文件,偶爾還有一場婚禮。",
     "sections": { "art": "藝術報導", "covers": "專輯封面繪畫", "profiles": "簡介與目錄", "other": "其他報導", "karaoke": "卡拉OK", "crash": "墜機事故，阿拉斯加塞爾多維亞，2019年7月6日" },
     "langNames": { "vi": "越南語", "en": "英語", "fr": "法語" },
     "republication": "轉載", "republicationAfter": "轉載 · 原載於 {pub}", "unchecked": "連結未查證", "by": "作者:{author}",
