@@ -19,7 +19,9 @@ const aboutPhotoUrl = (w, ext) => `${PHOTO_NEW}${ABOUT_PHOTO.stem}-${w}-${ABOUT_
 function personLd(url) {
   const ld = {
     '@context': 'https://schema.org', '@type': 'Person', '@id': SITE + '/about.html#person', url,
-    name: 'Andrew Newell Walther', alternateName: ['Newell Walther', 'newell', 'A.N. Walther'],
+    name: 'Andrew Newell Walther', alternateName: ['Newell Walther', 'newell', 'A.N. Walther', 'A. Newell Walther'],
+    disambiguatingDescription: 'Artist Andrew Newell Walther (A. Newell Walther), born 1993. Not the Wasilla, Alaska dentist Dr. Newell A. Walther, DDS, who is his father.',
+    parent: { '@type': 'Person', name: 'Newell A. Walther', jobTitle: 'Dentist' },
     birthDate: '1993', birthPlace: { '@type': 'Place', name: 'Alaska' },
     nationality: { '@type': 'Country', name: 'US' },
     homeLocation: { '@type': 'Place', name: 'Ho Chi Minh City' },
