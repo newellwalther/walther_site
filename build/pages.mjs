@@ -15,6 +15,19 @@ const photoManifest = fs.existsSync(path.join(root, 'build/photos-manifest.json'
 // About page photo (build/incoming/anw-landscape-2004.jpg, see build/photos.mjs): picture + caption + data for the image viewer.
 const ABOUT_PHOTO = photoManifest['local:about/anw-landscape-2004'];
 const aboutPhotoUrl = (w, ext) => `${PHOTO_NEW}${ABOUT_PHOTO.stem}-${w}-${ABOUT_PHOTO.hash}.${ext}`;
+// schema.org Person for the About page (same data in every language; only the page url differs).
+function personLd(url) {
+  const ld = {
+    '@context': 'https://schema.org', '@type': 'Person', '@id': SITE + '/about.html#person', url,
+    name: 'Andrew Newell Walther', alternateName: ['Newell Walther', 'newell', 'A.N. Walther'],
+    birthDate: '1993', birthPlace: { '@type': 'Place', name: 'Alaska' },
+    nationality: { '@type': 'Country', name: 'US' },
+    homeLocation: { '@type': 'Place', name: 'Ho Chi Minh City' },
+    jobTitle: 'artist',
+    sameAs: ['https://www.instagram.com/newellwalther', 'https://on.soundcloud.com/otepneUhqUwPe8lm8l', 'https://www.discogs.com/label/718824-Psalmus-Diuersae', 'https://motplusplusplus.com/profiles/andrew-newell-walther/', 'https://manhattanartreview.com/manhattanartreview.html'],
+  };
+  return `<script type="application/ld+json">${JSON.stringify(ld).replace(/</g, '\\u003c')}</script>\n`;
+}
 function aboutFigure() {
   const m = ABOUT_PHOTO, cap = L.pages.about.photoCaption, set = ext => m.widths.map(w => `${aboutPhotoUrl(w, ext)} ${w}w`).join(', '), sizes = '(max-width:760px) 92vw, 700px';
   return `<figure class="about-figure"><a href="${aboutPhotoUrl(1600, 'jpg')}" data-vw="0" aria-label="${esc(cap)}"><picture><source type="image/avif" srcset="${set('avif')}" sizes="${sizes}"><source type="image/webp" srcset="${set('webp')}" sizes="${sizes}"><img src="${aboutPhotoUrl(960, 'jpg')}" srcset="${aboutPhotoUrl(960, 'jpg')} 960w, ${aboutPhotoUrl(1600, 'jpg')} 1600w" sizes="${sizes}" width="${m.w}" height="${m.h}" alt="${esc(cap)}" loading="lazy" decoding="async"></picture></a><figcaption>${esc(cap)}</figcaption></figure>`;
@@ -57,7 +70,8 @@ function staticPages() {
     }
     if (name === 'about') { body = body.replace('<!--about-photo-->', aboutFigure()); scripts += aboutViewerScripts(); }
     body = pageBody(body, meta);
-    write(`${name}.html`, shell({ title, desc, path: meta.path, ogImage: meta.og || SITE + '/images/portrait-bw.png', ogWide: false, current: meta.current || '', body, scripts, noindex: NOINDEX.has(name) }));
+    const headExtra = name === 'about' ? personLd(SITE + lang.prefix + meta.path) : '';
+    write(`${name}.html`, shell({ title, desc, path: meta.path, ogImage: meta.og || SITE + '/images/portrait-bw.png', ogWide: false, current: meta.current || '', body, scripts, headExtra, noindex: NOINDEX.has(name) }));
     console.log(lang.code, 'page', name);
   }
 }
