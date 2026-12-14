@@ -24,7 +24,7 @@ function personLd(url) {
     nationality: { '@type': 'Country', name: 'US' },
     homeLocation: { '@type': 'Place', name: 'Ho Chi Minh City' },
     jobTitle: 'artist',
-    sameAs: ['https://www.instagram.com/newellwalther', 'https://on.soundcloud.com/otepneUhqUwPe8lm8l', 'https://www.discogs.com/label/718824-Psalmus-Diuersae', 'https://motplusplusplus.com/profiles/andrew-newell-walther/', 'https://manhattanartreview.com/manhattanartreview.html'],
+    sameAs: ['https://www.instagram.com/newellwalther', 'https://soundcloud.com/newell', 'https://www.discogs.com/label/718824-Psalmus-Diuersae', 'https://motplusplusplus.com/profiles/andrew-newell-walther/', 'https://manhattanartreview.com/manhattanartreview.html'],
   };
   return `<script type="application/ld+json">${JSON.stringify(ld).replace(/</g, '\\u003c')}</script>\n`;
 }
