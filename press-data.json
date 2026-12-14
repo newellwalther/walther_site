@@ -218,6 +218,28 @@
       "section": "art"
     },
     {
+      "title": "Psalmus Diuersae",
+      "publication": "Discogs",
+      "category": "profile",
+      "url": "https://www.discogs.com/label/718824-Psalmus-Diuersae",
+      "section": "profile",
+      "status": "verified",
+      "kind": "primary",
+      "label": "Discogs, Psalmus Diuersae",
+      "language": "en"
+    },
+    {
+      "title": "Eye Cavity",
+      "publication": "Discogs",
+      "category": "profile",
+      "url": "https://www.discogs.com/release/13735306-emamouse-Eye-Cavity",
+      "section": "profile",
+      "status": "verified",
+      "kind": "primary",
+      "label": "Discogs, Eye Cavity",
+      "language": "en"
+    },
+    {
       "title": "Andrew Newell Walther",
       "publication": "MoT+++",
       "date": "2026",
@@ -364,6 +386,16 @@
       "language": "ja"
     },
     {
+      "title": "Psalmus Diuersae, mavers_GEP",
+      "publication": "Tiny Mix Tapes",
+      "category": "press",
+      "url": "https://tinymixtapes.com/node/138946",
+      "section": "psalmus",
+      "status": "verified",
+      "kind": "original",
+      "language": "en"
+    },
+    {
       "title": "/fとは何者なのか　まとめ",
       "publication": "note",
       "category": "press",
@@ -408,6 +440,17 @@
       "language": "ja"
     },
     {
+      "title": "Private airplane crashes near Seldovia",
+      "publication": "KBBI (Homer Public Radio)",
+      "category": "press",
+      "url": "https://www.kbbi.org/news/2019-07-08/private-airplane-crashes-near-seldovia",
+      "section": "crash",
+      "status": "verified",
+      "kind": "original",
+      "date": "2019-07-08",
+      "language": "en"
+    },
+    {
       "title": "Aviation Investigation Final Report GAA19CA387",
       "publication": "NTSB",
       "category": "press",
@@ -427,6 +470,17 @@
       "status": "verified",
       "kind": "original",
       "date": "2019-07-09",
+      "language": "en"
+    },
+    {
+      "title": "NTSB record GAA19CA387",
+      "publication": "eFlight",
+      "category": "press",
+      "url": "https://eflight.com/accidents/GAA19CA387",
+      "section": "crash",
+      "status": "verified",
+      "kind": "original",
+      "date": "2019",
       "language": "en"
     },
     {
