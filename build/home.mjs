@@ -41,7 +41,7 @@ for (const def of LANGS) {
   rep('aria-label="Links"', `aria-label="${esc(H.links)}"`, 2);
   rep('alt="Globe"', `alt="${esc(H.globe)}"`, 2);
   rep('<span class="sym">🗞️</span> Newsletter <span class="sym">🗞️</span>', `<span class="sym">🗞️</span> ${esc(L.footer.newsletter)} <span class="sym">🗞️</span>`);
-  rep('© 2025–2026 Andrew Newell Walther. All rights reserved.', `© 2025–2026 Andrew Newell Walther. ${esc(L.footer.rights)}`);
+  rep('© 2025–<span class="cy">2026</span> Andrew Newell Walther. All rights reserved.', `© 2025–<span class="cy">2026</span> Andrew Newell Walther. ${esc(L.footer.rights)}`);
   // language menu: label, and which language is current
   rep('aria-label="Language" title="Language"', `aria-label="${esc(N.language)}" title="${esc(N.language)}"`);
   rep(' aria-current="true">English</a>', '>English</a>');

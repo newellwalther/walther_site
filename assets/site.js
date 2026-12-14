@@ -27,3 +27,6 @@
     if (a) { try { localStorage.setItem('lang', a.getAttribute('data-lang')); } catch (x) {} set(false); }
   });
 })();
+
+// Footer copyright year follows the calendar (the markup holds a static fallback)
+document.querySelectorAll('.cy').forEach(function(e){e.textContent=new Date().getFullYear()});

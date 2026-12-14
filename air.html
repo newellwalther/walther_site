@@ -174,7 +174,7 @@
       </a>
     </div>
     <a href="contact.html#newsletter" class="newsletter-link"><span class="sym">🗞️</span> Newsletter <span class="sym">🗞️</span></a>
-    <p>© 2025–2026 Andrew Newell Walther. All rights reserved. <span id="airHitCount" style="margin-left:0.5rem;font-size:0.82rem;color:#666;"></span></p>
+    <p>© 2025–<span class="cy">2026</span> Andrew Newell Walther. All rights reserved. <span id="airHitCount" style="margin-left:0.5rem;font-size:0.82rem;color:#666;"></span></p>
   </footer>
 
   <script>
@@ -1502,5 +1502,6 @@
   </script>
 
   <script src="menu.js"></script>
+<script>document.querySelectorAll('.cy').forEach(function(e){e.textContent=new Date().getFullYear()});</script>
 </body>
 </html>

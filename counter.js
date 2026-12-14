@@ -1,6 +1,8 @@
 // Site visit counter — odometer style
 (function() {
   var COUNTER_URL = 'https://walther-counter.newell-pdx.workers.dev/count';
+  // Footer copyright year follows the calendar (the markup holds a static fallback)
+  document.querySelectorAll('.cy').forEach(function(e){e.textContent=new Date().getFullYear()});
   var el = document.getElementById('site-visits');
   if (!el) return;
 
