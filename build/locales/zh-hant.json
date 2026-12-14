@@ -34,7 +34,7 @@
     "desc": "媒體報導、出版品、展覽紀錄與簡介:Andrew Newell Walther(來自阿拉斯加、現居胡志明市的跨領域藝術家)持續累積的檔案",
     "h1": "媒體",
     "lede": "在紙媒與螢幕上現身的持續紀錄:報紙、漫畫、圖錄、展覽文件,偶爾還有一場婚禮。",
-    "sections": { "press": ["媒體", "報紙與轉載"], "publication": ["出版品", "漫畫與印刷品"], "exhibition": ["展覽", "紀錄、小冊子與圖錄"], "profile": ["簡介", "機構撰寫的生平介紹"] },
+    "sections": { "art": "藝術報導", "covers": "專輯封面繪畫", "profiles": "簡介與目錄", "other": "其他報導", "karaoke": "卡拉OK", "crash": "墜機事故，阿拉斯加塞爾多維亞，2019年7月6日" },
     "langNames": { "vi": "越南語", "en": "英語", "fr": "法語" },
     "republication": "轉載", "republicationAfter": "轉載 · 原載於 {pub}", "unchecked": "連結未查證", "by": "作者:{author}",
     "updated": "檔案最後更新:2026 年 12 月"
@@ -67,7 +67,7 @@
       "p2": "Walther 是摩門教徒的兒子,七個孩子中的老大,在阿拉斯加<a href=\"{p}/childhood.html\" target=\"_blank\">長大</a>,讓那裡無法言說的美滲進了他的靈魂。他曾經和家人一起上教堂,在詩班唱歌,搭著小<a href=\"/air.html\" target=\"_blank\">飛機</a>到處飛,一直到十幾歲,先是進了山達基教徒辦的寄宿學校,後來成了他那一代最偉大的<a href=\"{p}/hitchhiking.html\" target=\"_blank\">搭便車旅行者</a>,多年來無家可歸,在美國各地漂泊。後來他啟發了許多人去搭便車,去從路上尋找路能給予他們的一切。其中有些人不幸已經過世。",
       "p3": "後來,他離開了骯髒的街頭,涉足乾淨得多的營建管理、法律和<a href=\"https://www.youtube.com/watch?v=R6pLldbqIHM\" target=\"_blank\" rel=\"noopener\">政治</a>世界。正是在這些領域裡,他進一步證明了自己在這廣闊的世界上哪裡都格格不入。",
       "p4": "再後來,因為他的<a href=\"{p}/willow.html\" target=\"_blank\">貓</a>(牠後來也過世了),他搬到了<a href=\"{p}/vietnam.html\" target=\"_blank\">越南</a>的胡志明市,現在就住在那裡,在西貢河岸邊一間架在木樁上的<a href=\"https://www.instagram.com/a.lat.xca/\" target=\"_blank\" rel=\"noopener\">改造過的貧民窟房屋</a>工作室裡創作。這份簡介就是在那裡寫成的:壯麗的熱帶夕陽下,入侵的水葫蘆和漂浮的塑膠垃圾糾纏成團,圍在他四周。",
-      "p5": "他隸屬於如今已不復存在的 <a href=\"https://www.discogs.com/label/718824-Psalmus-Diuersae\" target=\"_blank\" rel=\"noopener\">Psalmus Diuersae</a>,並為 Manhattan Art Review 創作 <a href=\"https://manhattanartreview.com/manhattanartcomic.html\" target=\"_blank\" rel=\"noopener\">Manhattan Art Comic</a>。",
+      "p5": "他隸屬於如今已不復存在的 <a href=\"https://www.discogs.com/label/718824-Psalmus-Diuersae\" target=\"_blank\" rel=\"noopener\">Psalmus Diuersae</a>,並為 Manhattan Art Review 創作 <a href=\"https://manhattanartreview.com/manhattanartreview.html\" target=\"_blank\" rel=\"noopener\">Manhattan Art Comic</a>。",
       "cv": "搭便車履歷", "contact": "聯絡" },
     "contact": { "title": "聯絡 | Andrew Newell Walther", "desc": "聯絡 Andrew Newell Walther | 來自阿拉斯加、現居胡志明市的藝術家", "h1": "聯絡 A.N.WALTHER",
       "newsletter": "電子報", "message": "傳送訊息", "name": "姓名", "optional": "(選填)", "email": "電子郵件", "messageLabel": "訊息", "subscribe": "訂閱", "send": "送出",

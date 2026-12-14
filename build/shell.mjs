@@ -101,7 +101,7 @@ ${body}
 <div class="foot-social"><a href="https://instagram.com/newellwalther" target="_blank" rel="noopener" aria-label="Instagram" title="Instagram"><span style="${SYM}">&#x26C7;</span></a>
 <a href="https://twitter.com/newellwalther" target="_blank" rel="noopener" aria-label="Twitter" title="Twitter">&#x13142;</a>
 <a href="https://wa.me/84339441925" target="_blank" rel="noopener" aria-label="WhatsApp" title="WhatsApp"><span style="${SYM}">&#x260F;</span></a></div>
-<div class="foot-links"><a href="${href('/contact.html')}#newsletter">${esc(L.footer.newsletter)}</a> <a href="https://19933.biz/manhattanartcomic.html" target="_blank" rel="noopener">${esc(L.footer.comic)}</a></div>
+<div class="foot-links"><a href="${href('/contact.html')}#newsletter">${esc(L.footer.newsletter)}</a> <a href="https://manhattanartreview.com/manhattanartreview.html" target="_blank" rel="noopener">${esc(L.footer.comic)}</a></div>
 <p class="foot-copy">&copy; 2025&ndash;<span class="cy">2026</span> ${esc(L.siteName)}. ${esc(L.footer.rights)} <span id="site-visits" class="visitor-counter"></span></p>
 </footer>
 </div>

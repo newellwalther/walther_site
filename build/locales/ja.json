@@ -34,7 +34,7 @@
     "desc": "プレス、出版物、展覧会記録、プロフィール:アラスカ出身でホーチミン市を拠点とする多分野のアーティスト、Andrew Newell Walther の蓄積されたアーカイブ",
     "h1": "プレス",
     "lede": "印刷物や映像への登場の蓄積された記録:新聞、コミック、カタログ、展覧会の資料、そしてときどき結婚式。",
-    "sections": { "press": ["プレス", "新聞と転載"], "publication": ["出版物", "コミックと印刷物"], "exhibition": ["展覧会", "記録、冊子、カタログ"], "profile": ["プロフィール", "機関による経歴紹介"] },
+    "sections": { "art": "アート関連の報道", "covers": "アルバムカバーの絵画", "profiles": "プロフィールとカタログ", "other": "その他の報道", "karaoke": "カラオケ", "crash": "飛行機事故、アラスカ州セルドビア、2019年7月6日" },
     "langNames": { "vi": "ベトナム語", "en": "英語", "fr": "フランス語" },
     "republication": "転載", "republicationAfter": "転載 · 元:{pub}", "unchecked": "リンク未確認", "by": "{author} 著",
     "updated": "アーカイブ最終更新:2026年12月"
@@ -67,7 +67,7 @@
       "p2": "モルモン教徒の両親のもとに生まれた7人きょうだいの長男である Walther は、アラスカで<a href=\"{p}/childhood.html\" target=\"_blank\">育ち</a>、その言葉に尽くせない美しさを魂の奥まで染み込ませた。家族と教会に通い、聖歌隊で歌い、小さな<a href=\"/air.html\" target=\"_blank\">飛行機</a>で飛び回る日々は十代まで続いたが、やがてサイエントロジストの寄宿学校に入り、その後は同世代で最も偉大な<a href=\"{p}/hitchhiking.html\" target=\"_blank\">ヒッチハイカー</a>となって、ホームレスとして何年もアメリカ中をさまよった。彼は多くの人々にヒッチハイクを促し、路上から得られるものを求めさせることになる。そのうちの何人かは、残念ながら亡くなっている。",
       "p3": "やがて彼は汚れた路上から抜け出し、建設管理、法律、そして<a href=\"https://www.youtube.com/watch?v=R6pLldbqIHM\" target=\"_blank\" rel=\"noopener\">政治</a>というはるかに清潔な世界に足を踏み入れた。これらの分野で彼は、この広い世界のどこにも収まらない人間であることを、さらに証明してみせた。",
       "p4": "その後、やはり亡くなってしまった<a href=\"{p}/willow.html\" target=\"_blank\">猫</a>のために、<a href=\"{p}/vietnam.html\" target=\"_blank\">ベトナム</a>のホーチミン市に移り、現在もそこに暮らしている。サイゴン川の岸に建つ高床式の<a href=\"https://www.instagram.com/a.lat.xca/\" target=\"_blank\" rel=\"noopener\">改造スラムハウス</a>をスタジオにして制作しており、このプロフィールもそこで書かれた。栄光に満ちた熱帯の夕日の下、外来種のホテイアオイが浮遊するプラスチックごみとからまり合って、あたり一面に群生していた。",
-      "p5": "現在は活動を停止している<a href=\"https://www.discogs.com/label/718824-Psalmus-Diuersae\" target=\"_blank\" rel=\"noopener\">Psalmus Diuersae</a>の関係者であり、Manhattan Art Review のために<a href=\"https://manhattanartreview.com/manhattanartcomic.html\" target=\"_blank\" rel=\"noopener\">Manhattan Art Comic</a>を制作している。",
+      "p5": "現在は活動を停止している<a href=\"https://www.discogs.com/label/718824-Psalmus-Diuersae\" target=\"_blank\" rel=\"noopener\">Psalmus Diuersae</a>の関係者であり、Manhattan Art Review のために<a href=\"https://manhattanartreview.com/manhattanartreview.html\" target=\"_blank\" rel=\"noopener\">Manhattan Art Comic</a>を制作している。",
       "cv": "ヒッチハイク履歴書", "contact": "お問い合わせ" },
     "contact": { "title": "お問い合わせ | Andrew Newell Walther", "desc": "Andrew Newell Walther へのお問い合わせ | アラスカ出身、ホーチミン市を拠点とするアーティスト", "h1": "A.N.WALTHER へのお問い合わせ",
       "newsletter": "ニュースレター", "message": "メッセージを送る", "name": "お名前", "optional": "(任意)", "email": "メールアドレス", "messageLabel": "メッセージ", "subscribe": "登録する", "send": "送信",

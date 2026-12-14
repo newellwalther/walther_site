@@ -115,3 +115,10 @@ footer.site{align-items:center;text-align:left}
 .yt-item iframe{width:100%;aspect-ratio:16/9;border:0;display:block}
 .collage{margin:4rem calc(var(--pad) * -1) 0}
 .collage img{width:100%;height:auto;display:block}
+.press-top>summary,.press-sub>summary{cursor:pointer}
+.press-top>summary h2{display:inline}
+.press-sub{margin:1.5rem 0 0}
+.press-sub>summary{font:.9rem var(--mono);text-transform:uppercase;letter-spacing:.05em;padding:.4rem 0}
+.press-sub .press-list{margin-top:.5rem}
+.press-profiles{font:.8rem/1.8 var(--mono);margin:1.5rem 0 0}
+.press-profiles a{color:inherit}

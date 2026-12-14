@@ -82,7 +82,7 @@ export function pageBody(body, meta = {}) {
 
 /* ---------- Press: rendered from press-data.json at build time ---------- */
 function pressPage() {
-  const X = L.press, SECTIONS = ['press', 'publication', 'exhibition', 'profile'].map(k => [k, X.sections[k][0], X.sections[k][1]]);
+  const X = L.press;
   const LANGN = X.langNames, MON = L.date.months;
   const fd = d => { if (!d) return ''; const p = d.split('-'); return p.length === 1 ? p[0] : p.length === 2 ? fmt(L.date.my, { m: MON[+p[1] - 1], y: p[0] }) : fmt(L.date.dmy, { d: +p[2], m: MON[+p[1] - 1], y: p[0] }); };
   const dt = e => e.dateLabel ? esc(e.dateLabel) : e.dateEnd ? `${fd(e.date)} –<br>${fd(e.dateEnd)}` : fd(e.date);
@@ -94,22 +94,23 @@ function pressPage() {
     for (const o of orig) { out.push(o); for (const r of re.filter(r => r.republicationOf === o.publication)) { out.push(r); r._p = 1; } }
     return out.concat(re.filter(r => !r._p));
   };
+  // Each entry is year, outlet, linked title. No captions.
   const item = e => {
-    const lang = e.lang || e.language; const notes = [];
-    if (e.kind === 'republication') notes.push(e.republicationOf ? fmt(X.republicationAfter, { pub: esc(e.republicationOf) }) : X.republication);
-    if (e.status === 'listed') notes.push(X.unchecked);
-    if (e.author) notes.push(fmt(X.by, { author: esc(e.author) }));
-    return `<li lang="${esc(lang)}"><div class="d">${dt(e)}</div><div><p class="pub">${esc(e.publication)}${lang && lang !== 'en' ? ` &middot; ${esc(LANGN[lang] || lang)}` : ''}</p>` +
-      `<h3 class="t">${e.url ? `<a href="${esc(e.url)}" target="_blank" rel="noopener">${esc(e.title)}</a>` : esc(e.title)}</h3>` +
-      (e.translation ? `<p class="tr" lang="en">${esc(e.translation)}</p>` : '') +
-      (e.description ? `<p class="ds" lang="en">${esc(e.description)}</p>` : '') +
-      (notes.length ? `<p class="nt" lang="en">${notes.join(' · ')}</p>` : '') + '</div></li>';
+    const lang = e.lang || e.language;
+    const yr = (e.date || '').slice(0, 4);
+    return `<li lang="${esc(lang || 'en')}"><div class="d">${esc(yr)}</div><div><p class="pub">${esc(e.publication)}</p>` +
+      `<h3 class="t">${e.url ? `<a href="${esc(e.url)}" target="_blank" rel="noopener">${esc(e.title)}</a>` : esc(e.title)}</h3></div></li>`;
   };
-  let secs = '';
-  for (const [k, label, note] of SECTIONS) {
-    const items = order(all.filter(e => e.category === k && e.status !== 'unverified')); if (!items.length) continue;
-    secs += `<section class="press-section"><h2>${label}<small>${note}</small></h2><ul class="press-list">${items.map(item).join('')}</ul></section>\n`;
-  }
+  const pick = (sec, sorted) => { const l = all.filter(e => e.section === sec && e.status !== 'unverified'); return sorted ? order(l) : l; };
+  const list = (sec, sorted) => { const l = pick(sec, sorted); return l.length ? `<ul class="press-list">${l.map(item).join('')}</ul>` : ''; };
+  const S = X.sections;
+  const sub = (label, inner, open) => `<details class="press-sub"${open ? ' open' : ''}><summary>${esc(label)}</summary>${inner}</details>`;
+  const profiles = pick('profile', false).filter(e => e.url).map(e => `<a href="${esc(e.url)}" target="_blank" rel="noopener" lang="en">${esc(e.label || e.publication)}</a>`).join(' &middot; ');
+  const artInner = list('art', true) + sub(S.covers, list('cover', false)) + sub('Psalmus Diuersae', list('psalmus', false)) +
+    `<p class="press-profiles"><strong>${esc(S.profiles)}:</strong> ${profiles}</p>`;
+  const otherInner = list('other', true) + sub(S.karaoke, list('karaoke', true)) + sub(S.crash, list('crash', false));
+  const secs = `<section class="press-section"><details class="press-top" open><summary><h2>${esc(S.art)}</h2></summary>${artInner}</details></section>\n` +
+    `<section class="press-section"><details class="press-top"><summary><h2>${esc(S.other)}</h2></summary>${otherInner}</details></section>\n`;
   const frag = fs.readFileSync(path.join(dir, 'press.html'), 'utf8');
   const meta = JSON.parse(/^<!--meta (.*?) -->/s.exec(frag)[1]);
   const body = `<main id="main" class="page wide press"><header><h1>${esc(X.h1)}</h1></header>

@@ -1,5 +1,5 @@
 {
-  "_readme": "Data for press.html. Add new entries to 'entries'. category: press | publication | exhibition | profile | archive. status: verified | listed (shown, link not checked) | reported (shown, no note; source reported by the artist) | unverified. kind: original | republication | primary. date is ISO (YYYY-MM-DD, YYYY-MM or YYYY). An entry with no 'url' is shown as plain text. Entries with status 'unverified' appear only in the research list at the bottom of the page.",
+  "_readme": "Data for press.html. Add new entries to 'entries'. category: press | publication | exhibition | profile | archive. status: verified | listed (shown, link not checked) | reported (shown, no note; source reported by the artist) | unverified. kind: original | republication | primary. date is ISO (YYYY-MM-DD, YYYY-MM or YYYY). An entry with no 'url' is shown as plain text. Entries with status 'unverified' appear only in the research list at the bottom of the page. section: art | cover | psalmus | profile | other | karaoke | crash decides where an entry sits on the page (see pressPage in build/pages.mjs). Entries show only year, outlet and linked title; description, translation and author are kept here for the record but not shown.",
   "entries": [
     {
       "title": "Đi ngang đường, nhóm khách Mỹ bất ngờ được mời vào đám cưới miền Tây",
@@ -12,7 +12,8 @@
       "description": "Names Andrew Newell Walther (Andy), b. 1993. Cần Thơ, 25 October: an eye-hospital errand, a wedding by the roadside, a Vietnamese song on stage. The video passed nearly three million views on TikTok.",
       "language": "vi",
       "status": "verified",
-      "kind": "original"
+      "kind": "original",
+      "section": "karaoke"
     },
     {
       "title": "Đi ngang đám cưới miền Tây, nhóm khách Mỹ được mời vào 'quẩy tới bến'",
@@ -25,7 +26,8 @@
       "description": "The fullest account: from Alaska, arrived January 2018 meaning to stay a year; painting, digital work, a studio on the Sài Gòn River, a medic in the film Địa đạo, self-taught Vietnamese practiced through karaoke.",
       "language": "vi",
       "status": "verified",
-      "kind": "original"
+      "kind": "original",
+      "section": "karaoke"
     },
     {
       "title": "US tourists turn unexpected wedding invitation in Vietnam into viral celebration",
@@ -37,7 +39,8 @@
       "language": "en",
       "status": "verified",
       "kind": "republication",
-      "republicationOf": "VnExpress Ngôi Sao"
+      "republicationOf": "VnExpress Ngôi Sao",
+      "section": "karaoke"
     },
     {
       "title": "Khách Tây đi ngang đám cưới ở Cần Thơ, được mời vào còn bỏ phong bì mừng cưới",
@@ -50,7 +53,8 @@
       "description": "Identifies him as Andy, from Alaska, in black in the photographs. Original reporting.",
       "language": "vi",
       "status": "verified",
-      "kind": "original"
+      "kind": "original",
+      "section": "karaoke"
     },
     {
       "title": "Chàng Tây hát 'Chỉ riêng mình ta' tại đám cưới miền Tây gây sốt mạng xã hội",
@@ -63,7 +67,8 @@
       "description": "The first report, a day after the wedding: the viral clip of an unnamed foreign singer and Lê Xuân Trường's song.",
       "language": "vi",
       "status": "verified",
-      "kind": "original"
+      "kind": "original",
+      "section": "karaoke"
     },
     {
       "title": "Passing by a wedding in Can Tho, a group of American guests were invited by the hosts to join in the celebration",
@@ -76,7 +81,8 @@
       "language": "en",
       "status": "listed",
       "kind": "republication",
-      "republicationOf": "Người Đưa Tin"
+      "republicationOf": "Người Đưa Tin",
+      "section": "karaoke"
     },
     {
       "title": "heARTalk iv",
@@ -87,7 +93,8 @@
       "description": "Held at a-lát-xca, the soon-to-be-demolished riverside painting studio. Andrew Newell Walther listed as artist and host.",
       "language": "en",
       "status": "verified",
-      "kind": "primary"
+      "kind": "primary",
+      "section": "art"
     },
     {
       "title": "Khách Tây gây sốt với điệu nhảy tại đám cưới ở Việt Nam",
@@ -100,7 +107,8 @@
       "description": "Andrew Newell Walther, 33, and Tyler J. Seims, 32, both of Wasilla, Alaska. Dân trí's own reporting; the dance is mostly Tyler's.",
       "language": "vi",
       "status": "verified",
-      "kind": "original"
+      "kind": "original",
+      "section": "karaoke"
     },
     {
       "title": "Một anh Tây cầm micro, một anh nằm bò giữa sân khấu đám cưới",
@@ -113,7 +121,8 @@
       "language": "vi",
       "status": "verified",
       "kind": "republication",
-      "republicationOf": "several outlets"
+      "republicationOf": "several outlets",
+      "section": "karaoke"
     },
     {
       "title": "Đi ngang đường, nhóm khách Mỹ bất ngờ được mời vào đám cưới miền Tây",
@@ -125,7 +134,8 @@
       "language": "vi",
       "status": "verified",
       "kind": "republication",
-      "republicationOf": "Znews"
+      "republicationOf": "Znews",
+      "section": "karaoke"
     },
     {
       "title": "Mariage : deux touristes invités par des inconnus finissent au karaoké",
@@ -138,7 +148,8 @@
       "language": "fr",
       "status": "verified",
       "kind": "republication",
-      "republicationOf": "Vietnamese press"
+      "republicationOf": "Vietnamese press",
+      "section": "karaoke"
     },
     {
       "title": "The Manhattan Art Comic",
@@ -146,12 +157,13 @@
       "date": "2020-12-26",
       "dateEnd": "2025-09-11",
       "category": "publication",
-      "url": "https://manhattanartreview.com/manhattanartcomic.html",
+      "url": "https://manhattanartreview.com/manhattanartreview.html",
       "description": "Ongoing comic, by Andrew Newell Walther. From Godfather (December 2020) through Dog Painter, Gallery Visit, Bodega, Falling Into Criticism, Dept. of Sanitation, Foreign Legion, Enhanced Interrogation Techniques and The Best Show, to Kindergarten (September 2025).",
       "language": "en",
       "status": "verified",
       "kind": "original",
-      "feature": true
+      "feature": true,
+      "section": "art"
     },
     {
       "title": "The Manhattan Art Journal, Vol. 1, Issue 1",
@@ -163,7 +175,8 @@
       "description": "Print. 189 pages, 8 × 11 in., edition of 683. Comics by Andrew Newell Walther.",
       "language": "en",
       "status": "verified",
-      "kind": "original"
+      "kind": "original",
+      "section": "art"
     },
     {
       "title": "SHOW|off",
@@ -175,7 +188,8 @@
       "language": "en",
       "status": "verified",
       "kind": "primary",
-      "internal": "show-off.html"
+      "internal": "show-off.html",
+      "section": "art"
     },
     {
       "title": "Furpile",
@@ -188,7 +202,8 @@
       "language": "en",
       "status": "verified",
       "kind": "primary",
-      "internal": "furpile.html"
+      "internal": "furpile.html",
+      "section": "art"
     },
     {
       "title": "Swan 1–4",
@@ -199,7 +214,8 @@
       "description": "Oil on canvas, 2019. Catalog entry.",
       "language": "en",
       "status": "verified",
-      "kind": "primary"
+      "kind": "primary",
+      "section": "art"
     },
     {
       "title": "Andrew Newell Walther",
@@ -210,7 +226,9 @@
       "description": "Artist profile and practice statement.",
       "language": "en",
       "status": "verified",
-      "kind": "primary"
+      "kind": "primary",
+      "section": "profile",
+      "label": "MoT+++ profile"
     },
     {
       "title": "A-lát-xca studio",
@@ -221,7 +239,9 @@
       "description": "A river-edge stilt house in Thủ Đức, hosted by the artist for visiting residents.",
       "language": "en",
       "status": "verified",
-      "kind": "primary"
+      "kind": "primary",
+      "section": "profile",
+      "label": "MoT+++ a.Farm studio"
     },
     {
       "title": "Western tourists cause a sensation with their dance moves at a wedding in Vietnam",
@@ -233,7 +253,8 @@
       "language": "en",
       "status": "listed",
       "kind": "republication",
-      "republicationOf": "Dân trí"
+      "republicationOf": "Dân trí",
+      "section": "karaoke"
     },
     {
       "title": "Interviewed as campaign manager",
@@ -242,7 +263,215 @@
       "category": "press",
       "language": "en",
       "status": "reported",
-      "kind": "original"
+      "kind": "original",
+      "section": "other"
+    },
+    {
+      "title": "The Manhattan Art Journal, Vol. 1, Issue 1, Summer 2023 by Sean Tatol (Ed.)",
+      "publication": "Press Works",
+      "category": "press",
+      "url": "https://store.press-works.info/product/the-manhattan-art-journal-vol-1-issue-1-summer-2023-by-sean-tatol-ed/",
+      "section": "art",
+      "status": "verified",
+      "kind": "original",
+      "date": "2023",
+      "language": "en"
+    },
+    {
+      "title": "ニューレーベル、Primordial Voidが始動",
+      "publication": "AVYSS Magazine",
+      "category": "press",
+      "url": "https://avyss-magazine.com/2018/08/07/1840/",
+      "section": "cover",
+      "status": "verified",
+      "kind": "original",
+      "date": "2018-08-07",
+      "language": "ja"
+    },
+    {
+      "title": "emamouseがニューアルバム『Eye Cavity』をリリース",
+      "publication": "AVYSS Magazine",
+      "category": "press",
+      "url": "https://avyss-magazine.com/2019/04/04/6246/",
+      "section": "cover",
+      "status": "verified",
+      "kind": "original",
+      "date": "2019-04-04",
+      "language": "ja"
+    },
+    {
+      "title": "emamouse - Eye Cavity",
+      "publication": "Primordial Void",
+      "category": "press",
+      "url": "https://primordial-void.com/releases/emamouse-eye-cavity",
+      "section": "cover",
+      "status": "verified",
+      "kind": "original",
+      "language": "en"
+    },
+    {
+      "title": "emamouse - Our House",
+      "publication": "Vimeo",
+      "category": "press",
+      "url": "https://vimeo.com/325930861",
+      "section": "cover",
+      "status": "verified",
+      "kind": "original",
+      "language": "en"
+    },
+    {
+      "title": "Absurd TRAXからNicolò & emamouseのアルバム『Desolation』が発表",
+      "publication": "AVYSS Magazine",
+      "category": "press",
+      "url": "https://avyss-magazine.com/2019/06/05/7580/",
+      "section": "cover",
+      "status": "verified",
+      "kind": "original",
+      "date": "2019-06-05",
+      "language": "ja"
+    },
+    {
+      "title": "New emamouse: “Desolation” (With Nicolò) And “Black place on the edge”",
+      "publication": "Make Believe Melodies",
+      "category": "press",
+      "url": "https://makebelievemelodies.com/new-emamouse-desolation-with-nicolo-and-black-place-on-the-edge",
+      "section": "cover",
+      "status": "verified",
+      "kind": "original",
+      "date": "2019-07-05",
+      "language": "en"
+    },
+    {
+      "title": "Alpからemamouseの新作EP『landscope』が本日リリース",
+      "publication": "AVYSS Magazine",
+      "category": "press",
+      "url": "https://avyss-magazine.com/2019/08/28/9225/",
+      "section": "cover",
+      "status": "verified",
+      "kind": "original",
+      "date": "2019-08-28",
+      "language": "ja"
+    },
+    {
+      "title": "In Silenceがニューアルバム『societa anonima』をリリース",
+      "publication": "AVYSS Magazine",
+      "category": "press",
+      "url": "https://avyss-magazine.com/2022/09/02/38026/",
+      "section": "cover",
+      "status": "verified",
+      "kind": "original",
+      "date": "2022-09-02",
+      "language": "ja"
+    },
+    {
+      "title": "/fとは何者なのか　まとめ",
+      "publication": "note",
+      "category": "press",
+      "url": "https://note.com/hhayyatto/n/nbb266c285102",
+      "section": "psalmus",
+      "status": "verified",
+      "kind": "original",
+      "date": "2026-06-28",
+      "language": "ja"
+    },
+    {
+      "title": "访谈：Perry Trollope（/F、Susan Balmar）（pq:f）乐评",
+      "publication": "Douban Music",
+      "category": "press",
+      "url": "https://m.douban.com/music/review/17768674/",
+      "section": "psalmus",
+      "status": "verified",
+      "kind": "original",
+      "date": "2026-08-16",
+      "language": "zh"
+    },
+    {
+      "title": "電子音楽カルトヒーロー初来日｜ChushiとJames Matthewを迎え特別版memoir開催",
+      "publication": "AVYSS Magazine",
+      "category": "press",
+      "url": "https://avyss-magazine.com/2025/03/26/58514/",
+      "section": "psalmus",
+      "status": "verified",
+      "kind": "original",
+      "date": "2025-03-26",
+      "language": "ja"
+    },
+    {
+      "title": "UNCHAINED",
+      "publication": "SOTO Kyoto",
+      "category": "press",
+      "url": "https://soto-kyoto.jp/event/260627/",
+      "section": "psalmus",
+      "status": "verified",
+      "kind": "original",
+      "date": "2026-06-27",
+      "language": "ja"
+    },
+    {
+      "title": "Aviation Investigation Final Report GAA19CA387",
+      "publication": "NTSB",
+      "category": "press",
+      "url": "https://data.ntsb.gov/carol-repgen/api/Aviation/ReportMain/GenerateFinalReport/99779/pdf",
+      "section": "crash",
+      "status": "verified",
+      "kind": "original",
+      "date": "2019",
+      "language": "en"
+    },
+    {
+      "title": "Collision During Takeoff: Piper PA-32-260 Cherokee Six, N3556W",
+      "publication": "Kathryn's Report",
+      "category": "press",
+      "url": "http://www.kathrynsreport.com/2019/07/piper-pa-32-260-cherokee-six-n3556w.html",
+      "section": "crash",
+      "status": "verified",
+      "kind": "original",
+      "date": "2019-07-09",
+      "language": "en"
+    },
+    {
+      "title": "Anchorage flying service suspends operations after fatal floatplane accident near Homer",
+      "publication": "Peninsula Clarion",
+      "category": "press",
+      "url": "https://www.peninsulaclarion.com/news/anchorage-flying-service-suspends-operations-after-fatal-floatplane-accident-near-homer/",
+      "section": "crash",
+      "status": "verified",
+      "kind": "original",
+      "date": "2019-07-20",
+      "language": "en"
+    },
+    {
+      "title": "Eye Cavity",
+      "publication": "Bandcamp",
+      "label": "Bandcamp, Eye Cavity",
+      "category": "profile",
+      "url": "https://primordialvoid.bandcamp.com/album/eye-cavity",
+      "section": "profile",
+      "status": "verified",
+      "kind": "primary",
+      "language": "en"
+    },
+    {
+      "title": "Artists",
+      "publication": "Primordial Void",
+      "label": "Primordial Void, artists",
+      "category": "profile",
+      "url": "https://primordial-void.com/about.html",
+      "section": "profile",
+      "status": "verified",
+      "kind": "primary",
+      "language": "en"
+    },
+    {
+      "title": "Publications contributors",
+      "publication": "19933.biz",
+      "label": "19933.biz, contributors",
+      "category": "profile",
+      "url": "https://19933.biz/publications.html",
+      "section": "profile",
+      "status": "verified",
+      "kind": "primary",
+      "language": "en"
     }
   ]
 }
