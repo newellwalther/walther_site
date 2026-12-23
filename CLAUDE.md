@@ -1,19 +1,22 @@
 # walther.website — Claude Code Reference
 
-## Where we stopped (languages, Phase 5; updated 2026-12-11)
+## Where we stopped (languages, Phase 5; updated 2026-12-23)
 
-Everything is committed locally on `main` and **not pushed**: 8 locales, the
-generated pages in all languages, the sitemap and the language menu. Mr.
+The language work is **pushed**: 8 locales, the generated pages in all
+languages, the sitemap and the language menu are on `origin/main`. Mr.
 Walther approved the back-translations (`build/back-translations.md`);
 ja, ko, ar, th and id are marked `reviewed`. vi, zh-hans and zh-hant stay
-`draft` until a native speaker checks them. Remaining:
+`draft` until a native speaker checks them. Remaining (not confirmed done):
 
-1. **Push**, only on his explicit OK, after a heads-up (it deploys live in about
-   2 minutes).
-2. After the push, open a translated page and the English page on the live
-   site and try the globe menu, `?lang=xx`, and a phone.
-3. `img.walther.website` (R2 custom domain) once he confirms the Cloudflare
+1. Open a translated page and the English page on the live site and try the
+   globe menu, `?lang=xx`, and a phone.
+2. `img.walther.website` (R2 custom domain) once he confirms the Cloudflare
    zone is Active.
+
+**After adding, renaming or removing any page, run `tools/make-stubs.sh`**
+(`git add` a new page first) and commit what it changes. It writes the
+`<name>/index.html` redirects that keep `/<name>/` from returning 404. Edit the
+script, never the stubs.
 
 Not covered by the sitemap or translated: the ~150 individual gallery work pages
 (not in the old sitemap either), hand-written pages (no language menu), and
