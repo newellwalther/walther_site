@@ -89,7 +89,7 @@ zero.
 **Confirmed via DNS, not assumption:** this site is hosted on **GitHub
 Pages** (A records match GitHub's documented IP range exactly), not
 Cloudflare Pages — see `ARCHITECTURE.md` §2 for the full correction; the
-older docs in this repo (including the untracked `README.md`) say
+older docs in this repo (including `README.md`) say
 Cloudflare Pages and are wrong.
 
 **Trigger: a push to `main` deploys immediately** (live within ~1-2
@@ -127,10 +127,12 @@ trigger automatically, rather than assuming a quiet commit is low-stakes.
   any reason other than a bug Andrew has explicitly asked to be fixed. If
   you think something in here looks wrong, ask before touching it; don't
   assume and "improve" it.** The full design/tuning history is in
-  `EASTER-EGG-COMPLETE-HISTORY.md` (untracked — exists locally but isn't
-  pushed to GitHub, unlike the code itself in `easter-egg.js`, which is
-  fully git-tracked with all 10 tuning commits preserved). Read that file
-  before touching anything here, even for an "obviously safe" change.
+  `EASTER-EGG-COMPLETE-HISTORY.md`, but **that file is no longer present in
+  this repo** (verified 2026-12-23 — it is not tracked and not on disk). Don't
+  go looking for it. The code itself in `easter-egg.js` is fully
+  git-tracked with all 10 tuning commits preserved, so `git log --follow
+  easter-egg.js` is the surviving record. Read that history before
+  touching anything here, even for an "obviously safe" change.
 - **`drawings.html`'s different R2 bucket** — deliberate, see above. Don't
   "fix" it to match `paintings.html`.
 - **The in-progress Vietnamese language-test feature** — `lpt.html`,
@@ -144,20 +146,16 @@ trigger automatically, rather than assuming a quiet commit is low-stakes.
   in-progress local work here that hasn't been committed yet. Don't sweep
   it into an unrelated commit, don't delete it, don't assume it's safe to
   ignore just because it's untracked.
-- **`a-lát-xca.html`** specifically — it's untracked but currently *live*
-  (see `ARCHITECTURE.md` §3/§10 issue #2). Don't edit it assuming a push
-  will deploy the change (it won't, since it's not tracked) and don't
-  delete the local file assuming the live version will also disappear (it
-  won't, until GitHub Pages' served content changes via some other deploy).
-  Flag this discrepancy rather than acting on either assumption.
+- **`a-lát-xca.html`** — **resolved 2026-12-23: this file is now git-tracked and
+  deploys normally.** It was previously untracked while live, which older
+  notes in `ARCHITECTURE.md` §3/§10 still describe. Treat it like any other
+  page. As of 2026-12-23 the repo has **no untracked files at all**.
 
 ## Working pattern
 
 Same as the MoT+++ project: **report findings before writing code.** If an
 asset, a content choice, or which of two similar files is "the real one"
-is ambiguous (e.g. `duong-thuy.html` vs `lpt.html`, or whether
-`a-lát-xca.html` should be re-tracked or taken down), surface it and ask
-rather than guessing. Verify against the live site and/or DNS directly
+is ambiguous, surface it and ask rather than guessing. Verify against the live site and/or DNS directly
 where it matters (see the hosting correction above as the canonical example
 of why) rather than trusting an existing doc, including this one and
 `ARCHITECTURE.md`, without spot-checking anything that looks stale.

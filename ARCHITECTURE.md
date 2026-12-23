@@ -31,8 +31,9 @@ domain mechanism; Cloudflare Pages does not use a `CNAME` file for this.
 `deploy.sh` does a plain `git add . && git commit && git push origin main`.
 
 **This corrects every existing doc in this repo** — the old
-`WALTHER-WEBSITE-COMPLETE-DOCUMENTATION.md` (written 2026-02-11) and the
-untracked `README.md` both say "Cloudflare Pages." That claim appears to have
+`WALTHER-WEBSITE-COMPLETE-DOCUMENTATION.md` (written 2026-02-11, since
+removed from the repo) and `README.md` both said "Cloudflare Pages."
+`README.md` was corrected 2026-10-03. That claim appears to have
 been wrong from the first documented session and just got copied forward
 without anyone checking DNS.
 
@@ -93,19 +94,17 @@ Pages push-to-deploy flow for the main site.
 | `game.html` | Standalone fullscreen canvas minigame | **No** | No nav by design — it's a focused, fullscreen experience |
 | `valentine.html` | Personal, one-off page (addressed to a specific person) | **No** | Not meant to be part of standard site navigation |
 
-**Untracked / not in git, handle with care:**
-- **`a-lát-xca.html`** — untracked locally, but returns **200 live**. It was
-  deployed at some point before becoming untracked (likely an accidental
-  `git rm --cached` or a `.gitignore` change) — the live version and this
-  local file can now silently drift apart, since edits to the local file
-  won't deploy until it's re-added to git. Not currently linked from
-  anywhere on the live site (orphaned).
-- **`duong-thuy.html`** — untracked locally, returns **404 live**. Genuinely
-  dead; was renamed to `lpt.html` in an earlier commit and the old filename
-  was never re-tracked. Safe to ignore/leave as-is.
+**Tracking status (re-verified 2026-12-23): the repo has no untracked files.**
+The warnings below are kept as history — all three items are resolved.
+- **`a-lát-xca.html`** — now git-tracked; deploys normally. Previously
+  untracked while returning 200 live, so local edits silently didn't ship.
+  Still not linked from anywhere on the live site (orphaned).
+- **`duong-thuy.html`** — no longer present in the repo. It was renamed to
+  `lpt.html` in an earlier commit; the stale filename is gone.
 - **`duong_thuy/`** (the directory, distinct from the `.html` file above) —
-  untracked source material (scanned PDF, `.docx` files, a build script) for
-  the in-progress language-test feature. Do not touch, see §9 and `CLAUDE.md`.
+  now tracked. Source material and JSON question banks for the LPT and ĐKCT
+  quizzes, which `lpt.html` and `dkct.html` fetch at runtime. Do not touch,
+  see §9 and `CLAUDE.md`.
 
 **Other repo contents, not pages:** `tmac/` (the real comic gallery — see
 §8), `TMAC SITE /` (gitignored dev workspace mirroring `tmac/`), `unlisted/`
@@ -158,8 +157,8 @@ hitchhiking.html  lpt.html          menu.html         paintings.html
 store.html        text.html         tieng-viet.html   tmac.html
 video.html        vietnam.html      willow.html       writing.html
 ```
-(Plus `duong-thuy.html` and `a-lát-xca.html` if those untracked files are
-ever re-synced with git — see §3 for their special status. `404.html`,
+(Plus `a-lát-xca.html`, now tracked but still orphaned — see §3.
+`duong-thuy.html` no longer exists. `404.html`,
 `links.html`, `game.html`, and `valentine.html` are deliberately excluded —
 do not add the nav to them.)
 
@@ -226,7 +225,9 @@ a user — not a functional bug.
   (separate desktop/mobile animation paths), can form a random anagram of
   the title, plays small synthesized sound effects via the Web Audio API.
   Purely decorative; reviewed for bugs, found none. Fully documented in its
-  own history doc, `EASTER-EGG-COMPLETE-HISTORY.md` (untracked).
+  own history doc, `EASTER-EGG-COMPLETE-HISTORY.md` — **but that file is no
+  longer in this repo** (verified 2026-12-23). `git log --follow
+  easter-egg.js` is the surviving record.
 
 **This is not the only easter egg on the site — there are at least three,
 on three different pages, using two different mechanisms. A first pass at
@@ -281,7 +282,7 @@ above. `404.html`, `menu.html`, `game.html`, `valentine.html` — none of
 these are real indexable content. `duong-thuy.html`, `lpt.html`,
 `tieng-viet.html` — part of the in-progress language-test feature, not yet
 promoted to public indexing (a judgment call from last night, not
-re-litigated here). `a-lát-xca.html` — currently orphaned/untracked, see §3.
+re-litigated here). `a-lát-xca.html` — tracked, but orphaned (unlinked), see §3.
 
 ## 8. The TMAC situation
 
@@ -336,13 +337,14 @@ reference.
   the `duong_thuy/` directory, `package.json`'s `docx` dependency) is
   genuinely in-progress work**, not a half-finished accident — confirmed via
   its own substantial recent commit history. Don't "clean it up" or treat
-  its untracked supporting files as orphaned cruft.
+  its supporting files as orphaned cruft. (Since expanded: `dkct.html` and
+  the JSON question banks under `duong_thuy/` are now live and tracked.)
 
 ## 10. Open issues / decisions log
 
 | # | Found | Status | Description |
 |---|---|---|---|
 | 1 | 2026-06-24 audit | **Open** | `permanentlyclosed.gallery` (an external CV citation on `exhibitions.html`, "opening show") returns a genuine 404 even with a full browser user-agent. Historical citation, not a live call-to-action — left for the project owner to decide whether to update or leave as-is. |
-| 2 | 2026-06-25 (this session) | **Open** | `a-lát-xca.html` is live (200) but untracked in git — was deployed once, then dropped from tracking. Local edits to this file will silently NOT deploy until it's re-added with `git add`. Recommend either re-tracking it (if it should stay live) or confirming it should be taken down (if not). |
+| 2 | 2026-06-25 | **Resolved 2026-12-23** | `a-lát-xca.html` was live (200) but untracked in git, so local edits would silently not deploy. It is now tracked and deploys normally. It remains unlinked from the rest of the site, which is a separate content decision, not a tracking problem. |
 | 3 | 2026-06-25 | **Partly fixed** (README.md, QUICKSTART.md corrected 2026-10-03) | `README.md` and the older `WALTHER-WEBSITE-COMPLETE-DOCUMENTATION.md` both incorrectly state the site is hosted on Cloudflare Pages. This file (`ARCHITECTURE.md`) is the corrected reference; the older docs were not edited (out of scope for this task) but should probably be corrected or retired at some point. |
 | 4 | 2026-06-25 (this session) | **Not an issue, noted for awareness** | `update-menus.sh` exists but its loop body is empty (just a comment) — running it does nothing. If a future session is tempted to "use the existing script" to sync the nav, it won't work; the only reliable method right now is editing each file in §4's checklist by hand. |
