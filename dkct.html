@@ -482,8 +482,64 @@
     /* ═══════════════════════════════════════════════════
        MOBILE
     ═══════════════════════════════════════════════════ */
+    /* ═══════════════════════════════════════════════════
+       MOBILE: fit the question on screen, keep the button reachable
+    ═══════════════════════════════════════════════════ */
+    @media (max-width: 768px) {
+      /* 56px clears the site MENU bar, which is absolute at the top.
+         min-width:0 matters: body is a column flexbox, so without it the
+         app cannot shrink below the nav's min-content width and the whole
+         page zooms out. */
+      #quiz-app { padding: 56px 14px 12px; min-width: 0; max-width: 100%; }
+
+      /* The seven mode tabs become one swipeable row, not four stacked.
+         The row scrolls inside itself; nothing else moves. */
+      .main-nav {
+        flex-wrap: nowrap;
+        width: 100%;
+        min-width: 0;
+        box-sizing: border-box;
+        overflow-x: auto;
+        -webkit-overflow-scrolling: touch;
+        scrollbar-width: none;
+        margin-bottom: 14px;
+        padding-bottom: 10px;
+      }
+      .main-nav::-webkit-scrollbar { display: none; }
+      .nav-tab { white-space: nowrap; flex: 0 0 auto; }
+
+      /* While a question is up, the title block is dead weight. */
+      body[data-screen="question-screen"] .quiz-header,
+      body[data-screen="typing-screen"] .quiz-header,
+      body[data-screen="flashcard-screen"] .quiz-header { display: none; }
+
+      .quiz-header { margin-bottom: 16px; padding-bottom: 12px; }
+      .top-row { margin-bottom: 8px; }
+      .progress-wrap { margin-bottom: 20px; }
+      .q-meta { margin-bottom: 8px; }
+      .q-text { margin-bottom: 4px; }
+      .q-translation { margin-bottom: 2px; line-height: 1.45; }
+      .choices { gap: 5px; margin-bottom: 14px; }
+      .choice-btn { padding: 9px 12px; line-height: 1.45; }
+      .choice-en { margin-top: 1px; }
+      .feedback { margin-bottom: 14px; padding: 10px 12px; }
+      .q-image-wrap, .a-image-wrap { margin-bottom: 12px; }
+      .q-image-wrap img, .a-image-wrap img { max-height: 26vh; }
+
+      /* "tiếp theo" rides the bottom of the viewport, so it is always one
+         tap away whether or not the translation is showing. */
+      .nav-row {
+        position: sticky;
+        bottom: 0;
+        z-index: 40;
+        margin: 0 -14px;
+        padding: 10px 14px calc(10px + env(safe-area-inset-bottom, 0px));
+        background: #fff;
+        border-top: 1px solid #eee;
+      }
+    }
+
     @media (max-width: 480px) {
-      #quiz-app { padding: 60px 14px 80px; }
       .quiz-header h1 { font-size: 1.15rem; }
       .q-text { font-size: 0.96rem; }
       .choice-btn { font-size: 0.84rem; padding: 10px 12px; }
@@ -959,6 +1015,9 @@
         s.style.display='none'; s.classList.remove('visible');
       });
       if (el) { el.style.display = 'block'; el.classList.add('visible'); }
+      // Let the stylesheet know which screen is up, so mobile can shed
+      // the page chrome while a question is on screen.
+      document.body.dataset.screen = el ? el.id : '';
       stopDiagramAnim();
     }
 
