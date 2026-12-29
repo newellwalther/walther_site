@@ -18,6 +18,12 @@ ja, ko, ar, th and id are marked `reviewed`. vi, zh-hans and zh-hant stay
 `<name>/index.html` redirects that keep `/<name>/` from returning 404. Edit the
 script, never the stubs.
 
+**`lpt-sheets.html` and `dkct-sheets.html` are generated — never hand-edit them.**
+Run `python3 tools/make-sheets.py` after changing `duong_thuy/questions.json` or
+`duong_thuy/dkct-questions.json`, and commit what it changes. Every statistic on
+those pages is computed from the banks, so editing the HTML by hand puts the
+prose and the numbers out of step. Prose lives in the generator.
+
 Not covered by the sitemap or translated: the ~150 individual gallery work pages
 (not in the old sitemap either), hand-written pages (no language menu), and
 press data entries.

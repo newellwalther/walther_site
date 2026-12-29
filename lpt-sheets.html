@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>LPT — phiếu ôn tập / study sheets — Andrew Newell Walther</title>
+  <meta name="description" content="Bằng lái phương tiện thủy nội địa loại thô sơ · basic inland waterway boat license" />
+  <link rel="icon" type="image/png" href="images/cheese-wedge.png">
+  <link rel="stylesheet" href="style.css" />
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-6XGRYTSC23"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-6XGRYTSC23');
+  </script>
+  <style>
+  :root { --ink:#1a1a1a; --mute:#666; --rule:#e2e2e2; --accent:#2e5c3e; --warn:#8a4b1f; }
+  /* style.css centres page content, which is wrong for long prose: reading
+     a study sheet means scanning a consistent left edge. Header stays centred. */
+  #sheet-app { max-width: 760px; margin: 0 auto; padding: 60px 20px 80px; text-align: left; }
+  #sheet-app p, #sheet-app li, #sheet-app td, #sheet-app th, #sheet-app h2 { text-align: left; }
+  #sheet-app td.n { text-align: right; }
+  .sheet-header { border-bottom: 2px solid var(--ink); padding-bottom: 14px; margin-bottom: 8px;
+                  text-align: center; }
+  .sheet-header h1, .sheet-header p { text-align: center; }
+  .sheet-header h1 { font-size: 1.5rem; margin: 0 0 6px; line-height: 1.25; }
+  .sheet-header p { margin: 0; color: var(--mute); font-size: .92rem; }
+  .sheet-actions { display:flex; gap:10px; flex-wrap:wrap; margin: 16px 0 30px; }
+  .sheet-actions a, .sheet-actions button {
+    font: inherit; font-size:.86rem; padding:7px 13px; border:1px solid var(--rule);
+    background:#fff; color:var(--ink); border-radius:3px; cursor:pointer; text-decoration:none; }
+  .sheet-actions a:hover, .sheet-actions button:hover { border-color: var(--ink); }
+  .toc { border:1px solid var(--rule); border-radius:3px; padding:14px 18px; margin-bottom:34px; }
+  .toc ol { margin:0; padding-left:20px; }
+  .toc li { margin:3px 0; font-size:.9rem; text-align:left; }
+  .sheet { margin: 0 0 42px; page-break-inside: avoid; }
+  .sheet > h2 {
+    font-size:1.05rem; margin:0 0 4px; padding-bottom:5px;
+    border-bottom:1px solid var(--rule); }
+  .sheet .lede { color:var(--mute); font-size:.88rem; margin:0 0 14px; }
+  .sheet p { line-height:1.62; margin: 0 0 12px; }
+  table.sx { border-collapse:collapse; width:100%; font-size:.88rem; margin: 0 0 14px; }
+  table.sx th, table.sx td { border:1px solid var(--rule); padding:6px 9px; text-align:left; vertical-align:top; }
+  table.sx th { background:#f7f7f5; font-weight:600; }
+  table.sx td.n { text-align:right; font-variant-numeric: tabular-nums; white-space:nowrap; }
+  .key { background:#f4f7f4; border-left:3px solid var(--accent); padding:11px 14px; margin:0 0 14px; }
+  .key strong { color:var(--accent); }
+  .trap { background:#fbf6f1; border-left:3px solid var(--warn); padding:11px 14px; margin:0 0 14px; }
+  .trap strong { color:var(--warn); }
+  ul.tight, ol.tight { margin:0 0 14px; padding-left:22px; }
+  ul.tight li, ol.tight li { margin:4px 0; line-height:1.55; }
+  .vi { font-weight:600; }
+  .en { color:var(--mute); }
+  .foot { border-top:1px solid var(--rule); margin-top:46px; padding-top:16px;
+          font-size:.8rem; color:var(--mute); line-height:1.6; }
+  @media (max-width:600px){
+    #sheet-app { padding:56px 14px 60px; }
+    .sheet-header h1 { font-size:1.22rem; }
+    table.sx { font-size:.82rem; }
+    table.sx th, table.sx td { padding:5px 6px; }
+  }
+  @media print {
+    .menu, .sheet-actions, .toc { display:none !important; }
+    #sheet-app { max-width:none; padding:0; }
+    body { font-size:10.5pt; }
+    .sheet { page-break-inside:avoid; margin-bottom:26px; }
+    .sheet > h2 { page-break-after:avoid; }
+    table.sx, .key, .trap { page-break-inside:avoid; }
+    a[href]:after { content:""; }
+    .foot { page-break-before:avoid; }
+  }
+</style>
+</head>
+<body>
+
+  <div class="menu">
+    <button class="menu-trigger" aria-label="Open site menu">MENU</button>
+    <ul class="dropdown" role="menu">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="paintings.html">Paintings</a></li>
+      <li><a href="drawings.html">Drawings</a></li>
+      <li><a href="text.html">Text-Based Work</a></li>
+      <li><a href="exhibitions.html">Exhibitions / CV</a></li>
+      <li><a href="video.html">Video</a></li>
+      <li><a href="press.html">Press</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </div>
+
+  <div id="sheet-app">
+
+    <div class="sheet-header">
+      <h1>LPT — phiếu ôn tập / study sheets</h1>
+      <p>Bằng lái phương tiện thủy nội địa loại thô sơ · basic inland waterway boat license</p>
+    </div>
+
+    <div class="sheet-actions">
+      <a href="lpt.html">luyện thi LPT / practice the LPT test</a>
+      <a href="dkct-sheets.html">phiếu ôn tập ĐKCT / ĐKCT sheets</a>
+      <a href="bang-duong-thuy.html">cả hai kỳ thi / both exams</a>
+      <button type="button" onclick="window.print()">in / save as PDF</button>
+    </div>
+
+    <nav class="toc">
+      <ol>
+      <li><a href="#s1">Bắt đầu ở đây — số học của kỳ thi</a></li>
+      <li><a href="#s2">Trọng số các phần</a></li>
+      <li><a href="#s3">Phần báo hiệu: 40 câu, toàn bộ là hình</a></li>
+      <li><a href="#s4">Mẹo nào dùng được, mẹo nào không</a></li>
+      <li><a href="#s5">Từ vựng</a></li>
+      <li><a href="#s6">Bản tóm tắt</a></li>
+      </ol>
+    </nav>
+
+    <section class="sheet" id="s1">
+      <h2>1. Bắt đầu ở đây — số học của kỳ thi</h2>
+      <p class="lede">Start here: what passing actually requires</p>
+
+      <p>Đề thi rút <strong>30 câu</strong> từ ngân hàng <strong>150 câu</strong>, cần <strong>25 câu đúng</strong>.
+      The test draws 30 of 150 and you need 25 right, the same shape as the ĐKCT paper but from a bank
+      almost four times the size.</p>
+      <p>Ngân hàng lớn nên không thể "học vừa đủ". That size changes the strategy completely. On a 150-question
+      bank there is no comfortable subset: you would have to know <strong>145 of 150</strong> before a pass is
+      arithmetically guaranteed. So the honest way to read your progress is as a probability.</p>
+      <table class="sx">
+        <tr><th>Số câu đã thuộc / known</th><th class="n">Xác suất đậu / P(pass)</th></tr>
+        <tr><td>100</td><td class="n">2.2%</td></tr>
+        <tr><td>110</td><td class="n">12.2%</td></tr>
+        <tr><td>120</td><td class="n">41.1%</td></tr>
+        <tr><td>125</td><td class="n">62.1%</td></tr>
+        <tr><td>130</td><td class="n">81.9%</td></tr>
+        <tr><td>135</td><td class="n">94.9%</td></tr>
+        <tr><td>138</td><td class="n">98.5%</td></tr>
+        <tr><td>140</td><td class="n">99.5%</td></tr>
+        <tr><td>142</td><td class="n">99.9%</td></tr>
+        <tr><td>145</td><td class="n">100%</td></tr>
+      </table>
+      <div class="key">
+        <p style="margin:0"><strong>Mốc thực tế: 135 câu.</strong> Knowing 135 of 150 puts you near 95%,
+        and 140 puts you past 99.5%. Below about 125 the odds are genuinely poor, however well the exam
+        technique on the rest of this page is working. The curve is steep, so the last twenty questions are
+        where the pass actually comes from.</p>
+      </div>
+      <p>Đoán bừa là vô vọng: xác suất khoảng một phần 31,191,747,498.
+      Pure guessing gives roughly one chance in 31,191,747,498.</p>
+    
+    </section>
+
+    <section class="sheet" id="s2">
+      <h2>2. Trọng số các phần</h2>
+      <p class="lede">Section weights: where the marks really are</p>
+
+      <p>Các phần không đều nhau, và đây là điều quan trọng nhất để phân bổ thời gian ôn.
+      The sections are nowhere near equal, which is the single most useful thing to know when deciding
+      what to study first.</p>
+      <table class="sx">
+        <tr><th>Phần / section</th><th class="n">Số câu</th><th class="n">Có hình</th><th class="n">A</th><th class="n">B</th><th class="n">C</th><th class="n">D</th></tr>
+        <tr><td>báo hiệu giao thông<br><span class="en">navigation signals</span></td><td class="n">40</td><td class="n">40</td><td class="n">10</td><td class="n">16</td><td class="n">4</td><td class="n">10</td></tr>
+        <tr><td>pháp luật giao thông<br><span class="en">traffic law</span></td><td class="n">35</td><td class="n">—</td><td class="n">13</td><td class="n">9</td><td class="n">6</td><td class="n">7</td></tr>
+        <tr><td>an toàn cơ bản<br><span class="en">basic safety</span></td><td class="n">20</td><td class="n">—</td><td class="n">2</td><td class="n">7</td><td class="n">3</td><td class="n">8</td></tr>
+        <tr><td>thủy nghiệp cơ bản<br><span class="en">basic seamanship</span></td><td class="n">20</td><td class="n">14</td><td class="n">7</td><td class="n">3</td><td class="n">5</td><td class="n">5</td></tr>
+        <tr><td>điều động phương tiện<br><span class="en">vessel maneuvering</span></td><td class="n">15</td><td class="n">—</td><td class="n">6</td><td class="n">3</td><td class="n">5</td><td class="n">1</td></tr>
+        <tr><td>luồng đường thủy<br><span class="en">waterway channels</span></td><td class="n">10</td><td class="n">—</td><td class="n">3</td><td class="n">3</td><td class="n">2</td><td class="n">2</td></tr>
+        <tr><td>vận tải hàng hóa<br><span class="en">cargo transport</span></td><td class="n">10</td><td class="n">—</td><td class="n">6</td><td class="n">0</td><td class="n">0</td><td class="n">4</td></tr>
+      </table>
+      <div class="key">
+        <p style="margin:0"><strong>Hai phần chiếm một nửa ngân hàng.</strong> Báo hiệu giao thông (40 câu) and
+        pháp luật giao thông (35 câu) are 50% of the bank between them. If study time is short, it goes
+        here, and it goes to báo hiệu first, because that section is the one described on the next sheet.</p>
+      </div>
+      <div class="trap"><p style="margin:0"><strong>Một điểm đáng chú ý: vận tải hàng hóa.</strong> Across all 10 questions in that section the answer is never B or C. That is a small sample, so treat it as a tie-breaker on a question you cannot work out, not as a rule.</p></div>
+    
+    </section>
+
+    <section class="sheet" id="s3">
+      <h2>3. Phần báo hiệu: 40 câu, toàn bộ là hình</h2>
+      <p class="lede">The signals section: pure recognition, and the best return on study time</p>
+
+      <p>Cả 40/40 câu phần báo hiệu đều có hình, và 14/20 câu phần thủy nghiệp cũng vậy.
+      Every one of the 40 navigation-signal questions carries an image, and 14 of the 20 seamanship
+      questions do too. In total <strong>54 of 150 questions in the bank are visual</strong>, which is
+      36% of everything.</p>
+      <div class="key">
+        <p style="margin:0"><strong>Đây là phần dễ ôn nhất, vì không cần suy luận.</strong> This is the one part
+        of the exam that needs no reasoning at all: you either recognize the mark or you do not. It rewards
+        flashcards and repetition more than understanding, which makes it the fastest block to convert from
+        unknown to known. Use the flashcard mode on the practice page and grind it until the recognition is
+        instant.</p>
+      </div>
+      <p>Và vì phần này không suy luận được, đừng để dành đến cuối. Because it cannot be reasoned out under
+      pressure, do not leave it until last. A sign you half-know is worth nothing on the day.</p>
+      <p>Phần pháp luật giao thông thì ngược lại: 35 câu, không có hình nào, toàn chữ và con số.
+      Traffic law is the mirror image, 35 questions with no images at all, where the work is in the exact
+      wording and the exact figures.</p>
+    
+    </section>
+
+    <section class="sheet" id="s4">
+      <h2>4. Mẹo nào dùng được, mẹo nào không</h2>
+      <p class="lede">Which exam tricks work here, and which fail</p>
+
+      <p>Cả hai mẹo quen thuộc đều được kiểm tra trên toàn bộ 150 câu. Both of the usual tricks were tested
+      against the whole bank, and the result is worth knowing before you rely on either.</p>
+      <div class="trap">
+        <p style="margin:0"><strong>Mẹo "câu dài nhất" không dùng được ở đề LPT.</strong> The correct answer is
+        strictly the longest option on only 26 of 150 questions, which is 17.3%. On four options, blind
+        guessing gives 25%. The trick performs <em>worse than chance</em> here. This is the opposite of the ĐKCT
+        structures section, so do not carry the habit across between the two exams.</p>
+      </div>
+      <p><strong>Mẹo "từ lặp lại" / the echo principle.</strong> Picking the option that repeats the most words
+      from the stem fires on 25 of 150 questions and is right on 9 (36%). That is better than chance,
+      but it only applies to one question in six, so it is a tie-breaker and nothing more.</p>
+      <p><strong>"Tất cả các ý trên".</strong> An all-of-the-above option appears on 14 questions and is the
+      correct answer on 8 of them, a little over half. Worth a nudge when you are stuck, not a rule.</p>
+      <table class="sx">
+        <tr><th>Đáp án</th><th class="n">Số câu</th><th class="n">Tỷ lệ</th></tr>
+        <tr><td>A</td><td class="n">47</td><td class="n">31.3%</td></tr>
+        <tr><td>B</td><td class="n">41</td><td class="n">27.3%</td></tr>
+        <tr><td>C</td><td class="n">25</td><td class="n">16.7%</td></tr>
+        <tr><td>D</td><td class="n">37</td><td class="n">24.7%</td></tr>
+      </table>
+      <p>Phân bố khá đều, nên không có chữ cái nào đáng để chọn mặc định; C là ít nhất (25/150).
+      The distribution is fairly flat, so unlike the ĐKCT bank there is no default letter worth leaning on.
+      C is the least common at 25.</p>
+    
+    </section>
+
+    <section class="sheet" id="s5">
+      <h2>5. Từ vựng</h2>
+      <p class="lede">Vocabulary: read the stem before you read the options</p>
+
+      <p>Bộ từ vựng của trang có 188 mục, nhưng 11 từ dưới đây xuất hiện trong năm câu hỏi trở lên.
+      The glossary holds 188 entries, but the 11 below appear in five or more question stems. These are the
+      words that decide whether you understand what is being asked.</p>
+      <table class="sx">
+        <tr><th>Thuật ngữ</th><th class="n">Số câu</th></tr>
+        <tr><td class="vi">báo hiệu</td><td class="n">40</td></tr>
+        <tr><td class="vi">luồng</td><td class="n">19</td></tr>
+        <tr><td class="vi">sông</td><td class="n">16</td></tr>
+        <tr><td class="vi">ban ngày</td><td class="n">11</td></tr>
+        <tr><td class="vi">ban đêm</td><td class="n">10</td></tr>
+        <tr><td class="vi">thuyền trưởng</td><td class="n">9</td></tr>
+        <tr><td class="vi">người lái phương tiện</td><td class="n">9</td></tr>
+        <tr><td class="vi">hành trình</td><td class="n">7</td></tr>
+        <tr><td class="vi">bờ</td><td class="n">7</td></tr>
+        <tr><td class="vi">bánh lái</td><td class="n">6</td></tr>
+        <tr><td class="vi">loại A</td><td class="n">6</td></tr>
+      </table>
+      <div class="key">
+        <p style="margin:0"><strong>Hai cặp dễ nhầm nhất: ban ngày / ban đêm, và loại A / loại B.</strong>
+        Day versus night changes the answer on a large share of the signals questions, and the channel classes
+        do the same in luồng đường thủy. Read those two words first, before looking at the options at all.</p>
+      </div>
+    
+    </section>
+
+    <section class="sheet" id="s6">
+      <h2>6. Bản tóm tắt</h2>
+      <p class="lede">Master cheat sheet</p>
+
+      <div class="key">
+        <ol class="tight" style="margin:0">
+          <li><strong>Mốc thực tế là 135/150 câu</strong> (~95%), 140 thì gần như chắc chắn.
+              Không có cách học tắt.</li>
+          <li><strong>Ôn phần báo hiệu trước</strong> (40 câu, toàn hình) — đây là phần đổi từ "chưa biết"
+              sang "đã biết" nhanh nhất.</li>
+          <li><strong>Rồi đến pháp luật giao thông</strong> (35 câu, toàn chữ và số).</li>
+          <li><strong>Mẹo "câu dài nhất": không dùng.</strong> Worse than chance on this bank.</li>
+          <li><strong>Không có chữ cái mặc định.</strong> Phân bố đều; C ít nhất nhưng không đáng tin.</li>
+          <li><strong>Đọc "ban ngày / ban đêm" và "loại A / loại B" trước tiên.</strong></li>
+        </ol>
+      </div>
+      <p>Trang luyện thi có đủ 150 câu kèm bản dịch, ghi chú từ vựng và giải thích bẫy, cùng chế độ thẻ ghi nhớ
+      cho phần hình. The practice page carries all 150 questions with translations, vocabulary notes and trap
+      explanations, plus a flashcard mode for the visual sections.</p>
+    
+    </section>
+
+    <p class="foot">Các số liệu trên được tính trực tiếp từ ngân hàng câu hỏi của trang này (<code>duong_thuy/questions.json</code>, 150 câu) bằng <code>tools/make-sheets.py</code>, không phải ước lượng. Every figure on this page is computed from the question bank rather than estimated, so it cannot drift from the quiz. Trang này in trực tiếp ra PDF được — dùng nút in ở đầu trang. © 2025–<span class="cy">2026</span> Andrew Newell Walther</p>
+  </div>
+
+  <script src="menu.js"></script>
+  <script>document.querySelectorAll('.cy').forEach(function(e){e.textContent=new Date().getFullYear()});</script>
+</body>
+</html>

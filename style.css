@@ -416,3 +416,8 @@ footer {
   border: 1px solid #f5c6cb;
 }
 
+
+/* Link from a quiz page to its printable study sheets. */
+.quiz-header .sheet-link { margin: 10px 0 0; font-size: .9rem; }
+.quiz-header .sheet-link a { color: #2e5c3e; text-decoration: none; border-bottom: 1px solid #c7d8cc; }
+.quiz-header .sheet-link a:hover { border-bottom-color: #2e5c3e; }
