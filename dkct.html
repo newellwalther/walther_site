@@ -485,7 +485,9 @@
     /* ═══════════════════════════════════════════════════
        MOBILE: fit the question on screen, keep the button reachable
     ═══════════════════════════════════════════════════ */
-    @media (max-width: 768px) {
+    /* Phones in landscape are ~844px wide but only ~390px tall, so they
+       miss a width-only breakpoint while needing this most. */
+    @media (max-width: 768px), (orientation: landscape) and (max-height: 520px) {
       /* 56px clears the site MENU bar, which is absolute at the top.
          min-width:0 matters: body is a column flexbox, so without it the
          app cannot shrink below the nav's min-content width and the whole
