@@ -6504,11 +6504,35 @@
         "wind": null,
         "lines": [
           {
+            "id": "head_line",
+            "label_vi": "dây dọc mũi",
+            "label_en": "head line",
+            "from": "bow",
+            "to_dock_x": 0.25,
+            "state": "held"
+          },
+          {
             "id": "bow_spring",
             "label_vi": "dây chéo mũi",
             "label_en": "bow spring",
             "from": "bow",
             "to_dock_x": -0.4,
+            "state": "held"
+          },
+          {
+            "id": "stern_spring",
+            "label_vi": "dây chéo lái",
+            "label_en": "stern spring",
+            "from": "stern",
+            "to_dock_x": 0.4,
+            "state": "held"
+          },
+          {
+            "id": "stern_line",
+            "label_vi": "dây dọc lái",
+            "label_en": "stern line",
+            "from": "stern",
+            "to_dock_x": -0.25,
             "state": "held"
           }
         ],
@@ -6518,44 +6542,92 @@
             "rotate": 0,
             "engine": 0,
             "rudder": "amidships",
-            "caption_vi": "Tháo hết các dây khác, chỉ để lại dây chéo mũi.",
-            "caption_en": "Cast off all other lines, leaving only the bow spring made fast.",
             "ox": 0,
             "oy": 0,
-            "answer_step": 1
+            "answer_step": 0,
+            "caption_vi": "Tàu đang buộc đủ bốn dây: dây dọc mũi, dây chéo mũi, dây chéo lái, dây dọc lái.",
+            "caption_en": "The boat is moored on all four lines: head line, bow spring, stern spring, and stern line."
+          },
+          {
+            "pivot": "bow",
+            "rotate": 0,
+            "engine": 0,
+            "rudder": "amidships",
+            "ox": 0,
+            "oy": 0,
+            "answer_step": 1,
+            "line_state": {
+              "head_line": "cast_off",
+              "stern_spring": "cast_off",
+              "stern_line": "cast_off"
+            },
+            "caption_vi": "Tháo hết các dây khác, chỉ để lại dây chéo mũi.",
+            "caption_en": "Cast off all other lines, leaving only the bow spring made fast."
           },
           {
             "pivot": "bow",
             "rotate": 0,
             "engine": 0,
             "rudder": "outward",
-            "caption_vi": "Bẻ lái ra ngoài (hướng ra khỏi bến).",
-            "caption_en": "Put the helm outward, away from the dock.",
             "ox": 0,
             "oy": 0,
-            "answer_step": 2
+            "answer_step": 2,
+            "line_state": {
+              "head_line": "cast_off",
+              "stern_spring": "cast_off",
+              "stern_line": "cast_off"
+            },
+            "caption_vi": "Bẻ lái ra ngoài (hướng ra khỏi bến).",
+            "caption_en": "Put the helm outward, away from the dock."
           },
           {
             "pivot": "bow",
             "rotate": -10,
             "engine": 0,
             "rudder": "outward",
-            "caption_vi": "Dòng nước đẩy vào phần lái, lấy mũi làm điểm tựa.",
-            "caption_en": "The current pushes on the stern, pivoting the boat about the bow.",
             "ox": 0,
             "oy": 0.02,
-            "answer_step": 2
+            "answer_step": 2,
+            "line_state": {
+              "head_line": "cast_off",
+              "stern_spring": "cast_off",
+              "stern_line": "cast_off"
+            },
+            "caption_vi": "Dòng nước đẩy vào phần lái, lấy mũi làm điểm tựa.",
+            "caption_en": "The current pushes on the stern, pivoting the boat about the bow."
           },
           {
             "pivot": "bow",
             "rotate": -30,
             "engine": 0,
             "rudder": "outward",
-            "caption_vi": "Lái tách bến trước, mũi vẫn được dây chéo giữ lại.",
-            "caption_en": "The stern swings clear first while the spring line still holds the bow.",
             "ox": 0,
             "oy": 0.04,
-            "answer_step": 2
+            "answer_step": 2,
+            "line_state": {
+              "head_line": "cast_off",
+              "stern_spring": "cast_off",
+              "stern_line": "cast_off"
+            },
+            "caption_vi": "Lái tách bến trước, mũi vẫn được dây chéo giữ lại.",
+            "caption_en": "The stern swings clear first while the spring line still holds the bow."
+          },
+          {
+            "pivot": "bow",
+            "rotate": -45,
+            "engine": 0.5,
+            "rudder": "outward",
+            "ox": 1.8,
+            "oy": 1.6,
+            "answer_step": 2,
+            "line_state": {
+              "head_line": "cast_off",
+              "stern_spring": "cast_off",
+              "stern_line": "cast_off",
+              "bow_spring": "cast_off"
+            },
+            "caption_vi": "Mở dây chéo mũi, cho máy tới, rời bến hẳn.",
+            "caption_en": "Cast off the bow spring and go ahead to clear the berth completely."
           }
         ],
         "current_label": {
@@ -8337,48 +8409,65 @@
         "frames": [
           {
             "pivot": "bow",
-            "rotate": -30,
-            "engine": 0,
+            "rotate": -34,
+            "engine": 0.5,
             "rudder": "amidships",
-            "line_state": "cast_off",
-            "caption_vi": "Mũi tàu vào sát bến, lái còn ngả ra ngoài.",
-            "caption_en": "The bow is close against the dock, the stern still angled out.",
-            "ox": 0,
-            "oy": 0.2,
-            "answer_step": 0
+            "ox": -0.7,
+            "oy": 1.0,
+            "answer_step": 0,
+            "line_state": {
+              "head_line": "cast_off"
+            },
+            "caption_vi": "Tiếp cận bến ngược nước, mũi hướng chếch vào bờ.",
+            "caption_en": "Approaching the berth against the current, bow angled toward the dock."
           },
           {
             "pivot": "bow",
             "rotate": -30,
             "engine": 0,
             "rudder": "amidships",
-            "caption_vi": "Bắt dây dọc mũi để giữ mũi khỏi trôi.",
-            "caption_en": "Make fast the head line to stop the bow drifting.",
+            "ox": -0.25,
+            "oy": 0.3,
+            "answer_step": 0,
+            "line_state": {
+              "head_line": "cast_off"
+            },
+            "caption_vi": "Mũi tàu vào sát bến, lái còn ngả ra ngoài.",
+            "caption_en": "The bow is close against the dock, the stern still angled out."
+          },
+          {
+            "pivot": "bow",
+            "rotate": -30,
+            "engine": 0,
+            "rudder": "amidships",
             "ox": 0,
-            "oy": 0.1,
-            "answer_step": 1
+            "oy": 0,
+            "answer_step": 1,
+            "caption_vi": "Bắt dây dọc mũi để giữ mũi khỏi trôi.",
+            "caption_en": "Make fast the head line to stop the bow drifting."
           },
           {
             "pivot": "bow",
             "rotate": -18,
             "engine": 0,
             "rudder": "outward",
-            "caption_vi": "Bẻ lái ra ngoài; nước ngược đẩy vào thân tàu.",
-            "caption_en": "Helm outward; the counter-current presses against the hull.",
             "ox": 0,
             "oy": 0,
-            "answer_step": 2
+            "answer_step": 2,
+            "caption_vi": "Bẻ lái ra ngoài; nước ngược đẩy vào thân tàu.",
+            "caption_en": "Helm outward; the counter-current presses against the hull."
           },
           {
             "pivot": "bow",
             "rotate": 0,
             "engine": 0,
             "rudder": "outward",
-            "caption_vi": "Dòng nước đưa lái áp vào bến, hoàn tất cập bến.",
-            "caption_en": "The current brings the stern in alongside, completing the berthing.",
             "ox": 0,
             "oy": 0,
-            "answer_step": 2
+            "answer_step": 2,
+            "hop": true,
+            "caption_vi": "Dòng nước đưa lái áp vào bến, hoàn tất cập bến.",
+            "caption_en": "The current brings the stern in alongside, completing the berthing."
           }
         ],
         "current_label": {
